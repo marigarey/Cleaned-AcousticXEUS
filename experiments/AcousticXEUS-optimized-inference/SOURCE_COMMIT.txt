@@ -1,0 +1,1 @@
+dfbcd7e453d6a4318588621055d2ae2ca14a61fe Benchmark and document trained B2 deployment paths

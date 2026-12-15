@@ -1,0 +1,79 @@
+{
+  "run": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-acoustic-ablations-v1/workflow",
+  "baseline": "D7",
+  "cache": "/mnt/data1/guest/mari/AcousticXEUS-phase3b/experiments/phase3b/pilot-v3/representations",
+  "training": 1000,
+  "development": 200,
+  "checkpoint_sha256": {
+    "D7": "3ae5c47d93d8e1e9974c1b4d96837ed1a8a85b799e97ed53a1ee9d59645d5e8b"
+  },
+  "config_sha256": "d143f111b17a45177365f4139ed0aabdf548f080860a638f116ab20902fa7e25",
+  "git_commit": "e224d378de1e604203b3d1f8fe99133491b7192e",
+  "script_sha256": "83f8d0065e95e06e1e2b4e28f1c6fd8d7bf5af2b46186e541fc380b951263b0b",
+  "receipts": {
+    "preflight": {
+      "fingerprint": "4217a4025f583d93c6551bf90bcf4e084f82217b6a266b60e2e5b71f1e0b19d1",
+      "sha256": "d348cc6a6aa349374529897c13267b5f356c9fad6870af28fa13be8686a85a6a"
+    },
+    "prepare": {
+      "fingerprint": "2c0fff3c77efa6d539278709ebb1f39ea8bb3f6d19b0d2602fc36df0ba0fb8af",
+      "sha256": "6c34c8f091a8fd74bc26a6fd1bd357b34097a3474404fe670da9f8b5455bb63c"
+    },
+    "estimate": {
+      "fingerprint": "ec96af91e7cdf71fd537a81fc4c66d9fa7953486588c7de8d21ac59a3b1df13d",
+      "sha256": "97a15ed4f9a0a6d937fb62ebd318a0fc97c57463618014e51aa6c6a325715e98"
+    },
+    "extract": {
+      "fingerprint": "74ffc451f45bab3e1b71927698f2f1e3e564fdf8d21ecae8d11600dac2cdd17c",
+      "sha256": "f4cefb717ebaef300c1957b8e21e2ce9c8d57da17e9d58e9466fbf5f7f965eb7"
+    },
+    "acoustic": {
+      "fingerprint": "b5ef6919db4c76b22d4af3a06037b7ba1c2b338d2401faf12a1b74b12094a7d2",
+      "sha256": "c4d2f46cfdceae5eaf17ac81bb7da26ada73ab42971bfac72fa1128556ed2dce"
+    },
+    "normalize": {
+      "fingerprint": "c8c5476f74899d27361513a411406734d49513e393844dba87c1d4b15f7b9a96",
+      "sha256": "14ee78b9ec43823b47f3140c33c159efca96f2a5b570a31ba7f8751e953623c9"
+    },
+    "readiness": {
+      "fingerprint": "3af28b6898031744dcc9275c795b51dd7df81c2d731491efcb5c5f83b3066771",
+      "sha256": "eeb39c3cae020a3b4c420af6de440f0bbfb85897f488857a1f59c716e7312563"
+    },
+    "train": {
+      "fingerprint": "bc8fca46bdeb3524404cbd2a519223f4b2a8dfe49fb5fe4107ac7ed55d91794d",
+      "sha256": "4dca9a5171ca86689a17f27c2b15d82b377394bdc570aaf3691ba035d88380ef"
+    },
+    "select": {
+      "fingerprint": "c9bc1de681d012dbb78862bb9a8a4d44b25ebc165701500be280024c4cad2d47",
+      "sha256": "2b378207e638b0cb26f80db997691bf332af6abf9ac1f4ce9968a204146f9f4c"
+    },
+    "calibrate": {
+      "fingerprint": "37ca36a95795748f479ac31abb5d6b325b4b93356e00af4509e936b7439501ac",
+      "sha256": "824a95aefbccc35c5f0bbad52995201d33d6f5d5587f17f2cd2efb9c4993dbf0"
+    },
+    "evaluate": {
+      "fingerprint": "2352b14fa98c2cd436bfea05222a6b697b37d0fa3ccfc126e705129cfecf452e",
+      "sha256": "74fdd9b3e739b667e9b59e55ced404466a13f633840130e1cd5f8d48d6b79fb0"
+    }
+  },
+  "screen_report_sha256": "2a4e06cc9e52f8776aeabc12ac488e19c84aa52421508fb36ee772eb6617b1d5",
+  "settings": {
+    "run": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-acoustic-ablations-v1/workflow",
+    "config": "/mnt/data1/guest/mari/AcousticXEUS-phase3d/configs/phase3d/gradient-diagnostics-local.toml",
+    "output": "/mnt/data1/guest/mari/acousticxeus/phase5/consolidated-v1-seed-3002",
+    "neural_run": "None",
+    "phase3a_artifact_dir": "None",
+    "mode": "pilot",
+    "device": "cuda",
+    "epochs": "5",
+    "batch_size": "8",
+    "seed": "3002",
+    "beam": "16",
+    "prune": "16",
+    "hidden": "128",
+    "split_seed": "3001",
+    "screen_report": "/mnt/data1/guest/mari/acousticxeus/phase5/consolidated-v1/decision.json",
+    "baseline": "D7"
+  },
+  "support_sha256": "3ba7d9652c7b26458e0b6d618df6b72c542dd1fbb492161ad5eb3b1eb323d705"
+}

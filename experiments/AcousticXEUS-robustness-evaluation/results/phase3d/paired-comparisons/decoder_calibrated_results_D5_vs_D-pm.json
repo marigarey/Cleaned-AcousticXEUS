@@ -1,0 +1,90 @@
+{
+  "cluster_field": "recording_cluster",
+  "cluster_warning": "Fewer than 20 independent clusters; confidence intervals may be unstable.",
+  "cohort": "all",
+  "configuration_fingerprint": "648ecff3dc67e5e4c5522ea01184cfa4874f08de36babcd0384b282f63e8905c",
+  "effects": {
+    "deletion_rate": {
+      "absolute_error_reduction": 0.23061400980109426,
+      "bootstrap_repetitions": 2000,
+      "ci95_high": 0.08449083011583017,
+      "ci95_low": -0.48441982278867113,
+      "clusters": 17,
+      "difference": -0.23061400980109426,
+      "left": 10.579417699625253,
+      "relative_error_reduction_percent": 2.1333333333333226,
+      "right": 10.810031709426347,
+      "seed": 3304
+    },
+    "fed": {
+      "absolute_error_reduction": 4.458333333333087,
+      "bootstrap_repetitions": 2000,
+      "ci95_high": 3.750000000000058,
+      "ci95_low": -14.731770833333396,
+      "clusters": 17,
+      "difference": -4.458333333333087,
+      "left": 510.79166666666714,
+      "relative_error_reduction_percent": 0.8652757561054022,
+      "right": 515.2500000000002,
+      "seed": 3306
+    },
+    "insertion_rate": {
+      "absolute_error_reduction": 0.0,
+      "bootstrap_repetitions": 2000,
+      "ci95_high": 0.2764121742383586,
+      "ci95_low": -0.3077609623593328,
+      "clusters": 17,
+      "difference": 0.0,
+      "left": 2.882675122513693,
+      "relative_error_reduction_percent": 0.0,
+      "right": 2.882675122513693,
+      "seed": 3303
+    },
+    "per": {
+      "absolute_error_reduction": -0.14413375612568302,
+      "bootstrap_repetitions": 2000,
+      "ci95_high": 0.7966064578647716,
+      "ci95_low": -0.440589615622914,
+      "clusters": 17,
+      "difference": 0.14413375612568302,
+      "left": 41.36638800807149,
+      "relative_error_reduction_percent": -0.34965034965034575,
+      "right": 41.222254251945806,
+      "seed": 3301
+    },
+    "pfer": {
+      "absolute_error_reduction": 0.12851926587872597,
+      "bootstrap_repetitions": 2000,
+      "ci95_high": 0.11026379814736109,
+      "ci95_low": -0.3823841173177516,
+      "clusters": 17,
+      "difference": -0.12851926587872597,
+      "left": 14.72446430287308,
+      "relative_error_reduction_percent": 0.8652757561053862,
+      "right": 14.852983568751807,
+      "seed": 3305
+    },
+    "substitution_rate": {
+      "absolute_error_reduction": -0.3747477659267773,
+      "bootstrap_repetitions": 2000,
+      "ci95_high": 0.9298979729910578,
+      "ci95_low": -0.16809996356266027,
+      "clusters": 17,
+      "difference": 0.3747477659267773,
+      "left": 27.904295185932543,
+      "relative_error_reduction_percent": -1.3612565445026077,
+      "right": 27.529547420005766,
+      "seed": 3302
+    }
+  },
+  "feature_comparison_scope": "intersection with FED available in both systems",
+  "independent_recording_clusters": 17,
+  "left": "D5",
+  "left_sha256": "06b56c387367fe3e38e2397f18bbd523b66a258d375264cac33a380a83052857",
+  "membership_verified": true,
+  "mutually_feature_supported_utterances": 200,
+  "right": "D-pm",
+  "right_sha256": "07895e47ce19ed546f6d4d85a58394b355a47aaec398d9564da7e6ba6546bff8",
+  "schema": "acousticxeus-paired-comparison-v1",
+  "utterances": 200
+}

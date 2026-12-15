@@ -1,0 +1,12 @@
+[experiment]
+seed = 0
+
+[audit]
+frozen_manifest = "manifests/doreco-test.jsonl"
+dry_run = true
+
+[recovery]
+schema_version = 1
+corrected_manifest = "experiments/phase2/annotation_audit/doreco-corrected-v1.jsonl"
+allow_inferred_phones = false
+preserve_unsupported_ipa = true

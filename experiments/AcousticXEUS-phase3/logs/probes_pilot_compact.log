@@ -1,0 +1,22 @@
+nohup: ignoring input
+{"clips": 1522, "audio_seconds": 2168.1970861678, "compact": true, "estimated_fp32_representation_bytes": 2233016320, "estimated_fp32_final_logit_bytes": 186666208, "estimated_persistent_full_representation_bytes": 0, "estimated_persistent_final_logit_bytes": 0, "estimated_aligned_shard_bytes": 722780608, "estimated_acoustic_feature_bytes": 110552512, "estimated_persistent_acoustic_feature_bytes": 0, "estimated_packed_matrix_bytes": 659075040, "estimated_prediction_bytes": 135639000, "estimated_persistent_bytes": 858419608, "estimated_peak_temporary_bytes": 659075040, "estimated_peak_run_bytes": 1517494648, "assumptions": {"dimensions_per_layer": 1024, "stride_sec": 0.02, "frame_upper_bound": 217330, "phone_upper_bound": 24977, "acoustic_hop_sec": 0.01, "matched_frame_width": 128, "matched_phone_width": 128}, "scope": "Planning estimate. Validity, compression and filesystem overhead vary.", "manifest_sha256": "8a59d93e8265c704f05d76eb55d6b340fc12507815c1204bd29476d7f55b0e3e", "available_filesystem_bytes": 204744040448}
+{"event": "storage_progress", "phase": "extract_align", "completed_utterances": 200, "total_utterances": 1522, "resumed_utterances": 200, "utterances_per_second": 0.0, "current_storage_bytes": 399634432, "projected_aligned_storage_bytes": 481647493, "projected_final_storage_bytes": 953629533, "available_filesystem_bytes": 204744040448}
+{"event": "storage_progress", "phase": "extract_align", "completed_utterances": 400, "total_utterances": 1522, "resumed_utterances": 400, "utterances_per_second": 0.0, "current_storage_bytes": 399634432, "projected_aligned_storage_bytes": 524616110, "projected_final_storage_bytes": 922014086, "available_filesystem_bytes": 204744040448}
+{"event": "storage_progress", "phase": "extract_align", "completed_utterances": 600, "total_utterances": 1522, "resumed_utterances": 600, "utterances_per_second": 0.0, "current_storage_bytes": 399634432, "projected_aligned_storage_bytes": 500568023, "projected_final_storage_bytes": 838508463, "available_filesystem_bytes": 204744040448}
+{"event": "storage_progress", "phase": "extract_align", "completed_utterances": 800, "total_utterances": 1522, "resumed_utterances": 800, "utterances_per_second": 0.0, "current_storage_bytes": 399634432, "projected_aligned_storage_bytes": 438078843, "projected_final_storage_bytes": 743087443, "available_filesystem_bytes": 204744040448}
+{"event": "storage_progress", "phase": "extract_align", "completed_utterances": 1000, "total_utterances": 1522, "resumed_utterances": 1000, "utterances_per_second": 0.0, "current_storage_bytes": 399634432, "projected_aligned_storage_bytes": 400747422, "projected_final_storage_bytes": 672717686, "available_filesystem_bytes": 204744040448}
+{"event": "storage_progress", "phase": "extract_align", "completed_utterances": 1200, "total_utterances": 1522, "resumed_utterances": 1200, "utterances_per_second": 0.0, "current_storage_bytes": 399634432, "projected_aligned_storage_bytes": 376878046, "projected_final_storage_bytes": 615007158, "available_filesystem_bytes": 204744040448}
+{"event": "storage_progress", "phase": "extract_align", "completed_utterances": 1400, "total_utterances": 1522, "resumed_utterances": 1400, "utterances_per_second": 0.0, "current_storage_bytes": 399634432, "projected_aligned_storage_bytes": 362028243, "projected_final_storage_bytes": 564292779, "available_filesystem_bytes": 204744040448}
+{"event": "storage_progress", "phase": "extract_align", "completed_utterances": 1522, "total_utterances": 1522, "resumed_utterances": 1522, "utterances_per_second": 0.0, "current_storage_bytes": 399634432, "projected_aligned_storage_bytes": 353509376, "projected_final_storage_bytes": 535273432, "available_filesystem_bytes": 204744040448}
+{
+  "report": "/mnt/data1/guest/mari/AcousticXEUS/experiments/phase2/probes/pilot-compact/reports/report.json",
+  "run_identity": "809650217dde6993a236079159af8a17237a3c6e4a0a2ec69e39473702b5f5eb",
+  "resources": {
+    "wall_sec": 2.511833876837045,
+    "persistent_storage_bytes": 399634432,
+    "peak_observed_storage_bytes": 399634432,
+    "process_peak_rss_bytes": 303091712,
+    "gpu_memory": null,
+    "measurement_scope": "Storage sampled at artifact boundaries. RSS is process-lifetime peak."
+  }
+}

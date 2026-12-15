@@ -1,0 +1,132 @@
+{
+  "metrics": {
+    "historical": {
+      "errors": 1215,
+      "reference_phones": 2843,
+      "per": 0.42736545902215967
+    },
+    "oracle": {
+      "errors": 1008,
+      "reference_phones": 2843,
+      "per": 0.354555047485051
+    },
+    "neural": {
+      "errors": 1193,
+      "reference_phones": 2843,
+      "per": 0.41962715441435106
+    },
+    "neural_acoustic": {
+      "errors": 1195,
+      "reference_phones": 2843,
+      "per": 0.42033063665142456
+    }
+  },
+  "weights": {
+    "neural": {
+      "ctc": 8.44894848053825,
+      "length": 4.197427920437896,
+      "duration": 1.5104070949833701
+    },
+    "neural_acoustic": {
+      "ctc": 8.453022599413288,
+      "length": 4.188701607271652,
+      "duration": 1.5131865889240488,
+      "contrast": -0.3549344791135114
+    }
+  },
+  "delta_per": 0.0007034822370735139,
+  "speaker_bootstrap_ci95": [
+    0.0,
+    0.0017353955935999726
+  ],
+  "fit_utterances": 783,
+  "dev_speakers": 13,
+  "historical_full_development": {
+    "utterances": 200,
+    "phones": 3469,
+    "greedy_errors": 1448,
+    "oracle_errors": 1213,
+    "greedy_per": 41.74113577399827,
+    "oracle_per": 34.96684923609109
+  },
+  "evaluation_subset": {
+    "utterances": 183,
+    "phones": 2843,
+    "greedy_errors": 1215,
+    "oracle_errors": 1008,
+    "greedy_per": 42.736545902215965,
+    "oracle_per": 35.4555047485051
+  },
+  "historical_calibrated_subset": {
+    "phones": 2843,
+    "errors": 1195,
+    "per": 42.03306366514246
+  },
+  "acoustic_training_utterances": 217,
+  "acoustic_training_phones": 3314,
+  "acoustic_supported_phone_types": 98,
+  "settings": {
+    "seed": 3001,
+    "beam": 16,
+    "prune": 16,
+    "regularization": 1.0,
+    "repetitions": 2000,
+    "neural": [
+      "ctc",
+      "length",
+      "duration"
+    ],
+    "acoustic": [
+      "contrast"
+    ]
+  },
+  "metric_units": "metrics.per, delta_per, bootstrap CI are fractions; reproduction PER is percent",
+  "provenance": {
+    "fit.jsonl": "88e95a3ff8a2aa49c855f9b550d3e17d64a4eca21edc603b8543add092deaa12",
+    "dev.jsonl": "034e92d038c3a298b6a6268288dcd1ab630f3595a98860a84ca06849ade35254"
+  },
+  "shuffled_control": {
+    "metrics": {
+      "historical": {
+        "errors": 1215,
+        "reference_phones": 2843,
+        "per": 0.42736545902215967
+      },
+      "oracle": {
+        "errors": 1008,
+        "reference_phones": 2843,
+        "per": 0.354555047485051
+      },
+      "neural": {
+        "errors": 1193,
+        "reference_phones": 2843,
+        "per": 0.41962715441435106
+      },
+      "neural_acoustic": {
+        "errors": 1194,
+        "reference_phones": 2843,
+        "per": 0.4199788955328878
+      }
+    },
+    "weights": {
+      "neural": {
+        "ctc": 8.44894848053825,
+        "length": 4.197427920437896,
+        "duration": 1.5104070949833701
+      },
+      "neural_acoustic": {
+        "ctc": 8.448991517744634,
+        "length": 4.19704195856699,
+        "duration": 1.5108335745881611,
+        "shuffled_contrast": 0.04201231249533985
+      }
+    },
+    "delta_per": 0.00035174111853675694,
+    "speaker_bootstrap_ci95": [
+      0.0,
+      0.0009773186478086327
+    ],
+    "fit_utterances": 783,
+    "dev_speakers": 13
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "models": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+  ],
+  "specs": {
+    "E0": {
+      "groups": [],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Neural-only control"
+    },
+    "E1": {
+      "groups": [],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": true,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Residual refinement"
+    },
+    "E2": {
+      "groups": [],
+      "boundary_supervision": "acoustic",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Original acoustic boundary teacher"
+    },
+    "E3": {
+      "groups": [],
+      "boundary_supervision": "acoustic",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Training-selected refined boundary teacher"
+    },
+    "E4": {
+      "groups": [],
+      "boundary_supervision": "acoustic",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": true,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Residual refinement plus refined acoustic boundaries"
+    },
+    "E5": {
+      "groups": [],
+      "boundary_supervision": "combined",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": true,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Residual refinement plus agreement-gated combined boundaries"
+    }
+  },
+  "reference_run": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-acoustic-ablations-v1/workflow",
+  "cohort_run": "/mnt/data1/guest/mari/AcousticXEUS-phase3b/experiments/phase3b/pilot-v3",
+  "neural_run": "/mnt/data1/guest/mari/AcousticXEUS-phase3b/experiments/phase3b/pilot-v3",
+  "config_sha256": "d143f111b17a45177365f4139ed0aabdf548f080860a638f116ab20902fa7e25",
+  "device": "cuda",
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 3301,
+  "refined_teacher_source": "1ee42b8:results/boundary-teacher-refinement-v1/selected_configs.json:best_f1",
+  "refined_teacher": {
+    "smoothing_sec": 0.01,
+    "minimum_separation_sec": 0.03,
+    "peak_threshold": 0.25,
+    "target_width_sec": 0.02
+  },
+  "combined_policy": "agreement-gated overlap; verified labels unchanged",
+  "code": {
+    "scripts/phase3d_residual_boundary.py": "6d1a5500886fd41bf730a36184e5f1e9596ac4303bbd89307063e75a25d62dbd",
+    "scripts/phase3d_weight_sweep.py": "8656e4862371491985b09b211f2e5ba101391fee07983d090457f0984406cec0",
+    "scripts/phase3d_ablations.py": "e084836fc88579579a8389fa03010484b097aa42537af8a1f4b67edab150bf80",
+    "scripts/phase3d_phonetic_followup.py": "b01c81647cb3ba741fd35a9b5c4b8266a79a3b186f22cdc61d7d557b5fd3ce1b",
+    "src/phase3d/__init__.py": "a22502ecd7f82fdb3b268f01a04610b69e71890b35758efc528126794a4df98e",
+    "src/phase3d/boundary.py": "e4a446fbfb5280fe6a31830b9e71e8f4f5929479ca5f5109aac979469a5672fe",
+    "src/phase3d/cache.py": "796134f28bc7c07757fe2293669e32bf4cdc4860610f8372f8fa1f412e2f1bd6",
+    "src/phase3d/data.py": "c1bb98a680835a197c3c4287de125c4a906fa8774ebf14d5cf28d9992cd6f2ed",
+    "src/phase3d/evaluation.py": "81481f7ae8e555d75fe85b4b06106f64d463118165799aa8e5144edefc580347",
+    "src/phase3d/experiments.py": "a10949cc513b7fc2247af5dd4529da797643cf09cc41ff3477e9dcbac3aba962",
+    "src/phase3d/gradient_diagnostics.py": "2a908c9d5e17ad81f812c19199669bbf1caabfb56ceafb9071a35bb6115635ec",
+    "src/phase3d/inference.py": "cb629e1bf8f4a864f7f9b0d3cbbe4bb159d83b2f1044c70f84dcd4f415d8d42d",
+    "src/phase3d/losses.py": "756aeeebaefadc029f465a2f09d18cff1fb28ff73111767c811aed402ad0bd9a",
+    "src/phase3d/model.py": "c580f4fb4c7c1c87ad0fed0ef6bac1f2713a4b292ee277bdc62334fc287c92d8",
+    "src/phase3d/post_training.py": "b304d954eb921a44cb862b9b057e8c9f8435687755a578a8d352970b940ac91e",
+    "src/phase3d/reporting.py": "8d23752e875cf9e6db633de2cd95b65b0de2ca2f4894b521d6ca6036d301d329",
+    "src/phase3d/residual_boundary.py": "cc9acb74dc80828349a1708dcc72e6f0a1aac7694e6e8d8da4f246e34447d537",
+    "src/phase3d/targets.py": "9817b7bdfbc2077f189803fb8c8e23e5a26d5c2c8b9efc10735dd36e0532b8c1",
+    "src/phase3d/training.py": "b3231ac525842e12ac69785f9ae66565a5fe7a80692a02819bec65550a39c264",
+    "src/phase3d/workflow.py": "e8e39815f677f4405b14f4827acea4a9e32054562b390339457db0e084e6eca7"
+  }
+}

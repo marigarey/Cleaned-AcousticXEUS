@@ -1,0 +1,22 @@
+{"time_unix": 1797192508.502527, "stage": "preflight", "status": "started"}
+{"time_unix": 1797192508.540914, "stage": "preflight", "status": "completed", "seconds": 0.03833443904295564, "backbone_forward_counts": {}}
+{"time_unix": 1797192508.5410058, "stage": "prepare", "status": "started"}
+{"time_unix": 1797192511.461558, "stage": "prepare", "status": "completed", "seconds": 2.9205181882716715, "backbone_forward_counts": {}}
+{"time_unix": 1797192511.465563, "stage": "readiness", "status": "started"}
+{"time_unix": 1797192511.5683782, "stage": "readiness", "status": "completed", "seconds": 0.10278409533202648, "backbone_forward_counts": {}}
+{"time_unix": 1797192511.5726037, "stage": "estimate", "status": "started"}
+{"time_unix": 1797192525.7880104, "stage": "estimate", "status": "completed", "seconds": 14.215373934712261, "backbone_forward_counts": {"geometry_probe": 1}}
+{"time_unix": 1797192525.7921202, "stage": "extract", "status": "started"}
+{"time_unix": 1797192533.2697277, "stage": "extract", "status": "completed", "seconds": 7.477581915911287, "backbone_forward_counts": {}}
+{"time_unix": 1797192533.2738707, "stage": "acoustic", "status": "started"}
+{"time_unix": 1797192562.7770147, "stage": "acoustic", "status": "completed", "seconds": 29.50311230076477, "backbone_forward_counts": {}}
+{"time_unix": 1797192562.7811358, "stage": "normalize", "status": "started"}
+{"time_unix": 1797192565.413894, "stage": "normalize", "status": "completed", "seconds": 2.6327319787815213, "backbone_forward_counts": {}}
+{"time_unix": 1797192567.2215338, "stage": "train", "status": "started"}
+{"time_unix": 1797195186.9475024, "stage": "train", "status": "completed", "seconds": 2619.7259125760756, "backbone_forward_counts": {}}
+{"time_unix": 1797195186.9623935, "stage": "select", "status": "started"}
+{"time_unix": 1797195187.0079033, "stage": "select", "status": "completed", "seconds": 0.045480513013899326, "backbone_forward_counts": {}}
+{"time_unix": 1797195187.0239167, "stage": "calibrate", "status": "started"}
+{"time_unix": 1797196955.1001685, "stage": "calibrate", "status": "completed", "seconds": 1768.076218741946, "backbone_forward_counts": {}}
+{"time_unix": 1797196955.1162114, "stage": "evaluate", "status": "started"}
+{"time_unix": 1797198425.2416134, "stage": "evaluate", "status": "completed", "seconds": 1470.1253624288365, "backbone_forward_counts": {}}

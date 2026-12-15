@@ -1,0 +1,50 @@
+{
+  "acoustic": {
+    "fingerprint": "9644430751d3871bae3229ed50b6b9061f5f7da516db6a2c863ed6672530171f",
+    "sha256": "5b4b23cfa3317fd3d7785e007adf5a6d42073e3170e1b7847e95f25deceeea43"
+  },
+  "calibrate": {
+    "fingerprint": "a847014a9f8445725a0aa926f24f27d129cae77a372b427c9ce6b2bf65fa61a3",
+    "sha256": "a20b33c9a90348154015d8c0a909a8fc770fa07b05072602e2d2af7c5186b604"
+  },
+  "estimate": {
+    "fingerprint": "83d903c202aca70844968d891ff1ec48bae196520ec01fe9ffe53ed2f59b7721",
+    "sha256": "0fe9d67d10c396ddaefcb5f4daddd68e12a0663bca8084fd089024c2cbae3653"
+  },
+  "evaluate": {
+    "fingerprint": "510a6ce832b82e3e01c2fac7e2d45b8d2c2e4740da711a21e402b7536058e6ac",
+    "sha256": "addbc42fab05cdbc4d3ab1c8b89d8e6c7e0680d7a6cb9ac0721d5af3dfa0a89b"
+  },
+  "extract": {
+    "fingerprint": "3104fb5c128f3ade0090f9666fcef662986b6308a24beec869eacb91f995a27d",
+    "sha256": "f4cefb717ebaef300c1957b8e21e2ce9c8d57da17e9d58e9466fbf5f7f965eb7"
+  },
+  "normalize": {
+    "fingerprint": "d6f5af43586cde0625a3789d76bd32340134efa579bbe6645e4880d067a40dfb",
+    "sha256": "14ee78b9ec43823b47f3140c33c159efca96f2a5b570a31ba7f8751e953623c9"
+  },
+  "preflight": {
+    "fingerprint": "1267a7c954068e55894397d45f0dcb46768a3d8460ad89bdb2c94d5e980b0c1d",
+    "sha256": "e04a47ac40400f7cd487dd6421e0b5a59f027e65c0dce4dfdefb00387858c67b"
+  },
+  "prepare": {
+    "fingerprint": "4d1e10eb05bb456812da1b6ba0c96d4266d9aa96bac3b88dd7124a1b5534fb5f",
+    "sha256": "6c34c8f091a8fd74bc26a6fd1bd357b34097a3474404fe670da9f8b5455bb63c"
+  },
+  "readiness": {
+    "fingerprint": "ee0cc397abd1e8618f4e83d446a952027c1cc501a6ca2ef95d3102fb2b1119d1",
+    "sha256": "bc7185ea40919dc828571c525c33a04d3039ccbca87904ea645980c30b56b9da"
+  },
+  "robustness": {
+    "fingerprint": "eac04ccfb2120015663383ede29f99cad4afa79eb398c169833554876894edaf",
+    "sha256": "55c8333449e2181be2ed684188ecd9fcb2397823aa3e57454f060d4a306d8cdc"
+  },
+  "select": {
+    "fingerprint": "2dc5645ba76622a4bc9f1ce66480548972ea08925102fa738ebcf46479c5b1ce",
+    "sha256": "67ce652ac9aac29b9292e9af3b7955ebac5ae31aff67dded66cd7d83243e0dd4"
+  },
+  "train": {
+    "fingerprint": "cf67e0b684b8b49517e8679b89719e308c975fcb30436a1b52e97b0279424c4f",
+    "sha256": "1439040912feaa5ba9ec6bd7e943d2c22219ed346518bc704c5de36cdb07cca5"
+  }
+}

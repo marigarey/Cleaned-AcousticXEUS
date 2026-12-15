@@ -1,0 +1,16 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "/mnt/data1/guest/mari/AcousticXEUS/scripts/export_wav2ipa_supervision.py", line 789, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/data1/guest/mari/AcousticXEUS/scripts/export_wav2ipa_supervision.py", line 785, in main
+    export(args)
+    ~~~~~~^^^^^^
+  File "/mnt/data1/guest/mari/AcousticXEUS/scripts/export_wav2ipa_supervision.py", line 742, in export
+    report = _execute(args, output, root, benchmark=False)
+  File "/mnt/data1/guest/mari/AcousticXEUS/scripts/export_wav2ipa_supervision.py", line 671, in _execute
+    flock(lock, LOCK_EX | LOCK_NB)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+8596808193018, "rolling_window_sec": 60, "eta_sec": 52.52095295094594, "completed_recording_groups": 156, "total_recording_groups": 297, "failed_examples": 0, "resumed_examples": 0, "elapsed_sec": 69.0186994979158, "phase_seconds": {"annotation_lookup": 11.333723407704383, "hashing": 20.778892788104713, "audio_verification": 11.248566172085702, "metadata_access": 43.67609987175092, "serialization": 7.204090727958828}}
+{"event": "complete", "completed_examples": 36931, "remaining_examples": 0, "percent_completed": 100.0, "examples_per_sec": 345.06882210619005, "rolling_examples_per_sec": 489.07735702690354, "rolling_window_sec": 60, "eta_sec": 0.0, "completed_recording_groups": 297, "total_recording_groups": 297, "failed_examples": 0, "resumed_examples": 0, "elapsed_sec": 107.02502699196339, "phase_seconds": {"annotation_lookup": 15.073206608649343, "hashing": 37.82599860383198, "audio_verification": 21.195036749821156, "metadata_access": 55.11809535184875, "serialization": 25.334326509851962}}

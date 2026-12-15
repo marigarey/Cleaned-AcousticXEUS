@@ -1,0 +1,15 @@
+{
+  "reference": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-gradient-diagnostics-v1",
+  "cache_identity": "aa1b4264e5a482a7ea84ea395e65844eb18809f26fc57813d880c978834291e3",
+  "config_sha256": "d143f111b17a45177365f4139ed0aabdf548f080860a638f116ab20902fa7e25",
+  "source_state_sha256": "ddc1c8f4d531481f54b1e00537a669a8dfd873fd7b851486ced8eaf4e1723c40",
+  "concurrent_manifest_sha256": "bdc3fc72ff81fc24ebe71cf5d152385c91a9db38db62208c060e664c6af60921",
+  "stability_sha256": "5d343409989130b76699e2e32d6afb9feb34d5b5f85be538d71d7100216dc1f9",
+  "seed": 3301,
+  "frames_per_phone": 3,
+  "iterations": 3,
+  "minimum_support": 100,
+  "task": "all",
+  "protected": false,
+  "implementation_sha256": "a91f59403ca03d8988047775a0e0a68130ad0e64a649891debd5ef717e335e65"
+}

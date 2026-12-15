@@ -1,0 +1,30 @@
+{
+  "backbone": "ad58bf20a60e9d0380327bd8b2d0e8e90a9b8de2adccbfb479f9b21ea85eda18",
+  "b2_variant": "Phase7 U0 (B2 architecture)",
+  "heads": {
+    "B2": {
+      "sha256": "eddbde8c541154a1fbf34628561e2036ba4db06ae85f07a76c775841c602db20",
+      "decoder": {
+        "beam_width": 8,
+        "blank_bias": -0.5,
+        "decoder": "beam",
+        "micro_per": 44.761106454316845,
+        "temperature": 1.0
+      }
+    },
+    "U5": {
+      "sha256": "cc6033e453c788d896a8627d6644884b79bf259dbaa159e265c6aad1df16a01a",
+      "decoder": {
+        "beam_width": 8,
+        "blank_bias": -0.5,
+        "decoder": "beam",
+        "micro_per": 43.6155350656608,
+        "temperature": 1.1
+      }
+    }
+  },
+  "original_decoder": "greedy",
+  "input": "/mnt/data1/guest/mari/acousticxeus/transcription-queue/minionese-segmented-v1",
+  "max_seconds": 30.0,
+  "implementation": "0998ba768a188d67eb7140c3e1f103b1a601a28bf1751420350a1811bcdcbe15"
+}

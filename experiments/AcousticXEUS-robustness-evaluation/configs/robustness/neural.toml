@@ -1,0 +1,125 @@
+# Copy this file and replace every /path/to value with a verified Bascom path.
+[run]
+comparison = "neural"
+mode = "pilot" # smoke, pilot, intermediate, full
+seed = 4701
+device = "cuda"
+cache_dir = "/path/to/shared/huggingface-cache"
+observation_cache_entries = 2
+
+[cohort]
+# Phase 3B frontend-intermediate run directory or its prepare.json.
+source = "/path/to/experiments/phase3b/frontend-intermediate"
+partition = "development"
+# limit = 50 # mode defaults: smoke=8, pilot=50, intermediate=500, full=all
+
+[bootstrap]
+repetitions = 2000
+seed = 4701
+
+[[models]]
+name = "B0"
+source = "original"
+decoder_modes = ["greedy"]
+equivalence_predictions = "/path/to/experiments/phase3b/frontend-intermediate/evaluate.json"
+
+[[models]]
+name = "B1"
+source = "/path/to/experiments/phase3b/frontend-intermediate"
+experiment = "B1"
+workflow_config = "configs/phase3b/workflow.toml"
+decoder_modes = ["greedy", "calibrated"]
+
+[[models]]
+name = "B2"
+source = "/path/to/experiments/phase3b/frontend-intermediate"
+experiment = "B2"
+workflow_config = "configs/phase3b/workflow.toml"
+decoder_modes = ["greedy", "calibrated"]
+
+[[models]]
+name = "B3"
+source = "/path/to/experiments/phase3b/frontend-intermediate"
+experiment = "B3"
+workflow_config = "configs/phase3b/workflow.toml"
+decoder_modes = ["greedy", "calibrated"]
+
+[[models]]
+name = "B3-R-SPAN"
+source = "/path/to/experiments/phase3b/frontend-intermediate"
+experiment = "B3-R-SPAN"
+workflow_config = "configs/phase3b/workflow.toml"
+decoder_modes = ["greedy", "calibrated"]
+
+[[comparisons]]
+family = "neural-representation"
+model = "B2"
+control = "B1"
+decoder_mode = "greedy"
+
+[[comparisons]]
+family = "neural-representation"
+model = "B3"
+control = "B1"
+decoder_mode = "greedy"
+
+[[comparisons]]
+family = "known-span-supervision"
+model = "B3-R-SPAN"
+control = "B3"
+decoder_mode = "greedy"
+
+[[perturbations]]
+name = "clean"
+strength = 0.0
+category = "nuisance"
+
+[[perturbations]]
+name = "pitch"
+strength = -2.0
+category = "nuisance"
+
+[[perturbations]]
+name = "pitch"
+strength = 2.0
+category = "nuisance"
+
+[[perturbations]]
+name = "formant"
+strength = 0.9
+category = "phonetic_sensitivity"
+
+[[perturbations]]
+name = "formant"
+strength = 1.1
+category = "phonetic_sensitivity"
+
+[[perturbations]]
+name = "noise"
+strength = 10.0
+category = "nuisance"
+
+[[perturbations]]
+name = "reverberation"
+strength = 0.4
+category = "nuisance"
+
+[[perturbations]]
+name = "speaking_rate"
+strength = 0.9
+category = "phonetic_sensitivity"
+
+[[perturbations]]
+name = "speaking_rate"
+strength = 1.1
+category = "phonetic_sensitivity"
+
+[[perturbations]]
+name = "gain"
+strength = -6.0
+category = "nuisance"
+
+[[perturbations]]
+name = "lowpass"
+strength = 4000.0
+category = "nuisance"

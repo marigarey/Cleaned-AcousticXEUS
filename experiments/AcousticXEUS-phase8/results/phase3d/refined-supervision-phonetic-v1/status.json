@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "source": "/mnt/data1/guest/mari/acousticxeus/phase3d/refined-supervision-v1",
+  "models": 13,
+  "evaluations": 26,
+  "common_cohort_utterances": 200,
+  "retrained": false,
+  "development_only": true
+}

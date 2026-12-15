@@ -1,0 +1,15 @@
+{
+  "reference_run": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-gradient-diagnostics-v1",
+  "cache_dir": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-gradient-diagnostics-v1/acoustics",
+  "cache_identity": "aa1b4264e5a482a7ea84ea395e65844eb18809f26fc57813d880c978834291e3",
+  "config_sha256": "d143f111b17a45177365f4139ed0aabdf548f080860a638f116ab20902fa7e25",
+  "sample_frames": 10000,
+  "seed": 3301,
+  "partitions": [
+    "training",
+    "development"
+  ],
+  "records": 1200,
+  "protected": false,
+  "source_state_sha256": "ddc1c8f4d531481f54b1e00537a669a8dfd873fd7b851486ced8eaf4e1723c40"
+}

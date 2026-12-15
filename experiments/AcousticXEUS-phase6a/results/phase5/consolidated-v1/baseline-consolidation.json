@@ -1,0 +1,70 @@
+{
+  "scope": "local checkpoint candidates in supplied historical run; not cross-branch consolidation",
+  "selected": "D7",
+  "historical_candidates": {
+    "B0": {
+      "greedy_per": 51.0521764197175,
+      "calibrated_per": 51.0521764197175
+    },
+    "D-pm": {
+      "greedy_per": 41.59700201787258,
+      "calibrated_per": 41.222254251945806
+    },
+    "D-shuffled": {
+      "greedy_per": 41.769962525223406,
+      "calibrated_per": 41.36638800807149
+    },
+    "D0": {
+      "greedy_per": 41.74113577399827,
+      "calibrated_per": 41.19342750072067
+    },
+    "D1": {
+      "greedy_per": 41.683482271547994,
+      "calibrated_per": 41.27990775439608
+    },
+    "D11": {
+      "greedy_per": 41.769962525223406,
+      "calibrated_per": 41.33756125684636
+    },
+    "D12": {
+      "greedy_per": 41.798789276448545,
+      "calibrated_per": 41.36638800807149
+    },
+    "D13": {
+      "greedy_per": 41.769962525223406,
+      "calibrated_per": 41.222254251945806
+    },
+    "D2": {
+      "greedy_per": 41.74113577399827,
+      "calibrated_per": 41.30873450562122
+    },
+    "D3": {
+      "greedy_per": 41.769962525223406,
+      "calibrated_per": 41.27990775439608
+    },
+    "D4": {
+      "greedy_per": 41.82761602767368,
+      "calibrated_per": 41.39521475929663
+    },
+    "D5": {
+      "greedy_per": 41.798789276448545,
+      "calibrated_per": 41.36638800807149
+    },
+    "D6": {
+      "greedy_per": 41.769962525223406,
+      "calibrated_per": 41.25108100317094
+    },
+    "D7": {
+      "greedy_per": 41.74113577399827,
+      "calibrated_per": 41.164600749495534
+    },
+    "D8": {
+      "greedy_per": 41.769962525223406,
+      "calibrated_per": 41.25108100317094
+    },
+    "D9": {
+      "greedy_per": 41.712309022773134,
+      "calibrated_per": 41.27990775439608
+    }
+  }
+}

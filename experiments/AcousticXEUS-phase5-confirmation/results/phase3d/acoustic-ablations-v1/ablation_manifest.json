@@ -1,0 +1,232 @@
+{
+  "suite": "core",
+  "models": [
+    "D0",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D11",
+    "D12",
+    "D13",
+    "D6",
+    "D7",
+    "D8",
+    "D9",
+    "D-shuffled",
+    "D-pm"
+  ],
+  "specs": {
+    "D0": {
+      "groups": [],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Matched C0 neural-only baseline"
+    },
+    "D1": {
+      "groups": [
+        "pitch"
+      ],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Pitch reconstruction"
+    },
+    "D2": {
+      "groups": [
+        "formants"
+      ],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Formant reconstruction"
+    },
+    "D3": {
+      "groups": [
+        "spectral"
+      ],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Spectral reconstruction"
+    },
+    "D4": {
+      "groups": [
+        "energy",
+        "harmonicity",
+        "temporal"
+      ],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Energy, harmonicity, and temporal reconstruction"
+    },
+    "D5": {
+      "groups": [
+        "pitch",
+        "formants",
+        "spectral",
+        "energy",
+        "harmonicity",
+        "temporal"
+      ],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "All acoustic reconstruction groups"
+    },
+    "D11": {
+      "groups": [
+        "energy"
+      ],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Energy reconstruction"
+    },
+    "D12": {
+      "groups": [
+        "harmonicity"
+      ],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Harmonicity reconstruction"
+    },
+    "D13": {
+      "groups": [
+        "temporal"
+      ],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Temporal reconstruction"
+    },
+    "D6": {
+      "groups": [],
+      "boundary_supervision": "annotated",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Verified boundary supervision"
+    },
+    "D7": {
+      "groups": [],
+      "boundary_supervision": "acoustic",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Acoustic boundary distillation"
+    },
+    "D8": {
+      "groups": [],
+      "boundary_supervision": "combined",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Combined boundary supervision"
+    },
+    "D9": {
+      "groups": [
+        "pitch",
+        "formants",
+        "spectral",
+        "energy",
+        "harmonicity",
+        "temporal"
+      ],
+      "boundary_supervision": "combined",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Reconstruction and combined boundary supervision"
+    },
+    "D-shuffled": {
+      "groups": [
+        "pitch",
+        "formants",
+        "spectral",
+        "energy",
+        "harmonicity",
+        "temporal"
+      ],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": true,
+      "parameter_match": false,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Deterministically shuffled acoustic targets"
+    },
+    "D-pm": {
+      "groups": [],
+      "boundary_supervision": "none",
+      "articulatory": false,
+      "shuffle": false,
+      "parameter_match": true,
+      "normalization": "standard",
+      "include_unannotated": false,
+      "description": "Parameter-matched neural-only control"
+    }
+  },
+  "config_sha256": "d143f111b17a45177365f4139ed0aabdf548f080860a638f116ab20902fa7e25",
+  "reference_run": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-gradient-diagnostics-v1",
+  "cohort_run": "/mnt/data1/guest/mari/AcousticXEUS-phase3b/experiments/phase3b/pilot-v3",
+  "neural_run": "/mnt/data1/guest/mari/AcousticXEUS-phase3b/experiments/phase3b/pilot-v3",
+  "device": "cuda",
+  "losses": {
+    "acoustic_weight": 0.02,
+    "boundary_weight": 0.05,
+    "acoustic_boundary_weight": 0.02,
+    "articulatory_weight": 0.1,
+    "huber_delta": 1.0,
+    "minimum_boundary_reliability": 0.25,
+    "group_weights": {
+      "pitch": 1.0,
+      "formants": 1.0,
+      "spectral": 1.0,
+      "energy": 1.0,
+      "harmonicity": 1.0,
+      "temporal": 1.0
+    }
+  },
+  "git_commit": "2351f10d20c0df09f4390b4e162a2c7a1a65f645",
+  "script_sha256": "e084836fc88579579a8389fa03010484b097aa42537af8a1f4b67edab150bf80"
+}

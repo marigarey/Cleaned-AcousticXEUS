@@ -1,0 +1,31 @@
+[inference]
+execution_mode = "full" # full, fixed, auto
+decoder_mode = "frozen" # frozen or uncalibrated greedy
+maximum_chunk_sec = 30.0
+context_sec = 1.0
+overlap_sec = 0.5
+normalize = false
+resident_model_reduction = false
+# exit_layer = 12 # fixed only
+# validation = "/path/to/device/equivalence.json"
+# resident_validation = "/path/to/resident/equivalence.json"
+
+[equivalence]
+atol = 0.00001
+rtol = 0.00001
+limit = 24
+seed = 4901
+chunk_seconds = 8.0
+
+[benchmark]
+warmups = 2
+repetitions = 3
+limit = 18
+seed = 4901
+format = "json"
+textgrid = true
+decoder_mode = "frozen"
+chunk_seconds = 30.0
+context_sec = 1.0
+overlap_sec = 0.5
+resident_model_reduction = false

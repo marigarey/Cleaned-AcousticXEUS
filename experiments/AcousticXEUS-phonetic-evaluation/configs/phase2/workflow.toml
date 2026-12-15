@@ -1,0 +1,90 @@
+[variables]
+output_root = "experiments/phase2/remaining/{mode}"
+device = "cuda"
+baseline_config = "configs/baseline_cuda.toml"
+preflight_config = "configs/phase2/preflight.toml"
+synthesis_config = "configs/phase2/synthesis.toml"
+frozen_manifest = "/REPLACE/doreco-frozen.jsonl"
+span_manifest = "/REPLACE/known-spans.jsonl"
+phoneticxeus_frozen = "/REPLACE/phoneticxeus-frozen.jsonl"
+allosaurus_frozen = "/REPLACE/allosaurus-frozen.jsonl"
+wav2ipa_frozen = "/REPLACE/wav2ipa-frozen.jsonl"
+phoneticxeus_spans = "/REPLACE/phoneticxeus-spans.jsonl"
+allosaurus_spans = "/REPLACE/allosaurus-spans.jsonl"
+wav2ipa_spans = "/REPLACE/wav2ipa-spans.jsonl"
+phoneticxeus_vocabulary = "/REPLACE/phoneticxeus-vocabulary.txt"
+allosaurus_vocabulary = "/REPLACE/allosaurus-vocabulary.txt"
+wav2ipa_vocabulary = "/REPLACE/wav2ipa-vocabulary.txt"
+training_catalog = "/REPLACE/training-provenance.json"
+evaluation_catalog = "/REPLACE/evaluation-provenance.json"
+
+[device_configs]
+cpu = "configs/baseline.toml"
+cuda = "configs/baseline_cuda.toml"
+auto = "configs/baseline_cuda.toml"
+
+[stages.preflight]
+dependencies = []
+command = ["-m", "src.diagnostics.preflight", "--config", "{preflight_config}", "--output", "{output_root}/preflight.json"]
+outputs = ["{output_root}/preflight.json"]
+estimated_storage_bytes = 1000000
+
+[stages.robustness]
+dependencies = ["preflight"]
+inputs = ["{frozen_manifest}", "{baseline_config}"]
+command = ["-m", "src.robustness.benchmark", "--manifest", "{frozen_manifest}", "--config", "{baseline_config}", "--output", "{output_root}/robustness", "--condition", "pitch=-2", "--condition", "pitch=2", "--condition", "formant=0.9", "--condition", "formant=1.1", "--condition", "gain=-12", "--condition", "gain=6", "--condition", "speaking_rate=0.9", "--condition", "speaking_rate=1.1", "--condition", "noise=10", "--condition", "reverberation=0.4", "--condition", "lowpass=4000"]
+smoke_args = ["--limit", "4"]
+pilot_args = ["--limit", "100"]
+outputs = ["{output_root}/robustness/robustness.json", "{output_root}/robustness/robustness_rows.jsonl"]
+estimated_storage_bytes = 100000000
+
+[stages.comparison_frozen]
+dependencies = ["preflight"]
+optional = true
+inputs = ["{phoneticxeus_frozen}", "{allosaurus_frozen}", "{wav2ipa_frozen}"]
+command = ["-m", "src.evaluation.comparison", "--artifact", "phoneticxeus={phoneticxeus_frozen}", "--artifact", "allosaurus={allosaurus_frozen}", "--artifact", "wav2ipa={wav2ipa_frozen}", "--output", "{output_root}/comparison/frozen.json"]
+smoke_args = ["--bootstrap-repetitions", "100"]
+pilot_args = ["--bootstrap-repetitions", "500"]
+outputs = ["{output_root}/comparison/frozen.json"]
+estimated_storage_bytes = 50000000
+
+[stages.comparison_known_spans]
+dependencies = ["preflight"]
+optional = true
+inputs = ["{phoneticxeus_spans}", "{allosaurus_spans}", "{wav2ipa_spans}"]
+command = ["-m", "src.evaluation.comparison", "--artifact", "phoneticxeus={phoneticxeus_spans}", "--artifact", "allosaurus={allosaurus_spans}", "--artifact", "wav2ipa={wav2ipa_spans}", "--output", "{output_root}/comparison/known-spans.json"]
+smoke_args = ["--bootstrap-repetitions", "100"]
+pilot_args = ["--bootstrap-repetitions", "500"]
+outputs = ["{output_root}/comparison/known-spans.json"]
+estimated_storage_bytes = 50000000
+
+[stages.profiling]
+dependencies = ["preflight"]
+inputs = ["{frozen_manifest}", "{baseline_config}"]
+command = ["-m", "src.profiling.benchmark", "--config", "{baseline_config}", "--manifest", "{frozen_manifest}", "--output", "{output_root}/profiling"]
+smoke_args = ["--real-corpus-limit", "2"]
+pilot_args = ["--real-corpus-limit", "10"]
+full_args = ["--real-corpus-limit", "25"]
+outputs = ["{output_root}/profiling/profile.json"]
+estimated_storage_bytes = 10000000
+
+[stages.inventory]
+dependencies = ["preflight"]
+inputs = ["{frozen_manifest}", "{phoneticxeus_vocabulary}", "{allosaurus_vocabulary}", "{wav2ipa_vocabulary}"]
+command = ["-m", "src.datasets.inventory_audit", "--manifest", "{frozen_manifest}", "--phoneticxeus-vocabulary", "{phoneticxeus_vocabulary}", "--allosaurus-vocabulary", "{allosaurus_vocabulary}", "--wav2ipa-vocabulary", "{wav2ipa_vocabulary}", "--output", "{output_root}/inventory/report.json"]
+outputs = ["{output_root}/inventory/report.json"]
+estimated_storage_bytes = 10000000
+
+[stages.provenance]
+dependencies = ["preflight"]
+inputs = ["{training_catalog}", "{evaluation_catalog}"]
+command = ["-m", "src.datasets.provenance_audit", "--training-catalog", "{training_catalog}", "--evaluation-catalog", "{evaluation_catalog}", "--output", "{output_root}/provenance/report.json"]
+outputs = ["{output_root}/provenance/report.json"]
+estimated_storage_bytes = 10000000
+
+[stages.synthesis]
+dependencies = []
+inputs = ["{synthesis_config}"]
+command = ["-m", "src.diagnostics.synthesis", "--config", "{synthesis_config}", "--set", "output_root={output_root}", "--output", "{output_root}/synthesis"]
+outputs = ["{output_root}/synthesis/phase2_report.json", "{output_root}/synthesis/phase2_report.md"]
+estimated_storage_bytes = 10000000

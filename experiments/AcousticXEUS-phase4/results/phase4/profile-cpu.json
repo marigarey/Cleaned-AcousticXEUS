@@ -1,0 +1,634 @@
+{
+  "accuracy": {
+    "per": null,
+    "pfer": null,
+    "reason": "No reference manifest was supplied; numerical and prediction equivalence are reported per record."
+  },
+  "benchmark_scope": "complete_live_audio_to_selected_backbone_representation",
+  "cached_prediction_head_benchmark": false,
+  "component_latency": {
+    "acoustic_extraction": null,
+    "backbone_and_selected_ctc_projection": "included_in_records",
+    "decoding": null,
+    "phase3b_or_phase3c_prediction_head": null,
+    "reason": "This benchmark validates the backbone optimization before deployment integration."
+  },
+  "execution": {
+    "actual_truncated_execution": true,
+    "executed_parameters": 368315436,
+    "full_encoder_layers": 19,
+    "total_parameters": 574999596,
+    "trainable_parameters": 574999596,
+    "truncated_encoder_layers": 12
+  },
+  "memory": {
+    "peak_gpu_allocated_bytes": null,
+    "peak_gpu_reserved_bytes": null,
+    "peak_process_rss_bytes": 3611836416
+  },
+  "model": {
+    "checkpoint_sha256": "ad58bf20a60e9d0380327bd8b2d0e8e90a9b8de2adccbfb479f9b21ea85eda18",
+    "config_sha256": "e3a1159d19f0908ecf21053c854e5f1994e90e6339a01025ea081d965d7d5a1b",
+    "device": "cpu",
+    "interctc_conditioning": true,
+    "interctc_layers": [
+      4,
+      8,
+      12
+    ],
+    "model_id": "changelinglab/PhoneticXeus",
+    "parameter_count": 574999596,
+    "precision": "float32",
+    "revision": "3a8d860fa68f8936ceb4196651221215bab9dae4",
+    "sampling_rate": 16000,
+    "snapshot_path": "/mnt/data1/guest/mari/AcousticXEUS/.cache/huggingface/hub/models--changelinglab--PhoneticXeus/snapshots/3a8d860fa68f8936ceb4196651221215bab9dae4",
+    "trainable_parameter_count": 574999596,
+    "upstream_source_revision": "42c114917e669d979252cb9c30eec186135d9d0b",
+    "vocabulary_sha256": "96c70e0f72c02aa882a6cf9083b2e1a007c37ff5890a94afc3bf0039748654c3",
+    "vocabulary_size": 428
+  },
+  "onnx": {
+    "attempted": false,
+    "feasible": null,
+    "reason": "Pinned remote E-Branchformer operators require an opt-in export validation; no substitutions were made."
+  },
+  "precision_compatibility": {
+    "bfloat16": {
+      "device": "cpu",
+      "mode": "bfloat16",
+      "reason": "autocast support",
+      "supported": true
+    },
+    "dynamic_int8": {
+      "device": "cpu",
+      "mode": "dynamic_int8",
+      "reason": "dynamic Linear quantization",
+      "supported": true
+    },
+    "float16": {
+      "device": "cpu",
+      "mode": "float16",
+      "reason": "FP16 CPU inference is not enabled",
+      "supported": false
+    },
+    "float32": {
+      "device": "cpu",
+      "mode": "float32",
+      "reason": "reference_default",
+      "supported": true
+    }
+  },
+  "records": [
+    {
+      "cold": {
+        "full_sec": 0.29205130878835917,
+        "truncated_sec": 1.188639401923865
+      },
+      "duration_sec": 1.0,
+      "equivalence": {
+        "execution": {
+          "actual_truncated_execution": true,
+          "after_norm_applied_to_exit_representation": false,
+          "checkpoint_sha256": "ad58bf20a60e9d0380327bd8b2d0e8e90a9b8de2adccbfb479f9b21ea85eda18",
+          "earlier_interctc_conditioning_preserved": true,
+          "encoder_layers": 19,
+          "exit_layer": 12,
+          "exit_representation_semantics": "encoder_block_output_before_interctc_conditioning",
+          "intermediate_ctc_layers": [
+            4,
+            8,
+            12
+          ],
+          "model_input_samples": 16000,
+          "receptive_field_samples": 400,
+          "selected_layer_conditioning_applied_to_exit_representation": false,
+          "stride_samples": 320,
+          "valid_frames": 49
+        },
+        "layer": 12,
+        "logits": {
+          "atol": 1e-05,
+          "cosine_similarity": 1.0,
+          "equivalent": true,
+          "max_absolute_difference": 0.0,
+          "mean_absolute_difference": 0.0,
+          "rtol": 1e-05,
+          "shape": [
+            49,
+            428
+          ],
+          "shape_match": true
+        },
+        "precision": "float32",
+        "predictions": {
+          "equivalent": true,
+          "full_per": null,
+          "full_tokens": [
+            "m",
+            "a",
+            "j",
+            "a",
+            "j",
+            "i",
+            "n",
+            "i"
+          ],
+          "per_difference": null,
+          "phone_edit_distance": 0,
+          "truncated_per": null,
+          "truncated_tokens": [
+            "m",
+            "a",
+            "j",
+            "a",
+            "j",
+            "i",
+            "n",
+            "i"
+          ]
+        },
+        "representation": {
+          "atol": 1e-05,
+          "cosine_similarity": 0.9999999999999999,
+          "equivalent": true,
+          "max_absolute_difference": 0.0,
+          "mean_absolute_difference": 0.0,
+          "rtol": 1e-05,
+          "shape": [
+            49,
+            1024
+          ],
+          "shape_match": true
+        },
+        "validated": true
+      },
+      "real_time_factor": {
+        "full": 0.23758607106283308,
+        "truncated": 1.1896225182339548
+      },
+      "source_path": "/mnt/data1/guest/mari/wav2ipa/data/processed/doreco/cache/sources/f1ab9eb3f4673edda49241ebc260a5b9ea0cc78e504cc428918bc8406a095f34.wav",
+      "throughput_audio_sec_per_sec": {
+        "full": 4.209000955007735,
+        "truncated": 0.8406027833808514
+      },
+      "warm": {
+        "full": {
+          "count": 5,
+          "mean_sec": 0.23758607106283308,
+          "median_sec": 0.23784499522298574,
+          "p95_sec": 0.23856299091130495,
+          "stddev_sec": 0.0008756012587683989
+        },
+        "truncated": {
+          "count": 5,
+          "mean_sec": 1.1896225182339548,
+          "median_sec": 1.1887379493564367,
+          "p95_sec": 1.193823175970465,
+          "stddev_sec": 0.0022230485702199507
+        }
+      }
+    },
+    {
+      "cold": {
+        "full_sec": 0.9317480400204659,
+        "truncated_sec": 1.6564231319352984
+      },
+      "duration_sec": 4.998,
+      "equivalence": {
+        "execution": {
+          "actual_truncated_execution": true,
+          "after_norm_applied_to_exit_representation": false,
+          "checkpoint_sha256": "ad58bf20a60e9d0380327bd8b2d0e8e90a9b8de2adccbfb479f9b21ea85eda18",
+          "earlier_interctc_conditioning_preserved": true,
+          "encoder_layers": 19,
+          "exit_layer": 12,
+          "exit_representation_semantics": "encoder_block_output_before_interctc_conditioning",
+          "intermediate_ctc_layers": [
+            4,
+            8,
+            12
+          ],
+          "model_input_samples": 79968,
+          "receptive_field_samples": 400,
+          "selected_layer_conditioning_applied_to_exit_representation": false,
+          "stride_samples": 320,
+          "valid_frames": 249
+        },
+        "layer": 12,
+        "logits": {
+          "atol": 1e-05,
+          "cosine_similarity": 1.0,
+          "equivalent": true,
+          "max_absolute_difference": 0.0,
+          "mean_absolute_difference": 0.0,
+          "rtol": 1e-05,
+          "shape": [
+            249,
+            428
+          ],
+          "shape_match": true
+        },
+        "precision": "float32",
+        "predictions": {
+          "equivalent": true,
+          "full_per": null,
+          "full_tokens": [
+            "a",
+            "a",
+            "u",
+            "a",
+            "k",
+            "u",
+            "a",
+            "a",
+            "a",
+            "t",
+            "u",
+            "\u0261\u0324",
+            "\u0261",
+            "u"
+          ],
+          "per_difference": null,
+          "phone_edit_distance": 0,
+          "truncated_per": null,
+          "truncated_tokens": [
+            "a",
+            "a",
+            "u",
+            "a",
+            "k",
+            "u",
+            "a",
+            "a",
+            "a",
+            "t",
+            "u",
+            "\u0261\u0324",
+            "\u0261",
+            "u"
+          ]
+        },
+        "representation": {
+          "atol": 1e-05,
+          "cosine_similarity": 1.0,
+          "equivalent": true,
+          "max_absolute_difference": 0.0,
+          "mean_absolute_difference": 0.0,
+          "rtol": 1e-05,
+          "shape": [
+            249,
+            1024
+          ],
+          "shape_match": true
+        },
+        "validated": true
+      },
+      "real_time_factor": {
+        "full": 0.18423975252655564,
+        "truncated": 0.32889782866629275
+      },
+      "source_path": "/mnt/data1/guest/mari/wav2ipa/data/processed/doreco/cache/sources/b47ea8e254d6d88f14e47e860fa3dadc0e5655bac396f2d0f5d44eb47456202d.wav",
+      "throughput_audio_sec_per_sec": {
+        "full": 5.427710286659573,
+        "truncated": 3.040457895557051
+      },
+      "warm": {
+        "full": {
+          "count": 5,
+          "mean_sec": 0.9208302831277251,
+          "median_sec": 0.921219645999372,
+          "p95_sec": 0.928194141946733,
+          "stddev_sec": 0.0045575243733391845
+        },
+        "truncated": {
+          "count": 5,
+          "mean_sec": 1.6438313476741313,
+          "median_sec": 1.64272982487455,
+          "p95_sec": 1.6491010771133006,
+          "stddev_sec": 0.004240723517548147
+        }
+      }
+    },
+    {
+      "cold": {
+        "full_sec": 1.8547167470678687,
+        "truncated_sec": 2.2693219599314034
+      },
+      "duration_sec": 10.038,
+      "equivalence": {
+        "execution": {
+          "actual_truncated_execution": true,
+          "after_norm_applied_to_exit_representation": false,
+          "checkpoint_sha256": "ad58bf20a60e9d0380327bd8b2d0e8e90a9b8de2adccbfb479f9b21ea85eda18",
+          "earlier_interctc_conditioning_preserved": true,
+          "encoder_layers": 19,
+          "exit_layer": 12,
+          "exit_representation_semantics": "encoder_block_output_before_interctc_conditioning",
+          "intermediate_ctc_layers": [
+            4,
+            8,
+            12
+          ],
+          "model_input_samples": 160608,
+          "receptive_field_samples": 400,
+          "selected_layer_conditioning_applied_to_exit_representation": false,
+          "stride_samples": 320,
+          "valid_frames": 501
+        },
+        "layer": 12,
+        "logits": {
+          "atol": 1e-05,
+          "cosine_similarity": 0.9999999999999999,
+          "equivalent": true,
+          "max_absolute_difference": 0.0,
+          "mean_absolute_difference": 0.0,
+          "rtol": 1e-05,
+          "shape": [
+            501,
+            428
+          ],
+          "shape_match": true
+        },
+        "precision": "float32",
+        "predictions": {
+          "equivalent": true,
+          "full_per": null,
+          "full_tokens": [
+            "d",
+            "u",
+            "b",
+            "i",
+            "d",
+            "i",
+            "s",
+            "e",
+            "\u014b",
+            "\u0261",
+            "a",
+            "\u0261",
+            "i",
+            "n",
+            "u",
+            "\u0272",
+            "a",
+            "\u0261",
+            "i",
+            "o",
+            "s",
+            "t\u0361\u0283",
+            "i",
+            "j",
+            "u",
+            "w",
+            "a",
+            "n",
+            "\u0261",
+            "w",
+            "a",
+            "j",
+            "d",
+            "u",
+            "f",
+            "u",
+            "k",
+            "a",
+            "h",
+            "e",
+            "s",
+            "a",
+            "\u0261",
+            "o",
+            "l",
+            "a",
+            "j",
+            "i",
+            "d",
+            "i",
+            "\u0261",
+            "i",
+            "l",
+            "i",
+            "s",
+            "e",
+            "n",
+            "a",
+            "\u027e",
+            "u",
+            "b",
+            "e",
+            "k",
+            "k",
+            "i",
+            "\u027e",
+            "a",
+            "m",
+            "i",
+            "d\u0361\u0292",
+            "a",
+            "\u0261",
+            "i",
+            "w",
+            "o",
+            "s",
+            "t\u0361\u0283",
+            "d\u0361\u0292",
+            "a",
+            "w",
+            "a",
+            "j",
+            "d",
+            "u",
+            "b",
+            "u",
+            "n",
+            "e",
+            "d",
+            "a",
+            "\u0261",
+            "w",
+            "a",
+            "\u0261",
+            "i",
+            "s",
+            "t",
+            "i",
+            "\u0261",
+            "i",
+            "d\u0361\u0292",
+            "a",
+            "\u0261",
+            "u",
+            "b",
+            "u",
+            "r",
+            "a",
+            "p",
+            "a",
+            "\u027e",
+            "u"
+          ],
+          "per_difference": null,
+          "phone_edit_distance": 0,
+          "truncated_per": null,
+          "truncated_tokens": [
+            "d",
+            "u",
+            "b",
+            "i",
+            "d",
+            "i",
+            "s",
+            "e",
+            "\u014b",
+            "\u0261",
+            "a",
+            "\u0261",
+            "i",
+            "n",
+            "u",
+            "\u0272",
+            "a",
+            "\u0261",
+            "i",
+            "o",
+            "s",
+            "t\u0361\u0283",
+            "i",
+            "j",
+            "u",
+            "w",
+            "a",
+            "n",
+            "\u0261",
+            "w",
+            "a",
+            "j",
+            "d",
+            "u",
+            "f",
+            "u",
+            "k",
+            "a",
+            "h",
+            "e",
+            "s",
+            "a",
+            "\u0261",
+            "o",
+            "l",
+            "a",
+            "j",
+            "i",
+            "d",
+            "i",
+            "\u0261",
+            "i",
+            "l",
+            "i",
+            "s",
+            "e",
+            "n",
+            "a",
+            "\u027e",
+            "u",
+            "b",
+            "e",
+            "k",
+            "k",
+            "i",
+            "\u027e",
+            "a",
+            "m",
+            "i",
+            "d\u0361\u0292",
+            "a",
+            "\u0261",
+            "i",
+            "w",
+            "o",
+            "s",
+            "t\u0361\u0283",
+            "d\u0361\u0292",
+            "a",
+            "w",
+            "a",
+            "j",
+            "d",
+            "u",
+            "b",
+            "u",
+            "n",
+            "e",
+            "d",
+            "a",
+            "\u0261",
+            "w",
+            "a",
+            "\u0261",
+            "i",
+            "s",
+            "t",
+            "i",
+            "\u0261",
+            "i",
+            "d\u0361\u0292",
+            "a",
+            "\u0261",
+            "u",
+            "b",
+            "u",
+            "r",
+            "a",
+            "p",
+            "a",
+            "\u027e",
+            "u"
+          ]
+        },
+        "representation": {
+          "atol": 1e-05,
+          "cosine_similarity": 1.0,
+          "equivalent": true,
+          "max_absolute_difference": 0.0,
+          "mean_absolute_difference": 0.0,
+          "rtol": 1e-05,
+          "shape": [
+            501,
+            1024
+          ],
+          "shape_match": true
+        },
+        "validated": true
+      },
+      "real_time_factor": {
+        "full": 0.1840729103112843,
+        "truncated": 0.2270521922101951
+      },
+      "source_path": "/mnt/data1/guest/mari/wav2ipa/data/processed/doreco/cache/sources/6afef6906f9ff9e3914b6f04c395911cd63b20448990668864a0bff1064b6ba5.wav",
+      "throughput_audio_sec_per_sec": {
+        "full": 5.432629919899172,
+        "truncated": 4.404273705819335
+      },
+      "warm": {
+        "full": {
+          "count": 5,
+          "mean_sec": 1.847723873704672,
+          "median_sec": 1.8463682872243226,
+          "p95_sec": 1.8638124400749803,
+          "stddev_sec": 0.0095709427829314
+        },
+        "truncated": {
+          "count": 5,
+          "mean_sec": 2.2791499054059385,
+          "median_sec": 2.2746445718221366,
+          "p95_sec": 2.300660185981542,
+          "stddev_sec": 0.011179967649765435
+        }
+      }
+    }
+  ],
+  "storage": {
+    "cache_size_bytes": 4601339493,
+    "checkpoint_size_bytes": 2300089432
+  }
+}

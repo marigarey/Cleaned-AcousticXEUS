@@ -1,0 +1,61 @@
+[experiment]
+name = "phase4_efficiency_validation"
+seed = 0
+
+[cache]
+root = ".cache/acousticxeus"
+
+[model]
+id = "changelinglab/PhoneticXeus"
+revision = "3a8d860fa68f8936ceb4196651221215bab9dae4"
+upstream_source_revision = "42c114917e669d979252cb9c30eec186135d9d0b"
+sampling_rate = 16000
+local_files_only = true
+
+[device]
+type = "cpu"
+validate_mps = true
+
+[precision]
+dtype = "float32"
+
+[dataset]
+root = "datasets"
+manifest = ""
+split = "development"
+
+[inference]
+batch_size = 1
+export_logits = false
+resume = true
+
+[evaluation]
+protocols = ["upstream_compatible", "phone_aware"]
+report_unsupported_ipa = true
+
+[benchmark]
+durations_sec = [1.0, 5.0, 10.0]
+batch_sizes = [1]
+warmup_iterations = 2
+repetitions = 5
+
+[early_exit]
+mode = "full"
+fixed_layer = 12
+adaptive_enabled = false
+
+[early_exit.architecture_layers]
+B2 = 12
+
+[distillation]
+ctc_weight = 1.0
+posterior_weight = 0.0
+hidden_weight = 0.0
+articulatory_weight = 0.0
+temperature = 1.0
+teacher_cache = ""
+training_enabled = false
+
+[onnx]
+enabled = false
+allow_operator_substitutions = false

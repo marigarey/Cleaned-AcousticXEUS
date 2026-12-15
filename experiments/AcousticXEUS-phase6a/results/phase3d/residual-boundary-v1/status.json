@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "models": 6,
+  "evaluations": 18,
+  "development_only": true,
+  "warning": "Exploratory single-seed matched pilot; nominal cluster intervals"
+}

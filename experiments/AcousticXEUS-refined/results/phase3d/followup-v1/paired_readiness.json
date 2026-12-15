@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "cohort_fingerprint": "f7cd15d667287d201412a2bcae8bc1c4824c3d9a459296f5d8a7feab33627202",
+  "utterances": 200,
+  "comparisons": 18,
+  "warning": "Nominal exploratory intervals; no adjustment for multiple comparisons, one training seed."
+}

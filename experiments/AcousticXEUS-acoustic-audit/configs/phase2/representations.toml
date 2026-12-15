@@ -1,0 +1,16 @@
+[experiment]
+seed = 0
+
+[model]
+revision = "3a8d860fa68f8936ceb4196651221215bab9dae4"
+
+[extraction]
+layers = ["input_acoustic", "encoder:1", "interctc:4", "interctc:8", "interctc:12", "final"]
+sharded = true
+resume = true
+verify_logits_unchanged = true
+dtype = "float32"
+
+[alignment]
+phone_pooling = ["mean", "std"]
+boundary_window_sec = 0.050

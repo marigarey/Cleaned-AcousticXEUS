@@ -1,0 +1,69 @@
+{
+  "status": "complete",
+  "clean_equivalence": "passed",
+  "cohort_fingerprint": "4ccd71e57fda36877e7fcfb3863a42822de6dd5540c64537a0461c9006cc12b1",
+  "examples": 50,
+  "models": [
+    "D0",
+    "D-pm",
+    "D5-W002",
+    "Shuffled-W002",
+    "D5-W050",
+    "Shuffled-W050"
+  ],
+  "conditions": {
+    "pitch=-2": {
+      "reference_policy": "reference_preserving_candidate",
+      "method": "torchaudio phase-vocoder pitch_shift; strength is semitones",
+      "may_cross_phonetic_boundary": false
+    },
+    "pitch=2": {
+      "reference_policy": "reference_preserving_candidate",
+      "method": "torchaudio phase-vocoder pitch_shift; strength is semitones",
+      "may_cross_phonetic_boundary": false
+    },
+    "formant=0.9": {
+      "reference_policy": "phonetic_sensitivity",
+      "method": "global spectral-axis warp; achieved F0/formants must be measured",
+      "may_cross_phonetic_boundary": true
+    },
+    "formant=1.1": {
+      "reference_policy": "phonetic_sensitivity",
+      "method": "global spectral-axis warp; achieved F0/formants must be measured",
+      "may_cross_phonetic_boundary": true
+    },
+    "noise=10": {
+      "reference_policy": "reference_preserving_candidate",
+      "method": "RMS-calibrated additive mixture; strength is SNR dB",
+      "may_cross_phonetic_boundary": false
+    },
+    "reverberation=0.4": {
+      "reference_policy": "reference_preserving_candidate",
+      "method": "deterministic exponential room impulse response convolution",
+      "may_cross_phonetic_boundary": false
+    },
+    "speaking_rate=0.9": {
+      "reference_policy": "phonetic_sensitivity",
+      "method": "Fourier resampling; rate/duration and F0 both require achieved-effect audit",
+      "may_cross_phonetic_boundary": true
+    },
+    "speaking_rate=1.1": {
+      "reference_policy": "phonetic_sensitivity",
+      "method": "Fourier resampling; rate/duration and F0 both require achieved-effect audit",
+      "may_cross_phonetic_boundary": true
+    },
+    "gain=-6": {
+      "reference_policy": "reference_preserving_candidate",
+      "method": "linear amplitude scaling in dB",
+      "may_cross_phonetic_boundary": false
+    },
+    "lowpass=4000": {
+      "reference_policy": "reference_preserving_candidate",
+      "method": "sixth-order Butterworth filtering; strength is cutoff Hz",
+      "may_cross_phonetic_boundary": false
+    }
+  },
+  "protected": false,
+  "full_utterance_only": true,
+  "warning": "Exploratory unadjusted intervals; full-utterance subset only. Formant and rate changes are phonetic sensitivity, not guaranteed invariant. No runtime comparison."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "cache_hits": 1200,
+  "compression": {
+    "probe_rows": 3840,
+    "reconstruction_rows": 1260,
+    "folds": 30
+  },
+  "calibration": {
+    "maps": 305,
+    "development_rows": 2440
+  }
+}

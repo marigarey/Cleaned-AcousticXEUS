@@ -1,0 +1,167 @@
+output_root = "experiments/phase3b"
+seed = 3301
+
+[phase3a]
+# Set after Phase 3A selection is complete; do not hardcode pilot choices.
+selection_artifact = ""
+calibration_artifact = ""
+static_fusion_artifact = ""
+
+[ablations]
+posterior_regularization = "B3-R"
+known_span_training = "B3-R"
+
+[posterior_regularization]
+source = "final" # "A7" requires its original Phase 3A artifact
+weight = 0.1
+temperature = 2.0
+# directory = "/path/to/frame-posteriors" # used with source = "external"
+
+[language_transfer]
+held_out = []
+minimum_clusters_per_language = 2
+
+[cache]
+dtype = "float32"
+storage = "auto" # auto, disk, or stream
+baseline_validation_examples = 12
+synthetic_dimensions = { frontend = 12, "4" = 12, "8" = 13, "12" = 14, final = 16 }
+maximum_bytes = 64_424_509_440
+minimum_free_bytes = 2_147_483_648
+minimum_free_inodes = 1000
+fp16_max_abs_error = 0.001
+fp16_training_per_tolerance = 0.1
+# fp16_validation_artifact = "/absolute/path/to/reviewed-fp16-validation.json"
+
+[targets]
+boundary_tolerance_sec = 0.020
+soft_boundaries = false
+
+[architecture]
+projection_dim = 256
+dropout = 0.1
+residual_scale = 1.0
+# Keep disabled in primary B1-B7 comparisons. If enabled, use the same odd
+# kernel for every trainable control.
+# temporal_kernel_size = 3
+
+[training]
+learning_rate = 0.001
+weight_decay = 0.01
+epochs = 10
+patience = 3
+frame_budget = 12000
+gradient_accumulation = 1
+checkpoint_every_optimizer_steps = 100
+gradient_clip_norm = 1.0
+warmup_fraction = 0.05
+articulatory_weight = 0.1
+boundary_weight = 0.05
+boundary_positive_weight = 2.0
+workers = 0
+gradient_diagnostics = false
+sampling = "uniform" # "language" or "recording" enables balanced sampling
+known_spans_per_full = 1.0
+min_optimizer_updates = 0
+
+[optimization.strategies.replacement]
+learning_rate = 0.001
+
+[optimization.strategies.pretrained]
+learning_rate = 0.0001
+
+[optimization.strategies.residual]
+learning_rate = 0.0003
+
+# Individual entries take precedence over strategy and mode defaults.
+# [optimization.experiments.B3-R-SPAN]
+# learning_rate = 0.0003
+# min_optimizer_updates = 120
+
+[selection]
+# max_insertion_increase_pp = 2.0
+# max_deletion_increase_pp = 2.0
+
+[calibration]
+beam_width = 8
+blank_biases = [0.0, -0.25, -0.5]
+temperatures = [0.9, 1.0, 1.1]
+
+[robustness]
+enabled = false
+experiments = ["B5", "B7"]
+maximum_examples = 50
+conditions = [
+  "pitch=-2", "pitch=2", "formant=0.9", "formant=1.1", "noise=10",
+  "reverberation=0.4", "speaking_rate=0.9", "speaking_rate=1.1",
+  "gain=-12", "gain=6", "lowpass=4000",
+]
+
+[smoke]
+synthetic = true
+projection_dim = 16
+epochs = 1
+patience = 1
+frame_budget = 240
+bootstrap_repetitions = 20
+profile_repetitions = 2
+
+[pilot]
+synthetic = false
+max_train_full = 1000
+max_train_spans = 500
+evaluation_limits = { selection = 200, calibration = 200, development = 200, protected = 200 }
+epochs = 15
+patience = 4
+frame_budget = 3000
+gradient_accumulation = 1
+min_optimizer_updates = 100
+bootstrap_repetitions = 200
+profile_repetitions = 10
+
+[pilot.readiness]
+minimum_full_examples = 100
+minimum_recording_clusters = 10
+minimum_optimizer_updates = 100
+
+[intermediate]
+synthetic = false
+max_train_full = 4000
+max_train_spans = 2000
+evaluation_limits = { selection = 500, calibration = 500, development = 500, protected = 500 }
+epochs = 20
+patience = 4
+frame_budget = 6000
+min_optimizer_updates = 100
+bootstrap_repetitions = 500
+profile_repetitions = 15
+
+[intermediate.readiness]
+minimum_full_examples = 100
+minimum_recording_clusters = 10
+minimum_optimizer_updates = 100
+
+[diagnostic]
+synthetic = false
+max_train_full = 12
+max_train_spans = 0
+epochs = 120
+patience = 120
+frame_budget = 3000
+min_optimizer_updates = 100
+
+[diagnostic.readiness]
+minimum_full_examples = 4
+minimum_recording_clusters = 1
+minimum_optimizer_updates = 100
+
+[full]
+synthetic = false
+min_optimizer_updates = 100
+bootstrap_repetitions = 1000
+profile_repetitions = 25
+
+[full.readiness]
+minimum_full_examples = 100
+minimum_recording_clusters = 10
+minimum_optimizer_updates = 100

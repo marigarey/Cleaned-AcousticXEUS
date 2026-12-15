@@ -1,0 +1,342 @@
+{
+  "device": "cuda",
+  "external_acoustic_extraction": false,
+  "measurements": {
+    "D-pm": {
+      "acoustic_head_parameters_removed": 0,
+      "cached_representations": {
+        "latency": {
+          "count": 10,
+          "mean_sec": 1.0478474679403007,
+          "median_sec": 0.0005705358926206827,
+          "p95_sec": 10.367354486137629,
+          "stddev_sec": 3.1066628246362056
+        },
+        "peak_gpu_allocated_bytes": 43844608,
+        "peak_gpu_reserved_bytes": 65011712,
+        "peak_process_rss_bytes": 1471377408,
+        "real_time_factor": 0.4100177381516708,
+        "representation_storage": "disk",
+        "samples_seconds": [
+          10.367354486137629,
+          0.0007071699947118759,
+          0.0008350829593837261,
+          0.0004900861531496048,
+          0.00048003019765019417,
+          0.10649122903123498,
+          0.0006054979749023914,
+          0.00048738112673163414,
+          0.000488142017275095,
+          0.000535573810338974
+        ]
+      },
+      "deployment_checkpoint_bytes": 3141369,
+      "deployment_parameters": 782282,
+      "live_audio": {
+        "deployment_parameters_including_backbone": 575781878,
+        "frozen_backbone_parameters": 574999596,
+        "latency": {
+          "count": 10,
+          "mean_sec": 0.387975403945893,
+          "median_sec": 0.017588558606803417,
+          "p95_sec": 3.721581020858139,
+          "stddev_sec": 1.1112057659604577
+        },
+        "peak_gpu_allocated_bytes": 2501824512,
+        "peak_gpu_reserved_bytes": 2680160256,
+        "peak_process_rss_bytes": 3910361088,
+        "real_time_factor": 0.15181159454182885,
+        "samples_seconds": [
+          3.721581020858139,
+          0.014893925748765469,
+          0.018204943276941776,
+          0.015482666902244091,
+          0.015575869008898735,
+          0.023913187440484762,
+          0.01965297618880868,
+          0.013251480180770159,
+          0.016972173936665058,
+          0.020225795917212963
+        ],
+        "status": "completed"
+      },
+      "retained_prediction_equivalence": {
+        "articulatory_heads": [],
+        "boundary": false,
+        "ipa": true,
+        "utterance_id": "doreco:doreco_goro1270_20151125k:release2%3ABQ%3A5580336-5623728",
+        "valid_frames": 44
+      },
+      "trainable_parameters": 782282,
+      "training_checkpoint_bytes": 9451445,
+      "training_parameters": 782282
+    },
+    "D-shuffled": {
+      "acoustic_head_parameters_removed": 15420,
+      "cached_representations": {
+        "latency": {
+          "count": 10,
+          "mean_sec": 0.0004809875972568989,
+          "median_sec": 0.00042133196257054806,
+          "p95_sec": 0.0007288441993296146,
+          "stddev_sec": 0.00010520078914969298
+        },
+        "peak_gpu_allocated_bytes": 43781632,
+        "peak_gpu_reserved_bytes": 65011712,
+        "peak_process_rss_bytes": 1513648128,
+        "real_time_factor": 0.0001882081626765131,
+        "representation_storage": "disk",
+        "samples_seconds": [
+          0.0005988879129290581,
+          0.0004210011102259159,
+          0.0004216628149151802,
+          0.0007288441993296146,
+          0.0005343006923794746,
+          0.0004973462782800198,
+          0.0004020831547677517,
+          0.00039299996569752693,
+          0.00040423683822155,
+          0.00040851300582289696
+        ]
+      },
+      "deployment_checkpoint_bytes": 3077509,
+      "deployment_parameters": 766636,
+      "live_audio": {
+        "deployment_parameters_including_backbone": 575766232,
+        "frozen_backbone_parameters": 574999596,
+        "latency": {
+          "count": 10,
+          "mean_sec": 0.01483858716674149,
+          "median_sec": 0.014028206001967192,
+          "p95_sec": 0.022441398818045855,
+          "stddev_sec": 0.0035404956465695616
+        },
+        "peak_gpu_allocated_bytes": 2501761536,
+        "peak_gpu_reserved_bytes": 2680160256,
+        "peak_process_rss_bytes": 3910361088,
+        "real_time_factor": 0.005806217496316083,
+        "samples_seconds": [
+          0.013229638803750277,
+          0.011615746188908815,
+          0.016350820660591125,
+          0.013956228736788034,
+          0.014100183267146349,
+          0.022441398818045855,
+          0.010787486098706722,
+          0.010987854097038507,
+          0.015726585872471333,
+          0.019189929123967886
+        ],
+        "status": "completed"
+      },
+      "retained_prediction_equivalence": {
+        "articulatory_heads": [],
+        "boundary": false,
+        "ipa": true,
+        "utterance_id": "doreco:doreco_goro1270_20151125k:release2%3ABQ%3A5580336-5623728",
+        "valid_frames": 44
+      },
+      "trainable_parameters": 782056,
+      "training_checkpoint_bytes": 9457941,
+      "training_parameters": 782056
+    },
+    "D0": {
+      "acoustic_head_parameters_removed": 0,
+      "cached_representations": {
+        "latency": {
+          "count": 10,
+          "mean_sec": 0.0005206598900258542,
+          "median_sec": 0.0004854532890021801,
+          "p95_sec": 0.0007449369877576828,
+          "stddev_sec": 0.00010214340488790826
+        },
+        "peak_gpu_allocated_bytes": 43781632,
+        "peak_gpu_reserved_bytes": 65011712,
+        "peak_process_rss_bytes": 1513648128,
+        "real_time_factor": 0.0002037317424398844,
+        "representation_storage": "disk",
+        "samples_seconds": [
+          0.0006082719191908836,
+          0.0004752129316329956,
+          0.0007449369877576828,
+          0.000609853770583868,
+          0.0004904856905341148,
+          0.0005301148630678654,
+          0.00038914382457733154,
+          0.00048042088747024536,
+          0.00047850795090198517,
+          0.00039965007454156876
+        ]
+      },
+      "deployment_checkpoint_bytes": 3077509,
+      "deployment_parameters": 766636,
+      "live_audio": {
+        "deployment_parameters_including_backbone": 575766232,
+        "frozen_backbone_parameters": 574999596,
+        "latency": {
+          "count": 10,
+          "mean_sec": 0.014834995847195387,
+          "median_sec": 0.014024786185473204,
+          "p95_sec": 0.022421218920499086,
+          "stddev_sec": 0.0035456768507346305
+        },
+        "peak_gpu_allocated_bytes": 2501761536,
+        "peak_gpu_reserved_bytes": 2680160256,
+        "peak_process_rss_bytes": 3910361088,
+        "real_time_factor": 0.005804812242423032,
+        "samples_seconds": [
+          0.013216209132224321,
+          0.01156538026407361,
+          0.01632988965138793,
+          0.013969677034765482,
+          0.014079895336180925,
+          0.022421218920499086,
+          0.010753993410617113,
+          0.011033985298126936,
+          0.015742838382720947,
+          0.019236871041357517
+        ],
+        "status": "completed"
+      },
+      "retained_prediction_equivalence": {
+        "articulatory_heads": [],
+        "boundary": false,
+        "ipa": true,
+        "utterance_id": "doreco:doreco_goro1270_20151125k:release2%3ABQ%3A5580336-5623728",
+        "valid_frames": 44
+      },
+      "trainable_parameters": 766636,
+      "training_checkpoint_bytes": 9259301,
+      "training_parameters": 766636
+    },
+    "D5": {
+      "acoustic_head_parameters_removed": 15420,
+      "cached_representations": {
+        "latency": {
+          "count": 10,
+          "mean_sec": 0.0004180392250418663,
+          "median_sec": 0.00039651012048125267,
+          "p95_sec": 0.000585898756980896,
+          "stddev_sec": 5.7620439240353176e-05
+        },
+        "peak_gpu_allocated_bytes": 43781632,
+        "peak_gpu_reserved_bytes": 65011712,
+        "peak_process_rss_bytes": 1513648128,
+        "real_time_factor": 0.00016357676356012221,
+        "representation_storage": "disk",
+        "samples_seconds": [
+          0.000585898756980896,
+          0.00039821816608309746,
+          0.00040720077231526375,
+          0.00039078621193766594,
+          0.0003919079899787903,
+          0.0004361039027571678,
+          0.0003878520801663399,
+          0.00038553914055228233,
+          0.0003948020748794079,
+          0.0004020831547677517
+        ]
+      },
+      "deployment_checkpoint_bytes": 3077509,
+      "deployment_parameters": 766636,
+      "live_audio": {
+        "deployment_parameters_including_backbone": 575766232,
+        "frozen_backbone_parameters": 574999596,
+        "latency": {
+          "count": 10,
+          "mean_sec": 0.014866963867098093,
+          "median_sec": 0.01402233773842454,
+          "p95_sec": 0.022417812142521143,
+          "stddev_sec": 0.0035175406478968997
+        },
+        "peak_gpu_allocated_bytes": 2501761536,
+        "peak_gpu_reserved_bytes": 2680160256,
+        "peak_process_rss_bytes": 3910361088,
+        "real_time_factor": 0.005817321066504188,
+        "samples_seconds": [
+          0.013313383795320988,
+          0.011817551217973232,
+          0.016353473998606205,
+          0.013956689741462469,
+          0.01408798573538661,
+          0.022417812142521143,
+          0.010739974211901426,
+          0.011035705916583538,
+          0.015732984989881516,
+          0.019214076921343803
+        ],
+        "status": "completed"
+      },
+      "retained_prediction_equivalence": {
+        "articulatory_heads": [],
+        "boundary": false,
+        "ipa": true,
+        "utterance_id": "doreco:doreco_goro1270_20151125k:release2%3ABQ%3A5580336-5623728",
+        "valid_frames": 44
+      },
+      "trainable_parameters": 782056,
+      "training_checkpoint_bytes": 9457941,
+      "training_parameters": 782056
+    }
+  },
+  "partition": "development",
+  "source": {
+    "backbone_forward_counts": {
+      "profile": 40
+    },
+    "recorded_stage_receipts": {
+      "acoustic": {
+        "fingerprint": "9644430751d3871bae3229ed50b6b9061f5f7da516db6a2c863ed6672530171f",
+        "sha256": "5b4b23cfa3317fd3d7785e007adf5a6d42073e3170e1b7847e95f25deceeea43"
+      },
+      "calibrate": {
+        "fingerprint": "a847014a9f8445725a0aa926f24f27d129cae77a372b427c9ce6b2bf65fa61a3",
+        "sha256": "a20b33c9a90348154015d8c0a909a8fc770fa07b05072602e2d2af7c5186b604"
+      },
+      "estimate": {
+        "fingerprint": "83d903c202aca70844968d891ff1ec48bae196520ec01fe9ffe53ed2f59b7721",
+        "sha256": "0fe9d67d10c396ddaefcb5f4daddd68e12a0663bca8084fd089024c2cbae3653"
+      },
+      "evaluate": {
+        "fingerprint": "510a6ce832b82e3e01c2fac7e2d45b8d2c2e4740da711a21e402b7536058e6ac",
+        "sha256": "addbc42fab05cdbc4d3ab1c8b89d8e6c7e0680d7a6cb9ac0721d5af3dfa0a89b"
+      },
+      "extract": {
+        "fingerprint": "3104fb5c128f3ade0090f9666fcef662986b6308a24beec869eacb91f995a27d",
+        "sha256": "f4cefb717ebaef300c1957b8e21e2ce9c8d57da17e9d58e9466fbf5f7f965eb7"
+      },
+      "normalize": {
+        "fingerprint": "d6f5af43586cde0625a3789d76bd32340134efa579bbe6645e4880d067a40dfb",
+        "sha256": "14ee78b9ec43823b47f3140c33c159efca96f2a5b570a31ba7f8751e953623c9"
+      },
+      "preflight": {
+        "fingerprint": "1267a7c954068e55894397d45f0dcb46768a3d8460ad89bdb2c94d5e980b0c1d",
+        "sha256": "e04a47ac40400f7cd487dd6421e0b5a59f027e65c0dce4dfdefb00387858c67b"
+      },
+      "prepare": {
+        "fingerprint": "4d1e10eb05bb456812da1b6ba0c96d4266d9aa96bac3b88dd7124a1b5534fb5f",
+        "sha256": "6c34c8f091a8fd74bc26a6fd1bd357b34097a3474404fe670da9f8b5455bb63c"
+      },
+      "readiness": {
+        "fingerprint": "ee0cc397abd1e8618f4e83d446a952027c1cc501a6ca2ef95d3102fb2b1119d1",
+        "sha256": "bc7185ea40919dc828571c525c33a04d3039ccbca87904ea645980c30b56b9da"
+      },
+      "select": {
+        "fingerprint": "2dc5645ba76622a4bc9f1ce66480548972ea08925102fa738ebcf46479c5b1ce",
+        "sha256": "67ce652ac9aac29b9292e9af3b7955ebac5ae31aff67dded66cd7d83243e0dd4"
+      },
+      "train": {
+        "fingerprint": "cf67e0b684b8b49517e8679b89719e308c975fcb30436a1b52e97b0279424c4f",
+        "sha256": "1439040912feaa5ba9ec6bd7e943d2c22219ed346518bc704c5de36cdb07cca5"
+      }
+    },
+    "run": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-reconstruction-v2",
+    "selected_checkpoint_sha256": {
+      "D-pm": "ec90c5e5876ebb229939451383aa774bac5324f8a326646c355f7000d80213bb",
+      "D-shuffled": "899b73f12b409f84148dbc9ba2c47e291e637e3e99440f88c7988af0f1fa13e6",
+      "D0": "dcec9f3f075f70ffde39c0a33c1dc44ae75fe75d2f2d6b26e4b5d7471b060ca5",
+      "D5": "c991fab28392097cef9919aa0fa15a2e363d71e47e01505f72d9b62339f462c8"
+    }
+  },
+  "timing_scope": "Cached latency covers the adapter and retained heads. Live latency covers resampled waveform to decoded phones, excluding file I/O and source resampling. RSS is the process lifetime peak. CUDA peaks are reset for each measurement."
+}

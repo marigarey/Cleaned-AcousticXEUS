@@ -1,0 +1,23 @@
+[experiment]
+seed = 0
+
+[audio]
+sample_rate = 16000
+window_sec = 0.025
+hop_sec = 0.010
+
+[pitch]
+floor_hz = 50.0
+ceiling_hz = 600.0
+
+[formants]
+count = 4
+ceiling_hz = 5500.0
+
+[cepstral]
+coefficients = 13
+
+[normalization]
+fit_partition = "train"
+group = "speaker_id"
+allow_evaluation_fit = false

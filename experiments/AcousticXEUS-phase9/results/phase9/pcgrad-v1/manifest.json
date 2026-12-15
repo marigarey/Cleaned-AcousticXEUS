@@ -1,0 +1,78 @@
+{
+  "suite": "pcgrad",
+  "base_sha256": "d143f111b17a45177365f4139ed0aabdf548f080860a638f116ab20902fa7e25",
+  "reference": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-gradient-diagnostics-v1",
+  "cohort": "/mnt/data1/guest/mari/AcousticXEUS-phase3b/experiments/phase3b/pilot-v3",
+  "neural": null,
+  "reliability_sha256": "2d31b33d26ead190818d560137d97ea494f3ff6abc99a4b424c5f8c9b41c5b15",
+  "device": "cuda",
+  "acoustic_weight": 0.5,
+  "code_sha256": "52b980078602a5d2db7d4911ad88e9840c70226e59c2b6295b1d6eebaa3fa841",
+  "code_files": {
+    "scripts/phase9_experiments.py": "61d9c23107c91ebe925105bd82ecd5b70c75154b9918a92323573781f59884e8",
+    "scripts/phase9_pcgrad.py": "d1711ff4376470070aaf387e6a9a785606dc423fec8e1bb668905fc0d0c90a1b",
+    "scripts/phase9_suite.py": "51fe6a9a018ccdaf2762663fa74a63b41bce7e4f0e24ee518faabc61eda983b6",
+    "scripts/phase7_unified.py": "7097dadd8c223419f74488a36061753ef6b225da44e96adfb770cb8307614782",
+    "src/phase3b/training.py": "643c63d45a6c18b234a8574054aa00f696eba6d5ceaf5d6652173a80c67fb604",
+    "src/phase3d/gradient_control.py": "3f3dcc22353d46e2ce61c78e69da16a6706b4a9d7209a1d31371662169550d1c",
+    "src/evaluation/required_metrics.py": "b8a25baf33303c36a6dedc07036d16e2a14bf36962cb6ba61937ebbee527e009",
+    "src/evaluation/metrics.py": "2f083038063832357451cfc44dab16d4d763cd3541166565b4bd96d5116ccfea",
+    "src/phase3c/evaluation.py": "45715c19f4622104d9e5d71961e3cc590ed2b4c1e076fff59486ac4aa6accf65",
+    "src/phase3d/gradient_diagnostics.py": "2a908c9d5e17ad81f812c19199669bbf1caabfb56ceafb9071a35bb6115635ec",
+    "src/phase3d/adaptive.py": "4f33a11ea2b9a3917c958355543b416061608764fb16c2ec1acd706e6b3c9bc1",
+    "src/phase3d/data.py": "88c21aff690a14fdb90108af8d6ae82c99c39ffc2875d8db2e8f4a7162b759c5",
+    "src/phase3d/reliability.py": "8026574cfb6d8deb99ccca1fac93e5c5dfdc9afb0b0ba98dfc8d0aa752618907"
+  },
+  "arms": [
+    "U5",
+    "U7-P",
+    "U7-PCTC"
+  ],
+  "arm_settings": {
+    "U5": {
+      "reconstruction": true,
+      "boundary": true,
+      "spans": true,
+      "backbone": "u5",
+      "shuffle": false,
+      "absolute": false,
+      "gradient": "",
+      "ratio": 0.25
+    },
+    "U7-P": {
+      "reconstruction": true,
+      "boundary": true,
+      "spans": true,
+      "backbone": "u5",
+      "shuffle": false,
+      "absolute": false,
+      "gradient": "pcgrad",
+      "ratio": 0.25
+    },
+    "U7-PCTC": {
+      "reconstruction": true,
+      "boundary": true,
+      "spans": true,
+      "backbone": "u5",
+      "shuffle": false,
+      "absolute": false,
+      "gradient": "pcgrad_ctc",
+      "ratio": 0.25
+    }
+  },
+  "pairs": [
+    [
+      "U7-P",
+      "U5"
+    ],
+    [
+      "U7-PCTC",
+      "U5"
+    ],
+    [
+      "U7-PCTC",
+      "U7-P"
+    ]
+  ],
+  "development_only": true
+}

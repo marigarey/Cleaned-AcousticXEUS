@@ -1,0 +1,36 @@
+{"time_unix": 1797139658.9007442, "stage": "preflight", "status": "started"}
+{"time_unix": 1797139658.9145153, "stage": "preflight", "status": "completed", "seconds": 0.013711133040487766, "backbone_forward_counts": {}}
+{"time_unix": 1797139658.9145987, "stage": "prepare", "status": "started"}
+{"time_unix": 1797139661.967299, "stage": "prepare", "status": "completed", "seconds": 3.0526383868418634, "backbone_forward_counts": {}}
+{"time_unix": 1797139661.97207, "stage": "readiness", "status": "started"}
+{"time_unix": 1797139662.0686111, "stage": "readiness", "status": "completed", "seconds": 0.09649403393268585, "backbone_forward_counts": {}}
+{"time_unix": 1797139662.0731382, "stage": "estimate", "status": "started"}
+{"time_unix": 1797139676.5422287, "stage": "estimate", "status": "completed", "seconds": 14.469045029953122, "backbone_forward_counts": {"geometry_probe": 1}}
+{"time_unix": 1797139693.7166014, "stage": "extract", "status": "started"}
+{"time_unix": 1797139701.94209, "stage": "extract", "status": "completed", "seconds": 8.2254271148704, "backbone_forward_counts": {}}
+{"time_unix": 1797139701.9465773, "stage": "acoustic", "status": "started"}
+{"time_unix": 1797139733.1414263, "stage": "acoustic", "status": "completed", "seconds": 31.19480832014233, "backbone_forward_counts": {}}
+{"time_unix": 1797139733.1457086, "stage": "normalize", "status": "started"}
+{"time_unix": 1797139735.7783282, "stage": "normalize", "status": "completed", "seconds": 2.632588654756546, "backbone_forward_counts": {}}
+{"time_unix": 1797139801.5024738, "stage": "preflight", "status": "resumed"}
+{"time_unix": 1797139801.5069895, "stage": "prepare", "status": "resumed"}
+{"time_unix": 1797139801.5155892, "stage": "readiness", "status": "resumed"}
+{"time_unix": 1797139801.524099, "stage": "estimate", "status": "resumed"}
+{"time_unix": 1797139801.537145, "stage": "extract", "status": "started"}
+{"time_unix": 1797139808.538646, "stage": "extract", "status": "completed", "seconds": 7.001457401085645, "backbone_forward_counts": {}}
+{"time_unix": 1797139808.5469534, "stage": "acoustic", "status": "started"}
+{"time_unix": 1797139809.682521, "stage": "acoustic", "status": "completed", "seconds": 1.1355106583796442, "backbone_forward_counts": {}}
+{"time_unix": 1797139809.6869764, "stage": "normalize", "status": "started"}
+{"time_unix": 1797139812.6559849, "stage": "normalize", "status": "completed", "seconds": 2.9689627629704773, "backbone_forward_counts": {}}
+{"time_unix": 1797139812.668249, "stage": "train", "status": "started"}
+{"time_unix": 1797140513.2116797, "stage": "train", "status": "completed", "seconds": 700.5433852872811, "backbone_forward_counts": {}}
+{"time_unix": 1797140513.223949, "stage": "select", "status": "started"}
+{"time_unix": 1797140513.2284153, "stage": "select", "status": "completed", "seconds": 0.004446439910680056, "backbone_forward_counts": {}}
+{"time_unix": 1797140513.240253, "stage": "calibrate", "status": "started"}
+{"time_unix": 1797140972.758646, "stage": "calibrate", "status": "completed", "seconds": 459.5183596480638, "backbone_forward_counts": {}}
+{"time_unix": 1797140972.7712243, "stage": "evaluate", "status": "started"}
+{"time_unix": 1797141358.4542575, "stage": "evaluate", "status": "completed", "seconds": 385.68299199361354, "backbone_forward_counts": {}}
+{"time_unix": 1797141358.4682512, "stage": "robustness", "status": "started"}
+{"time_unix": 1797141358.472639, "stage": "robustness", "status": "completed", "seconds": 0.004365644883364439, "backbone_forward_counts": {}}
+{"time_unix": 1797141358.486161, "stage": "profile", "status": "started"}
+{"time_unix": 1797141360.854803, "stage": "profile", "status": "failed", "error": "AttributeError: 'Phase3DModel' object has no attribute 'acoustic_encoder'", "backbone_forward_counts": {"acoustic_profile": 1}}

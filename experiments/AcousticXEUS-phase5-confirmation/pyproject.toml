@@ -1,0 +1,64 @@
+[project]
+name = "acousticxeus"
+version = "0.1.0"
+description = "Reproducible PhoneticXEUS baseline for universal phone recognition"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+license = { text = "MIT" }
+dependencies = [
+  "huggingface-hub==0.35.3",
+  "matplotlib>=3.8,<4",
+  "numpy>=1.26,<3",
+  "packaging>=24,<27",
+  "panphon==0.22.2",
+  "praat-parselmouth>=0.4.7,<1",
+  "psutil>=5.9,<8",
+  "pyyaml>=6,<7",
+  "scipy>=1.12,<2",
+  "soundfile>=0.12,<1",
+  "torch==2.8.0",
+  "torchaudio==2.8.0",
+  "tqdm>=4.66,<5",
+  "transformers==4.57.3",
+  "typeguard>=4,<5",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8,<10",
+  "ruff>=0.9,<1",
+]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+  "integration: downloads and exercises the real pretrained model",
+  "cuda: requires an available CUDA device",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+indent-width = 2
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E111", "E114"]
+
+[tool.ruff.format]
+indent-style = "space"
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu128", marker = "sys_platform == 'linux'" }
+]
+torchaudio = [
+  { index = "pytorch-cu128", marker = "sys_platform == 'linux'" }
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

@@ -1,0 +1,84 @@
+[
+  {
+    "decoder": "greedy",
+    "candidate": "U7",
+    "control": "U5",
+    "effects": {
+      "per": {
+        "difference": 0.4035745171519167,
+        "ci95_low": -0.26558999040810816,
+        "ci95_high": 1.2841343664935476,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.009803921568627444
+      },
+      "deletion_rate": {
+        "difference": -0.057653502450273564,
+        "ci95_low": -1.4675942687033912,
+        "ci95_high": 1.4025512069792492,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.00438596491228068
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U7",
+    "control": "U5",
+    "effects": {
+      "per": {
+        "difference": 0.6053617757278786,
+        "ci95_low": -0.4374920149284476,
+        "ci95_high": 1.6683903015243242,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.015010721944245969
+      },
+      "deletion_rate": {
+        "difference": 0.6053617757278751,
+        "ci95_low": -0.31394956354351883,
+        "ci95_high": 1.8412600712334437,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.06501547987616095
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  }
+]

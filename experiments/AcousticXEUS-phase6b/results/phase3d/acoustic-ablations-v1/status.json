@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "suite": "core",
+  "development_only": true,
+  "warning": "Single-seed exploratory comparisons; auxiliary heads and effective gradient scales can differ."
+}

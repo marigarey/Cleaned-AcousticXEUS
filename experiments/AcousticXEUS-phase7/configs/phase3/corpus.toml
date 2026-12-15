@@ -1,0 +1,19 @@
+# Paths expand environment variables and resolve relative to this recipe.
+[[sources]]
+kind = "archive"
+manifest = "${PHASE3_DEV_MANIFEST}"
+supervision = "${PHASE3_DEV_SUPERVISION}"
+
+[[sources]]
+kind = "protect"
+manifest = "${FROZEN}"
+supervision = "${PROBE_FROZEN_SUPERVISION}"
+sha256 = { manifest = "221a4955d207fd761a458b82cb9b6cd830cfbf6aea6a0fd399f463beee5cd875" }
+
+[[sources]]
+kind = "recovered"
+manifest = "${BENCHMARK}/spans.jsonl"
+lineage = "${BENCHMARK}/span_lineage.jsonl"
+partial = "${BENCHMARK}/partial.jsonl"
+frozen_parent = "${FROZEN}"
+sha256 = { manifest = "f0a0965bba27055bcab0e393742406c185b22a285850e803fc2b76e6f67ac8ae", partial = "1bbf5193ad71b4ffac6a8f5217e0012f24f417cd485e0777466138de799a059f" }

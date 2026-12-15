@@ -1,0 +1,51 @@
+{
+  "event_winners": {
+    "best_f1": "sep30-smooth10-peak25",
+    "best_short": "sep20-smooth10-peak20"
+  },
+  "configs": {
+    "baseline": {
+      "smoothing_sec": 0.015,
+      "minimum_separation_sec": 0.03,
+      "peak_threshold": 0.35,
+      "confidence_threshold": 0.25,
+      "target_width_sec": 0.02,
+      "peak_selection": true,
+      "spectral_weight": 1.0,
+      "energy_weight": 0.8,
+      "periodicity_weight": 0.7,
+      "formant_weight": 0.7,
+      "voicing_weight": 0.9,
+      "onset_weight": 0.8
+    },
+    "best_f1": {
+      "smoothing_sec": 0.01,
+      "minimum_separation_sec": 0.03,
+      "peak_threshold": 0.25,
+      "confidence_threshold": 0.25,
+      "target_width_sec": 0.02,
+      "peak_selection": true,
+      "spectral_weight": 1.0,
+      "energy_weight": 0.8,
+      "periodicity_weight": 0.7,
+      "formant_weight": 0.7,
+      "voicing_weight": 0.9,
+      "onset_weight": 0.8
+    },
+    "best_short": {
+      "smoothing_sec": 0.01,
+      "minimum_separation_sec": 0.02,
+      "peak_threshold": 0.2,
+      "confidence_threshold": 0.25,
+      "target_width_sec": 0.02,
+      "peak_selection": true,
+      "spectral_weight": 1.0,
+      "energy_weight": 0.8,
+      "periodicity_weight": 0.7,
+      "formant_weight": 0.7,
+      "voicing_weight": 0.9,
+      "onset_weight": 0.8
+    }
+  },
+  "training_precision_floor": 0.5350586776070985
+}

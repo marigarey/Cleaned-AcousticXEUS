@@ -1,0 +1,149 @@
+{
+  "loss": [
+    3.5930704713417088,
+    1.8322400925208897,
+    1.3949434008054469,
+    1.0974810262841563,
+    0.8240228988024222
+  ],
+  "allocated_parameters": 187439,
+  "active_parameters": 186414,
+  "greedy": {
+    "utterances": 183,
+    "reference_phones": 2843,
+    "substitutions": 853,
+    "insertions": 85,
+    "deletions": 391,
+    "micro": {
+      "per": 46.746394653535,
+      "pfer": 18.374076679563853,
+      "fed": 522.3750000000003,
+      "substitution_rate": 30.003517411185364,
+      "insertion_rate": 2.989799507562434,
+      "deletion_rate": 13.753077734787198
+    },
+    "macro": {
+      "per": 53.936526903939885,
+      "pfer": 23.06089276716816,
+      "fed": 2.8545081967213113,
+      "substitution_rate": 33.35888933362204,
+      "insertion_rate": 4.087804621582492,
+      "deletion_rate": 16.48983294873535
+    },
+    "feature_metric_utterances": 183,
+    "unsupported_ipa": [],
+    "delta_vs_greedy_pp": 4.009848751319029,
+    "ci95_pp": [
+      1.623466962167259,
+      6.346206391062227
+    ]
+  },
+  "beam": {
+    "utterances": 183,
+    "reference_phones": 2843,
+    "substitutions": 869,
+    "insertions": 83,
+    "deletions": 363,
+    "micro": {
+      "per": 46.25395708758354,
+      "pfer": 17.344501113846878,
+      "fed": 493.10416666666674,
+      "substitution_rate": 30.56630320084418,
+      "insertion_rate": 2.919451283855083,
+      "deletion_rate": 12.768202602884276
+    },
+    "macro": {
+      "per": 52.68823725122207,
+      "pfer": 20.734704583399544,
+      "fed": 2.6945582877959926,
+      "substitution_rate": 34.572012792397096,
+      "insertion_rate": 4.15505655286983,
+      "deletion_rate": 13.961167905955147
+    },
+    "feature_metric_utterances": 183,
+    "unsupported_ipa": [],
+    "delta_vs_greedy_pp": 3.5174111853675694,
+    "ci95_pp": [
+      0.9130866688258239,
+      5.89243856884706
+    ]
+  },
+  "fixed_pool": {
+    "metrics": {
+      "historical": {
+        "errors": 1215,
+        "reference_phones": 2843,
+        "per": 0.42736545902215967
+      },
+      "oracle": {
+        "errors": 1008,
+        "reference_phones": 2843,
+        "per": 0.354555047485051
+      },
+      "neural": {
+        "errors": 1193,
+        "reference_phones": 2843,
+        "per": 0.41962715441435106
+      },
+      "layer_rescoring": {
+        "errors": 1211,
+        "reference_phones": 2843,
+        "per": 0.42595849454801266
+      }
+    },
+    "weights": {
+      "neural": {
+        "ctc": 8.44894848053825,
+        "length": 4.197427920437896,
+        "duration": 1.5104070949833701
+      },
+      "layer_rescoring": {
+        "ctc": 8.949331275698315,
+        "length": 4.040747507541037,
+        "duration": 1.5812079199224964,
+        "layer_ctc": -0.6355082304202132
+      }
+    },
+    "speaker_bootstrap_ci95": [
+      0.001689165424569195,
+      0.010337118708566163
+    ],
+    "fit_utterances": 783,
+    "dev_speakers": 13,
+    "delta_vs_neural_fraction": 0.006331340133661625
+  },
+  "rescored": {
+    "utterances": 183,
+    "reference_phones": 2843,
+    "substitutions": 772,
+    "insertions": 80,
+    "deletions": 359,
+    "micro": {
+      "per": 42.59584945480127,
+      "pfer": 16.42777582366046,
+      "fed": 467.0416666666669,
+      "substitution_rate": 27.154414351037637,
+      "insertion_rate": 2.8139289482940555,
+      "deletion_rate": 12.627506155469575
+    },
+    "macro": {
+      "per": 51.92147045699533,
+      "pfer": 24.098062054923776,
+      "fed": 2.5521402550091072,
+      "substitution_rate": 28.883565387712476,
+      "insertion_rate": 3.367996335658683,
+      "deletion_rate": 19.669908733624165
+    },
+    "feature_metric_utterances": 183,
+    "unsupported_ipa": [],
+    "delta_vs_greedy_pp": -0.14069644741470277,
+    "ci95_pp": [
+      -0.7664757702523233,
+      0.6214109543936234
+    ]
+  },
+  "layer_weights": {
+    "12": 0.6397303938865662,
+    "final": 0.36026957631111145
+  }
+}

@@ -1,0 +1,22 @@
+# Keep these recognizers in their own provisioned environments. Commands must
+# print either space-delimited phone tokens or the documented JSON object.
+[adapters.allosaurus]
+python = "/REPLACE/allosaurus/bin/python"
+checkpoint = "/REPLACE/allosaurus-model"
+model_revision = "REPLACE_WITH_MODEL_IDENTITY"
+output_format = "space_tokens"
+timeout_sec = 600
+command = ["{python}", "-m", "allosaurus.run", "--model", "{checkpoint}", "-i", "{audio}"]
+decoding = { language = "ipa", topk = 1 }
+
+# wav2ipa/multipa's repository CLI evaluates its own prepared Buckeye dataset,
+# so Bascom should point this template at the already-validated single-file
+# wrapper from that checkout/checkpoint rather than importing it here.
+[adapters.wav2ipa]
+python = "/REPLACE/wav2ipa/bin/python"
+checkpoint = "/REPLACE/wav2ipa-checkpoint"
+model_revision = "REPLACE_WITH_GIT_AND_CHECKPOINT_IDENTITY"
+output_format = "json"
+timeout_sec = 600
+command = ["{python}", "/REPLACE/wav2ipa_single_file.py", "--checkpoint", "{checkpoint}", "--audio", "{audio}"]
+decoding = { strategy = "ctc_greedy", token_boundaries = "explicit" }

@@ -1,0 +1,53 @@
+[packages]
+numpy = ">=1.26,<3"
+panphon = "==0.22.2"
+torch = "==2.8.0"
+torchaudio = "==2.8.0"
+transformers = "==4.57.3"
+
+[environments.allosaurus]
+python = "$ALLOSAURUS_PYTHON"
+packages = { allosaurus = ">=1" }
+required = false
+
+[environments.wav2ipa]
+python = "$WAV2IPA_PYTHON"
+packages = { multipa = ">=0" }
+required = false
+
+[checkpoints.phoneticxeus]
+path = "$PHONETICXEUS_CHECKPOINT"
+sha256 = "ad58bf20a60e9d0380327bd8b2d0e8e90a9b8de2adccbfb479f9b21ea85eda18"
+required = true
+
+[checkpoints.allosaurus]
+path = "$ALLOSAURUS_CHECKPOINT"
+required = false
+
+[checkpoints.wav2ipa]
+path = "$WAV2IPA_CHECKPOINT"
+required = false
+
+[datasets.frozen_test]
+path = "$DORECO_FROZEN_MANIFEST"
+utterances = 3359
+validate_audio = true
+required = true
+
+[datasets.known_spans]
+path = "$DORECO_SPAN_MANIFEST"
+utterances = 3894
+validate_audio = true
+required = true
+
+[writable.output]
+path = "$PHASE2_OUTPUT_ROOT"
+
+[writable.cache]
+path = "$ACOUSTICXEUS_CACHE_DIR"
+
+[resources]
+storage_path = "$PHASE2_OUTPUT_ROOT"
+minimum_free_bytes = 50000000000
+require_cuda = true
+minimum_cuda_free_bytes = 8000000000

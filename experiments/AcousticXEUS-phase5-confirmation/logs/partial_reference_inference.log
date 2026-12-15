@@ -1,0 +1,3 @@
+nohup: ignoring input
+Fetching 39 files:   0%|          | 0/39 [00:00<?, ?it/s]Fetching 39 files:  21%|██        | 8/39 [00:00<00:01, 20.78it/s]Fetching 39 files:  41%|████      | 16/39 [00:00<00:00, 27.28it/s]Fetching 39 files:  62%|██████▏   | 24/39 [00:00<00:00, 29.45it/s]Fetching 39 files:  82%|████████▏ | 32/39 [00:00<00:00, 32.41it/s]Fetching 39 files:  97%|█████████▋| 38/39 [00:20<00:00,  1.90it/s]Fetching 39 files: 100%|██████████| 39/39 [04:15<00:00,  6.55s/it]Fetching 39 files: 100%|██████████| 39/39 [04:15<00:00,  6.55s/it]
+`torch_dtype` is deprecated! Use `dtype` instead!

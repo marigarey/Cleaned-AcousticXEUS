@@ -1,0 +1,14 @@
+[experiment]
+seed = 0
+bootstrap_repetitions = 2000
+protocol = "phone_aware"
+
+[identity]
+duration_tolerance_sec = 0.000001
+require_audio_sha256 = true
+require_clip_boundaries = true
+require_matching_reference = true
+
+[bootstrap]
+preferred_cluster = "recording_id"
+fallback_cluster = "speaker_id"

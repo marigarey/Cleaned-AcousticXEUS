@@ -1,0 +1,82 @@
+output_root = "experiments/phase3"
+seed = 3001
+calibration_fraction = 0.5
+pretrained_exposure = "Unknown for these recordings. Recording isolation applies to Phase 3A fit and evaluation."
+confidence_thresholds = [0.25, 0.5, 0.65, 0.75, 0.85, 0.9, 0.95]
+maximum_selective_phone_risk = 0.2
+
+[cache]
+heads = ["4", "8", "12", "final"]
+dtype = "float32"
+estimated_vocabulary_size = 1024
+estimated_stride_sec = 0.020
+maximum_bytes = 32_212_254_720
+minimum_free_bytes = 1_073_741_824
+validate_upstream_examples = 3
+fp16_max_abs_error = 0.001
+fp16_max_relative_error = 0.001
+
+[smoke]
+max_examples_per_cohort = 3
+maximum_trials_per_experiment = 3
+bootstrap_repetitions = 20
+live_profile_examples = 2
+
+[smoke.gating]
+epochs = 1
+
+[pilot]
+max_examples_per_cohort = 100
+maximum_trials_per_experiment = 12
+bootstrap_repetitions = 200
+live_profile_examples = 10
+
+[full]
+bootstrap_repetitions = 1000
+live_profile_examples = 25
+
+[selection]
+beam_finalists = 3
+beam_widths = [3, 8]
+token_prune = 10
+# maximum_insertion_increase_pp = 3.0
+# maximum_decoder_cost_ratio = 15.0
+
+[gating]
+enabled = true
+hidden_dim = 16
+epochs = 2
+learning_rate = 0.005
+train_on_known_spans = false
+candidates = [{ utterance_level = false }, { utterance_level = true, hidden_dim = 8 }]
+
+[experiments.A1]
+token_prune = 12
+
+[search.A1]
+beam_width = [3, 8]
+
+[search.A2]
+temperature = [0.75, 1.0, 1.25, 1.5]
+
+[search.A3]
+blank_bias = [0.0, -0.25, -0.5, -1.0]
+
+[search.A5]
+layer12_weight = [0.25, 0.5, 0.75]
+
+[search.A6]
+weights = [
+  { "4" = 1, "8" = 1, "12" = 1, final = 1 },
+  { "4" = 1, "8" = 1, "12" = 2, final = 3 },
+]
+
+[search.A7]
+blank_bias = [-0.25, -0.5, -1.0]
+layer12_weight = [0.25, 0.5, 0.75]
+
+[search.A8]
+"rule.blank_threshold" = [0.5, 0.65, 0.8]
+"rule.utterance_level" = [false, true]
+"rule.smoothing_radius" = [0, 2]
+alternate_weight = [0.6, 0.75]

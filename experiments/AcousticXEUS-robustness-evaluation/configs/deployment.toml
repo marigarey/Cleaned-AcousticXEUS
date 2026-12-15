@@ -1,0 +1,9 @@
+[inference]
+# Inference windows never exceed this duration. The owned core excludes context.
+maximum_chunk_sec = 30.0
+context_sec = 1.0
+overlap_sec = 0.5
+
+# Minimally destructive by default. This is explicit peak normalization, not
+# loudness normalization, denoising, VAD, or source separation.
+normalize = false

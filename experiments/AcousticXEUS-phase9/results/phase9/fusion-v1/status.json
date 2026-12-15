@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "evaluation_utterances": 200,
+  "common_feature_utterances": 200,
+  "warning": "Single-seed development pilot; full-only vs span comparisons differ in training schedule; shuffle controls randomize reconstruction targets only."
+}

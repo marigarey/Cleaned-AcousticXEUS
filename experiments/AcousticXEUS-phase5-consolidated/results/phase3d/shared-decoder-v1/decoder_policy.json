@@ -1,0 +1,246 @@
+{
+  "shared": [
+    {
+      "model": "D0",
+      "origin": "historical_calibrated",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D1",
+      "origin": "cpu_checkpoint_inference",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D2",
+      "origin": "cpu_checkpoint_inference",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D3",
+      "origin": "cpu_checkpoint_inference",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D4",
+      "origin": "cpu_checkpoint_inference",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D5",
+      "origin": "cpu_checkpoint_inference",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D11",
+      "origin": "cpu_checkpoint_inference",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D12",
+      "origin": "cpu_checkpoint_inference",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D13",
+      "origin": "historical_calibrated",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D6",
+      "origin": "cpu_checkpoint_inference",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D7",
+      "origin": "historical_calibrated",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D8",
+      "origin": "cpu_checkpoint_inference",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D9",
+      "origin": "cpu_checkpoint_inference",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D-shuffled",
+      "origin": "cpu_checkpoint_inference",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    {
+      "model": "D-pm",
+      "origin": "cpu_checkpoint_inference",
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    }
+  ],
+  "original": {
+    "D0": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    "D1": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.68315171835708,
+      "temperature": 1.1
+    },
+    "D2": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.45962559374127,
+      "temperature": 1.1
+    },
+    "D3": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.45962559374127,
+      "temperature": 1.1
+    },
+    "D4": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.5434478904722,
+      "temperature": 1.1
+    },
+    "D5": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.57138865604918,
+      "temperature": 1.1
+    },
+    "D11": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.5434478904722,
+      "temperature": 1.1
+    },
+    "D12": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.57138865604918,
+      "temperature": 1.1
+    },
+    "D13": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.65521095278011,
+      "temperature": 1.0
+    },
+    "D6": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.487566359318244,
+      "temperature": 1.1
+    },
+    "D7": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.73903324951104,
+      "temperature": 1.0
+    },
+    "D8": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.487566359318244,
+      "temperature": 1.1
+    },
+    "D9": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.45962559374127,
+      "temperature": 1.1
+    },
+    "D-shuffled": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.487566359318244,
+      "temperature": 1.1
+    },
+    "D-pm": {
+      "beam_width": 8,
+      "blank_bias": -0.5,
+      "decoder": "beam",
+      "micro_per": 45.71109248393406,
+      "temperature": 0.9
+    }
+  }
+}

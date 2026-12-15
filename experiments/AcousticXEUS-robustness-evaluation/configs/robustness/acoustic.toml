@@ -1,0 +1,126 @@
+# Copy this file and replace every /path/to value with a verified Bascom path.
+[run]
+comparison = "acoustic"
+mode = "pilot" # smoke, pilot, intermediate, full
+seed = 4702
+device = "cuda"
+cache_dir = "/path/to/shared/huggingface-cache"
+observation_cache_entries = 2
+
+[cohort]
+# Phase 3C pilot-feature-ablation run directory or its prepare.json.
+source = "/path/to/experiments/phase3c/pilot-feature-ablation"
+partition = "development"
+
+[bootstrap]
+repetitions = 2000
+seed = 4702
+
+[[models]]
+name = "C0"
+source = "/path/to/experiments/phase3c/pilot-feature-ablation"
+experiment = "C0"
+decoder_modes = ["greedy", "calibrated"]
+
+[[models]]
+name = "C5"
+source = "/path/to/experiments/phase3c/pilot-feature-ablation"
+experiment = "C5"
+decoder_modes = ["greedy", "calibrated"]
+
+[[models]]
+name = "C7"
+source = "/path/to/experiments/phase3c/pilot-feature-ablation"
+experiment = "C7"
+decoder_modes = ["greedy", "calibrated"]
+
+[[models]]
+name = "C-shuffled"
+source = "/path/to/experiments/phase3c/pilot-feature-ablation"
+experiment = "C-shuffled"
+decoder_modes = ["greedy", "calibrated"]
+# An older standalone bundle without an embedded seed needs evaluation_seed
+# set to the seed recorded by the original Phase 3C workflow.
+
+[[comparisons]]
+family = "acoustic-conditioning"
+model = "C5"
+control = "C0"
+decoder_mode = "greedy"
+
+[[comparisons]]
+family = "acoustic-conditioning"
+model = "C7"
+control = "C0"
+decoder_mode = "greedy"
+
+[[comparisons]]
+family = "acoustic-negative-control"
+model = "C7"
+control = "C-shuffled"
+decoder_mode = "greedy"
+
+[[perturbations]]
+name = "clean"
+strength = 0.0
+category = "nuisance"
+
+[[perturbations]]
+name = "pitch"
+strength = -2.0
+category = "nuisance"
+
+[[perturbations]]
+name = "pitch"
+strength = 2.0
+category = "nuisance"
+
+[[perturbations]]
+name = "formant"
+strength = 0.9
+category = "phonetic_sensitivity"
+
+[[perturbations]]
+name = "formant"
+strength = 1.1
+category = "phonetic_sensitivity"
+
+[[perturbations]]
+name = "noise"
+strength = 10.0
+category = "nuisance"
+
+[[perturbations]]
+name = "reverberation"
+strength = 0.4
+category = "nuisance"
+
+[[perturbations]]
+name = "speaking_rate"
+strength = 0.9
+category = "phonetic_sensitivity"
+
+[[perturbations]]
+name = "speaking_rate"
+strength = 1.1
+category = "phonetic_sensitivity"
+
+[[perturbations]]
+name = "gain"
+strength = -6.0
+category = "nuisance"
+
+[[perturbations]]
+name = "lowpass"
+strength = 4000.0
+category = "nuisance"
+
+# Optional, never downloaded automatically:
+# [[perturbations]]
+# name = "background_music"
+# strength = 10.0
+# category = "nuisance"
+# [music]
+# path = "/path/to/licensed/music.wav"
+# license = "CC BY 4.0"
+# license_source = "https://example.invalid/asset-metadata"

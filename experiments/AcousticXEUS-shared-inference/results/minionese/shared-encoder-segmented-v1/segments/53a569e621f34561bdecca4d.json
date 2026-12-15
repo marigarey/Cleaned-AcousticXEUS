@@ -1,0 +1,70 @@
+{
+  "source": "/mnt/data1/guest/mari/acousticxeus/minionese-universal-v1/media/dae2b8189ebd7d4a2de1b3432ebb885e/remove_music_0.75/5c6e27ffeb240b41106e9f57cc575742/processed.wav",
+  "source_signature": [
+    15249416,
+    1797246472918360784
+  ],
+  "sample_rate": 16000,
+  "chunks": [
+    {
+      "file": "chunk_00000.wav",
+      "start_sec": 0.0,
+      "end_sec": 20.0
+    },
+    {
+      "file": "chunk_00001.wav",
+      "start_sec": 20.0,
+      "end_sec": 40.0
+    },
+    {
+      "file": "chunk_00002.wav",
+      "start_sec": 40.0,
+      "end_sec": 60.0
+    },
+    {
+      "file": "chunk_00003.wav",
+      "start_sec": 60.0,
+      "end_sec": 80.0
+    },
+    {
+      "file": "chunk_00004.wav",
+      "start_sec": 80.0,
+      "end_sec": 100.0
+    },
+    {
+      "file": "chunk_00005.wav",
+      "start_sec": 100.0,
+      "end_sec": 120.0
+    },
+    {
+      "file": "chunk_00006.wav",
+      "start_sec": 120.0,
+      "end_sec": 140.0
+    },
+    {
+      "file": "chunk_00007.wav",
+      "start_sec": 140.0,
+      "end_sec": 160.0
+    },
+    {
+      "file": "chunk_00008.wav",
+      "start_sec": 160.0,
+      "end_sec": 180.0
+    },
+    {
+      "file": "chunk_00009.wav",
+      "start_sec": 180.0,
+      "end_sec": 200.0
+    },
+    {
+      "file": "chunk_00010.wav",
+      "start_sec": 200.0,
+      "end_sec": 220.0
+    },
+    {
+      "file": "chunk_00011.wav",
+      "start_sec": 220.0,
+      "end_sec": 238.2706875
+    }
+  ]
+}

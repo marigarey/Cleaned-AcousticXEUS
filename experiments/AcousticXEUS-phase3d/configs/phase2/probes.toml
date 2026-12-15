@@ -1,0 +1,52 @@
+[experiment]
+seed = 0
+
+[model]
+id = "changelinglab/PhoneticXeus"
+revision = "3a8d860fa68f8936ceb4196651221215bab9dae4"
+local_files_only = true
+
+[device]
+type = "cuda"
+
+[precision]
+dtype = "float32"
+
+[extraction]
+layers = ["input_acoustic", "interctc:4", "interctc:8", "interctc:12", "final"]
+estimated_layer_dimensions = 1024
+estimated_stride_sec = 0.020
+verify_logits_examples = 1
+
+[alignment]
+pool_std = true
+max_dimension = 128
+formant_reliability_min = 0.50
+boundary_tolerance_sec = 0.015
+require_phone_contained_rf = false
+
+[acoustic]
+sample_rate = 16000
+
+[probe]
+type = "linear"
+regularization = [0.000001, 0.0001, 0.01, 1.0]
+batch_size = 4096
+bootstrap_repetitions = 1000
+
+[splits]
+validation_fraction = 0.15
+test_fraction = 0.15
+
+[targets]
+regression = ["f0_hz", "f1_hz", "f2_hz", "f3_hz", "f4_hz", "intensity_dbfs", "rms_energy", "hnr_db", "spectral_centroid_hz", "spectral_flux", "phone_duration_sec", "f1_reliable_vowel_hz", "f2_reliable_vowel_hz", "f3_reliable_vowel_hz", "f4_reliable_vowel_hz"]
+classification = ["phone_identity", "manner", "place", "voicing", "nasality", "aspiration", "vowel_height", "vowel_backness", "vowel_rounding", "boundary"]
+
+[controls]
+mean_or_majority = true
+random_representations = true
+shuffled_labels = true
+explicit_acoustic_features = true
+
+[errors]
+min_stratum_phones = 12

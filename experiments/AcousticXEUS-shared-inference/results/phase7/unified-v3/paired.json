@@ -1,0 +1,986 @@
+[
+  {
+    "decoder": "greedy",
+    "candidate": "U1",
+    "control": "U0",
+    "effects": {
+      "per": {
+        "difference": 2.046699336984723,
+        "ci95_low": 0.10244844917603367,
+        "ci95_high": 3.4565786258955167,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.049237170596393924
+      },
+      "deletion_rate": {
+        "difference": 3.286249639665611,
+        "ci95_low": 2.1056020415236674,
+        "ci95_high": 4.362091312667575,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.238993710691824
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U2",
+    "control": "U1",
+    "effects": {
+      "per": {
+        "difference": -1.6431248198328063,
+        "ci95_low": -3.204713297347629,
+        "ci95_high": -0.03169353418727253,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.037673496364838105
+      },
+      "deletion_rate": {
+        "difference": -4.554626693571635,
+        "ci95_low": -7.20095781166538,
+        "ci95_high": -1.995703669809537,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.2673434856175973
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U3",
+    "control": "U2",
+    "effects": {
+      "per": {
+        "difference": 0.17296050735082247,
+        "ci95_low": -0.5279280916306689,
+        "ci95_high": 1.0353927717925129,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.004120879120879143
+      },
+      "deletion_rate": {
+        "difference": 0.2882675122513696,
+        "ci95_low": -0.25121842730316274,
+        "ci95_high": 0.8657164678038816,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.02309468822170903
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U4",
+    "control": "U2",
+    "effects": {
+      "per": {
+        "difference": -0.3747477659267844,
+        "ci95_low": -1.1703706423971085,
+        "ci95_high": 0.5798317813133341,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.008928571428571532
+      },
+      "deletion_rate": {
+        "difference": 0.7494955318535599,
+        "ci95_low": -0.5378679370614867,
+        "ci95_high": 1.928248452194844,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.0600461893764434
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U5",
+    "control": "U3",
+    "effects": {
+      "per": {
+        "difference": -0.9801095416546559,
+        "ci95_low": -1.6981340436853714,
+        "ci95_high": -0.266491697629673,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.02325581395348838
+      },
+      "deletion_rate": {
+        "difference": 0.37474776592677905,
+        "ci95_low": -0.8876134239204784,
+        "ci95_high": 1.7567393983954311,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.029345372460496535
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U5",
+    "control": "U4",
+    "effects": {
+      "per": {
+        "difference": -0.43240126837704906,
+        "ci95_low": -0.8604602684976468,
+        "ci95_high": 0.0327014336876184,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.01039501039501028
+      },
+      "deletion_rate": {
+        "difference": -0.08648025367541123,
+        "ci95_low": -0.6629178197372664,
+        "ci95_high": 0.43655413271245713,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.006535947712418335
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U5",
+    "control": "U2",
+    "effects": {
+      "per": {
+        "difference": -0.8071490343038334,
+        "ci95_low": -1.5256458047074608,
+        "ci95_high": 0.1410326363034812,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.019230769230769218
+      },
+      "deletion_rate": {
+        "difference": 0.6630152781781486,
+        "ci95_low": -0.537125817549842,
+        "ci95_high": 1.7799005902266838,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.05311778290993066
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U6",
+    "control": "U5",
+    "effects": {
+      "per": {
+        "difference": 0.922456039204377,
+        "ci95_low": 0.09349471574250039,
+        "ci95_high": 1.688304357408956,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.02240896358543406
+      },
+      "deletion_rate": {
+        "difference": -1.1818968002306143,
+        "ci95_low": -2.6225410654354113,
+        "ci95_high": 0.1410308271193167,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.08991228070175442
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U4",
+    "control": "U4-S",
+    "effects": {
+      "per": {
+        "difference": 0.14413375612568302,
+        "ci95_low": -0.4174683234414395,
+        "ci95_high": 0.5979869636599793,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.0034770514603615745
+      },
+      "deletion_rate": {
+        "difference": 1.3836840588065726,
+        "ci95_low": 0.0651183907566729,
+        "ci95_high": 2.5337432895506597,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.11678832116788322
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U5",
+    "control": "U5-S",
+    "effects": {
+      "per": {
+        "difference": -0.5188815220524603,
+        "ci95_low": -1.3107120660158191,
+        "ci95_high": 0.33594546493879685,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.012448132780082883
+      },
+      "deletion_rate": {
+        "difference": 0.2594407610262319,
+        "ci95_low": -0.9703192007056177,
+        "ci95_high": 1.3231471880566519,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.02013422818791943
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U6",
+    "control": "U6-A",
+    "effects": {
+      "per": {
+        "difference": 0.6053617757278715,
+        "ci95_low": -0.11959312873131225,
+        "ci95_high": 1.3402341359506682,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.014593467685892886
+      },
+      "deletion_rate": {
+        "difference": 0.34592101470164316,
+        "ci95_low": -0.5116915941424779,
+        "ci95_high": 1.1644190503229457,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.029776674937965264
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U6-A",
+    "control": "U5",
+    "effects": {
+      "per": {
+        "difference": 0.3170942634765055,
+        "ci95_low": -0.2246926057993093,
+        "ci95_high": 0.9431535349228299,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.007703081232492979
+      },
+      "deletion_rate": {
+        "difference": -1.5278178149322574,
+        "ci95_low": -2.4862024613405826,
+        "ci95_high": -0.3499844270007056,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.11622807017543862
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U1",
+    "control": "U0",
+    "effects": {
+      "per": {
+        "difference": 1.3260305563563008,
+        "ci95_low": -0.40477860186767173,
+        "ci95_high": 2.5711154258496713,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.032485875706214744
+      },
+      "deletion_rate": {
+        "difference": 1.4989910637071198,
+        "ci95_low": 0.8580926109135416,
+        "ci95_high": 2.124750362701017,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.14565826330532208
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U2",
+    "control": "U1",
+    "effects": {
+      "per": {
+        "difference": -0.17296050735082247,
+        "ci95_low": -1.3390745658412528,
+        "ci95_high": 1.1082030900168913,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.0041039671682626755
+      },
+      "deletion_rate": {
+        "difference": -2.334966849236091,
+        "ci95_low": -3.6795726111963063,
+        "ci95_high": -1.033630685567607,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.19804400977995107
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U3",
+    "control": "U2",
+    "effects": {
+      "per": {
+        "difference": -0.2594407610262337,
+        "ci95_low": -0.9551024131357486,
+        "ci95_high": 0.4849704638322331,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.006181318681318713
+      },
+      "deletion_rate": {
+        "difference": -0.7783222830786976,
+        "ci95_low": -1.2576945889373385,
+        "ci95_high": -0.08660607830557929,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.08231707317073175
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U4",
+    "control": "U2",
+    "effects": {
+      "per": {
+        "difference": -1.268377053906029,
+        "ci95_low": -2.0440840411246404,
+        "ci95_high": -0.10950052084253133,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.03021978021978032
+      },
+      "deletion_rate": {
+        "difference": 0.7783222830786976,
+        "ci95_low": -0.0684666678670689,
+        "ci95_high": 1.637786563702404,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.08231707317073175
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U5",
+    "control": "U3",
+    "effects": {
+      "per": {
+        "difference": -1.3836840588065726,
+        "ci95_low": -2.2083719192592963,
+        "ci95_high": -0.34482263463328666,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.0331720801658604
+      },
+      "deletion_rate": {
+        "difference": 0.6341885269530128,
+        "ci95_low": -0.45233903268874615,
+        "ci95_high": 1.5402432223964775,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.07308970099667779
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U5",
+    "control": "U4",
+    "effects": {
+      "per": {
+        "difference": -0.3747477659267773,
+        "ci95_low": -0.8231059282552982,
+        "ci95_high": 0.19729772818077593,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.009206798866855456
+      },
+      "deletion_rate": {
+        "difference": -0.9224560392043823,
+        "ci95_low": -1.3492405582922813,
+        "ci95_high": -0.5447660170129317,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.0901408450704226
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U5",
+    "control": "U2",
+    "effects": {
+      "per": {
+        "difference": -1.6431248198328063,
+        "ci95_low": -2.557726722963171,
+        "ci95_high": -0.41294196040768516,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.03914835164835168
+      },
+      "deletion_rate": {
+        "difference": -0.1441337561256848,
+        "ci95_low": -0.8998810130885593,
+        "ci95_high": 0.5413720226388986,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.015243902439024407
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U6",
+    "control": "U5",
+    "effects": {
+      "per": {
+        "difference": 1.5278178149322557,
+        "ci95_low": 0.30521265480790943,
+        "ci95_high": 2.547651267851441,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.03788420300214435
+      },
+      "deletion_rate": {
+        "difference": 0.7783222830786976,
+        "ci95_low": -0.432728429952139,
+        "ci95_high": 1.7298492676254766,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.0835913312693499
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U4",
+    "control": "U4-S",
+    "effects": {
+      "per": {
+        "difference": -0.4612280196021956,
+        "ci95_low": -1.0364410892253897,
+        "ci95_high": 0.16317189853609745,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.011204481792717203
+      },
+      "deletion_rate": {
+        "difference": 0.5188815220524656,
+        "ci95_low": -0.359138418172118,
+        "ci95_high": 1.359788435788362,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.053412462908011965
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U5",
+    "control": "U5-S",
+    "effects": {
+      "per": {
+        "difference": -1.412510810031712,
+        "ci95_low": -2.1209687913884117,
+        "ci95_high": -0.6664306330087315,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.03383977900552492
+      },
+      "deletion_rate": {
+        "difference": 0.1441337561256848,
+        "ci95_low": -0.5702734257807516,
+        "ci95_high": 0.6798501870924186,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.01572327044025159
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U6",
+    "control": "U6-A",
+    "effects": {
+      "per": {
+        "difference": 0.5188815220524603,
+        "ci95_low": -0.3383678491003709,
+        "ci95_high": 1.3196525943808075,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.012552301255230018
+      },
+      "deletion_rate": {
+        "difference": 1.326030556356299,
+        "ci95_low": 0.33381101972350347,
+        "ci95_high": 2.2664348382893804,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.15131578947368426
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U6-A",
+    "control": "U5",
+    "effects": {
+      "per": {
+        "difference": 1.0089362928797954,
+        "ci95_low": 0.22022304341724527,
+        "ci95_high": 1.6994925289645202,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.025017869907076554
+      },
+      "deletion_rate": {
+        "difference": -0.5477082732776015,
+        "ci95_low": -1.224383023249878,
+        "ci95_high": 0.2667244471010149,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.0588235294117647
+      },
+      "pfer": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      },
+      "fed": {
+        "matched_examples": 0,
+        "matched_reference_phones": 0,
+        "difference": null
+      }
+    }
+  }
+]

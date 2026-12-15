@@ -1,0 +1,56 @@
+[
+  {
+    "model": "E0",
+    "origin": "historical_calibrated",
+    "beam_width": 8,
+    "blank_bias": -0.5,
+    "decoder": "beam",
+    "micro_per": 45.65521095278011,
+    "temperature": 1.0
+  },
+  {
+    "model": "E1",
+    "origin": "cpu_checkpoint_inference",
+    "beam_width": 8,
+    "blank_bias": -0.5,
+    "decoder": "beam",
+    "micro_per": 45.65521095278011,
+    "temperature": 1.0
+  },
+  {
+    "model": "E2",
+    "origin": "historical_calibrated",
+    "beam_width": 8,
+    "blank_bias": -0.5,
+    "decoder": "beam",
+    "micro_per": 45.65521095278011,
+    "temperature": 1.0
+  },
+  {
+    "model": "E3",
+    "origin": "historical_calibrated",
+    "beam_width": 8,
+    "blank_bias": -0.5,
+    "decoder": "beam",
+    "micro_per": 45.65521095278011,
+    "temperature": 1.0
+  },
+  {
+    "model": "E4",
+    "origin": "cpu_checkpoint_inference",
+    "beam_width": 8,
+    "blank_bias": -0.5,
+    "decoder": "beam",
+    "micro_per": 45.65521095278011,
+    "temperature": 1.0
+  },
+  {
+    "model": "E5",
+    "origin": "cpu_checkpoint_inference",
+    "beam_width": 8,
+    "blank_bias": -0.5,
+    "decoder": "beam",
+    "micro_per": 45.65521095278011,
+    "temperature": 1.0
+  }
+]

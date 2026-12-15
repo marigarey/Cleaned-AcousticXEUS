@@ -1,0 +1,86 @@
+{
+  "U5__greedy": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U5__calibrated": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7-G10__greedy": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7-G10__calibrated": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7__greedy": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7__calibrated": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7-G50__greedy": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7-G50__calibrated": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7-G75__greedy": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7-G75__calibrated": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7-G100__greedy": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7-G100__calibrated": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  }
+}

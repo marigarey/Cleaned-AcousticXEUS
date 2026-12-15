@@ -1,0 +1,58 @@
+base_workflow = "../phase3b/workflow.toml"
+output_root = "experiments/phase3c"
+
+[phase3c]
+reference = "B3"
+experiments = ["C0", "C5", "C7"]
+matched_updates = true
+alignment = "linear"
+augmentation_base = "C7"
+
+[acoustic]
+window_sec = 0.025
+hop_sec = 0.01
+pitch_floor_hz = 50
+pitch_ceiling_hz = 600
+formant_ceiling_hz = 5500
+band_edges_hz = [500, 1500, 3500]
+mel_bins = 0
+chunk_seconds = 20
+
+[acoustic_cache]
+mode = "auto"
+maximum_bytes = 8589934592
+minimum_free_bytes = 1073741824
+
+[encoder]
+width = 32
+dropout = 0.1
+activation = "gelu"
+layer_norm = true
+vector_gate = false
+
+[normalization]
+capacity = 4096
+speaker_min_frames = 30
+
+[augmentation]
+conditions = ["noise=15", "gain=-6", "reverberation=0.25"]
+
+[robustness]
+enabled = false
+maximum_examples = 50
+conditions = ["pitch=-2", "pitch=2", "formant=0.9", "formant=1.1", "noise=10", "reverberation=0.4", "speaking_rate=0.9", "speaking_rate=1.1", "gain=-6", "lowpass=4000"]
+
+[smoke]
+synthetic = true
+epochs = 1
+
+[diagnostic]
+synthetic = false
+diagnostic_learning_rate = 0.003
+epochs = 70
+patience = 70
+frame_budget = 600
+min_optimizer_updates = 30
+
+[diagnostic.readiness]
+minimum_optimizer_updates = 30

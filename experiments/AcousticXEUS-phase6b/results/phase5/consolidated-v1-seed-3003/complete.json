@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "arms": [
+    "layer-final",
+    "acoustic-residual",
+    "combined",
+    "shuffled"
+  ]
+}

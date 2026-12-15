@@ -1,0 +1,3139 @@
+{
+  "greedy": {
+    "phones": 3469,
+    "utterances": 200,
+    "per": 41.74113577399827,
+    "sub_rate": 25.97290285384837,
+    "del_rate": 13.952147592966273,
+    "ins_rate": 1.8160853271836264,
+    "language_per": {
+      "gow": 53.57142857142857,
+      "x-sadu1234": 60.0,
+      "fnb": 34.48275862068966,
+      "ptv": 49.82078853046595,
+      "tci": 47.53086419753087,
+      "ngk": 35.944700460829495,
+      "kke": 35.369774919614144,
+      "x-tsim1256": 45.76271186440678,
+      "svs": 22.429906542056074,
+      "evn": 49.87341772151899
+    },
+    "macro_per": 43.47863514285405,
+    "fed": 579.3541666666666,
+    "pfer": 16.700898433746517,
+    "feature_metric_utterances": 200,
+    "feature_metric_phones": 3469,
+    "unsupported_ipa": []
+  },
+  "historical_calibrated": {
+    "phones": 3469,
+    "utterances": 200,
+    "per": 41.164600749495534,
+    "sub_rate": 27.616027673681177,
+    "del_rate": 10.954165465552032,
+    "ins_rate": 2.5944076102623232,
+    "language_per": {
+      "gow": 53.92857142857143,
+      "x-sadu1234": 57.83783783783784,
+      "fnb": 34.71264367816092,
+      "ptv": 50.17921146953405,
+      "tci": 45.47325102880659,
+      "ngk": 33.64055299539171,
+      "kke": 36.334405144694536,
+      "x-tsim1256": 45.76271186440678,
+      "svs": 22.66355140186916,
+      "evn": 49.11392405063291
+    },
+    "macro_per": 42.96466608999059,
+    "fed": 514.8958333333336,
+    "pfer": 14.842774094359573,
+    "feature_metric_utterances": 200,
+    "feature_metric_phones": 3469,
+    "unsupported_ipa": []
+  },
+  "beam_top1": {
+    "phones": 3469,
+    "utterances": 200,
+    "per": 41.222254251945806,
+    "sub_rate": 26.203516863649465,
+    "del_rate": 13.087345056212165,
+    "ins_rate": 1.9313923320841742,
+    "language_per": {
+      "gow": 53.92857142857143,
+      "x-sadu1234": 57.83783783783784,
+      "fnb": 34.71264367816092,
+      "ptv": 49.82078853046595,
+      "tci": 46.50205761316872,
+      "ngk": 34.7926267281106,
+      "kke": 34.40514469453376,
+      "x-tsim1256": 45.76271186440678,
+      "svs": 22.19626168224299,
+      "evn": 49.36708860759494
+    },
+    "macro_per": 42.9325732665094,
+    "fed": null,
+    "pfer": null,
+    "feature_metric_utterances": 0,
+    "feature_metric_phones": 0,
+    "unsupported_ipa": []
+  },
+  "greedy_plus_beam_oracle": {
+    "phones": 3469,
+    "utterances": 200,
+    "per": 34.96684923609109,
+    "sub_rate": 21.620063418852695,
+    "del_rate": 11.703660997405592,
+    "ins_rate": 1.6431248198328048,
+    "language_per": {
+      "gow": 50.0,
+      "x-sadu1234": 42.16216216216216,
+      "fnb": 31.724137931034484,
+      "ptv": 44.086021505376344,
+      "tci": 36.41975308641975,
+      "ngk": 29.493087557603687,
+      "kke": 24.758842443729904,
+      "x-tsim1256": 38.559322033898304,
+      "svs": 18.457943925233646,
+      "evn": 46.075949367088604
+    },
+    "macro_per": 36.17372200125469,
+    "fed": 59.79166666666666,
+    "pfer": 15.902039007092197,
+    "feature_metric_utterances": 29,
+    "feature_metric_phones": 376,
+    "unsupported_ipa": []
+  },
+  "oracle_delta": {
+    "delta_pp": -6.7742865379071775,
+    "ci95_pp": [
+      -9.03509217942795,
+      -4.644631100978764
+    ],
+    "clusters": 17
+  },
+  "segment_rank_counts": {
+    "intervals": 3469,
+    "scored": 3456,
+    "top1": 1553,
+    "top2": 2020,
+    "top3": 2271,
+    "top5": 2583,
+    "top10": 2915
+  },
+  "segment_rank_by_duration": {
+    "40ms_or_longer": {
+      "intervals": 2612,
+      "scored": 2601,
+      "top1": 1326,
+      "top2": 1690,
+      "top3": 1887,
+      "top5": 2093,
+      "top10": 2300
+    },
+    "short_under_40ms": {
+      "intervals": 857,
+      "scored": 855,
+      "top1": 227,
+      "top2": 330,
+      "top3": 384,
+      "top5": 490,
+      "top10": 615
+    }
+  },
+  "confusions": [
+    {
+      "op": "del",
+      "reference": "i",
+      "hypothesis": null,
+      "count": 40
+    },
+    {
+      "op": "del",
+      "reference": "n",
+      "hypothesis": null,
+      "count": 36
+    },
+    {
+      "op": "del",
+      "reference": "ʔ",
+      "hypothesis": null,
+      "count": 34
+    },
+    {
+      "op": "del",
+      "reference": "u",
+      "hypothesis": null,
+      "count": 31
+    },
+    {
+      "op": "del",
+      "reference": "a",
+      "hypothesis": null,
+      "count": 27
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "ɛ",
+      "count": 27
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "o",
+      "count": 26
+    },
+    {
+      "op": "del",
+      "reference": "ə",
+      "hypothesis": null,
+      "count": 25
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "e",
+      "count": 24
+    },
+    {
+      "op": "del",
+      "reference": "e",
+      "hypothesis": null,
+      "count": 23
+    },
+    {
+      "op": "del",
+      "reference": "o",
+      "hypothesis": null,
+      "count": 20
+    },
+    {
+      "op": "del",
+      "reference": "w",
+      "hypothesis": null,
+      "count": 19
+    },
+    {
+      "op": "sub",
+      "reference": "aː",
+      "hypothesis": "a",
+      "count": 19
+    },
+    {
+      "op": "del",
+      "reference": "m",
+      "hypothesis": null,
+      "count": 18
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "aː",
+      "count": 17
+    },
+    {
+      "op": "sub",
+      "reference": "ɔ",
+      "hypothesis": "o",
+      "count": 17
+    },
+    {
+      "op": "del",
+      "reference": "ŋ",
+      "hypothesis": null,
+      "count": 15
+    },
+    {
+      "op": "sub",
+      "reference": "t",
+      "hypothesis": "d",
+      "count": 14
+    },
+    {
+      "op": "del",
+      "reference": "j",
+      "hypothesis": null,
+      "count": 14
+    },
+    {
+      "op": "del",
+      "reference": "k",
+      "hypothesis": null,
+      "count": 14
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "ɔ",
+      "count": 13
+    },
+    {
+      "op": "del",
+      "reference": "ɸ",
+      "hypothesis": null,
+      "count": 13
+    },
+    {
+      "op": "sub",
+      "reference": "eː",
+      "hypothesis": "e",
+      "count": 12
+    },
+    {
+      "op": "del",
+      "reference": "ɔ",
+      "hypothesis": null,
+      "count": 11
+    },
+    {
+      "op": "sub",
+      "reference": "iː",
+      "hypothesis": "i",
+      "count": 11
+    },
+    {
+      "op": "del",
+      "reference": "ɛ",
+      "hypothesis": null,
+      "count": 10
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "a",
+      "count": 10
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "i",
+      "count": 10
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "eː",
+      "count": 10
+    },
+    {
+      "op": "del",
+      "reference": "r",
+      "hypothesis": null,
+      "count": 9
+    },
+    {
+      "op": "del",
+      "reference": "p",
+      "hypothesis": null,
+      "count": 9
+    },
+    {
+      "op": "sub",
+      "reference": "k",
+      "hypothesis": "ɡ",
+      "count": 9
+    },
+    {
+      "op": "del",
+      "reference": "ɣ",
+      "hypothesis": null,
+      "count": 9
+    },
+    {
+      "op": "del",
+      "reference": "t",
+      "hypothesis": null,
+      "count": 9
+    },
+    {
+      "op": "del",
+      "reference": "l",
+      "hypothesis": null,
+      "count": 9
+    },
+    {
+      "op": "sub",
+      "reference": "ɡ",
+      "hypothesis": "k",
+      "count": 9
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "a",
+      "count": 8
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "a",
+      "count": 8
+    },
+    {
+      "op": "sub",
+      "reference": "oː",
+      "hypothesis": "o",
+      "count": 7
+    },
+    {
+      "op": "sub",
+      "reference": "mʷ",
+      "hypothesis": "m",
+      "count": 7
+    },
+    {
+      "op": "sub",
+      "reference": "ɸ",
+      "hypothesis": "b",
+      "count": 7
+    },
+    {
+      "op": "sub",
+      "reference": "m",
+      "hypothesis": "n",
+      "count": 7
+    },
+    {
+      "op": "del",
+      "reference": "d",
+      "hypothesis": null,
+      "count": 7
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "o",
+      "count": 7
+    },
+    {
+      "op": "del",
+      "reference": "ɡ",
+      "hypothesis": null,
+      "count": 7
+    },
+    {
+      "op": "del",
+      "reference": "b",
+      "hypothesis": null,
+      "count": 7
+    },
+    {
+      "op": "sub",
+      "reference": "l",
+      "hypothesis": "r",
+      "count": 6
+    },
+    {
+      "op": "sub",
+      "reference": "p",
+      "hypothesis": "b",
+      "count": 6
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "i",
+      "count": 6
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "o",
+      "count": 6
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "k",
+      "count": 6
+    },
+    {
+      "op": "del",
+      "reference": "aː",
+      "hypothesis": null,
+      "count": 6
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "e",
+      "count": 6
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "a",
+      "count": 6
+    },
+    {
+      "op": "sub",
+      "reference": "b",
+      "hypothesis": "p",
+      "count": 6
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "ɔ",
+      "count": 6
+    },
+    {
+      "op": "sub",
+      "reference": "æ",
+      "hypothesis": "e",
+      "count": 6
+    },
+    {
+      "op": "sub",
+      "reference": "ɛː",
+      "hypothesis": "e",
+      "count": 5
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "a",
+      "count": 5
+    },
+    {
+      "op": "sub",
+      "reference": "ŋ",
+      "hypothesis": "m",
+      "count": 5
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "u",
+      "count": 5
+    },
+    {
+      "op": "sub",
+      "reference": "r",
+      "hypothesis": "n",
+      "count": 5
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "e",
+      "count": 5
+    },
+    {
+      "op": "sub",
+      "reference": "æ",
+      "hypothesis": "a",
+      "count": 5
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "j",
+      "count": 5
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "w",
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "k",
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "i",
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "tː",
+      "hypothesis": "t",
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "ɡʷ",
+      "hypothesis": "k",
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "n",
+      "hypothesis": "m",
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "n",
+      "hypothesis": "l",
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "t",
+      "hypothesis": "a",
+      "count": 4
+    },
+    {
+      "op": "del",
+      "reference": "iː",
+      "hypothesis": null,
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "ə",
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "ɛː",
+      "hypothesis": "ɛ",
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "ə",
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "ɣ",
+      "hypothesis": "k",
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "u",
+      "count": 4
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "ə",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "l",
+      "hypothesis": "i",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "n",
+      "hypothesis": "ɛ",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "æ",
+      "hypothesis": "ɛ",
+      "count": 3
+    },
+    {
+      "op": "del",
+      "reference": "ɲ",
+      "hypothesis": null,
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "β̞",
+      "hypothesis": "b",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "w",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "eː",
+      "hypothesis": "i",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "w",
+      "hypothesis": "v",
+      "count": 3
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "u",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "l",
+      "hypothesis": "a",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "ʔ",
+      "hypothesis": "a",
+      "count": 3
+    },
+    {
+      "op": "del",
+      "reference": "oː",
+      "hypothesis": null,
+      "count": 3
+    },
+    {
+      "op": "del",
+      "reference": "β",
+      "hypothesis": null,
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "kʷ",
+      "hypothesis": "u",
+      "count": 3
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "i",
+      "count": 3
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "t",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "uː",
+      "hypothesis": "n",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "t",
+      "hypothesis": "t͡ʃ",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "ɛ",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "n",
+      "hypothesis": "i",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "ɔː",
+      "hypothesis": "ɔ",
+      "count": 3
+    },
+    {
+      "op": "del",
+      "reference": "h",
+      "hypothesis": null,
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "n",
+      "hypothesis": "e",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "iː",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "ɡʷ",
+      "hypothesis": "ɡ",
+      "count": 3
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "o",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "t͡ɬʼ",
+      "hypothesis": "t",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "b",
+      "hypothesis": "v",
+      "count": 3
+    },
+    {
+      "op": "del",
+      "reference": "ð",
+      "hypothesis": null,
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "ɔː",
+      "hypothesis": "o",
+      "count": 3
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "m",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "ə",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "k",
+      "hypothesis": "q",
+      "count": 3
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "ɛ",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "u",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "n",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "m",
+      "hypothesis": "a",
+      "count": 3
+    },
+    {
+      "op": "del",
+      "reference": "ɛː",
+      "hypothesis": null,
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "ɸ",
+      "hypothesis": "u",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "t͡ɕ",
+      "hypothesis": "t͡ʃ",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "ʑ",
+      "hypothesis": "j",
+      "count": 3
+    },
+    {
+      "op": "sub",
+      "reference": "z̩",
+      "hypothesis": "ɨ",
+      "count": 2
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "ə",
+      "count": 2
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "v",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "o",
+      "count": 2
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "r",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ɳ",
+      "hypothesis": "n",
+      "count": 2
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "ɣ",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "t",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "t͡ʃ",
+      "hypothesis": "i",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "n",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ɰ",
+      "hypothesis": "ɡ",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ʃ",
+      "hypothesis": "s",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "a",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "aː",
+      "hypothesis": "k",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "m",
+      "count": 2
+    },
+    {
+      "op": "del",
+      "reference": "s",
+      "hypothesis": null,
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "f",
+      "hypothesis": "v",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ɔ",
+      "hypothesis": "a",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ɔ",
+      "hypothesis": "m",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "ɔː",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "sʲ",
+      "hypothesis": "s",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "d",
+      "hypothesis": "e",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "r",
+      "hypothesis": "t",
+      "count": 2
+    },
+    {
+      "op": "del",
+      "reference": "v",
+      "hypothesis": null,
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ɔ",
+      "hypothesis": "ɛ",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "l",
+      "hypothesis": "n",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "kʷ",
+      "hypothesis": "k",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "w",
+      "hypothesis": "u",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ŋ",
+      "hypothesis": "i",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ɲ",
+      "hypothesis": "n",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "pː",
+      "hypothesis": "p",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "l",
+      "hypothesis": "k",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "o",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "uː",
+      "hypothesis": "o",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "iː",
+      "hypothesis": "e",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ɬ",
+      "hypothesis": "t",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "iː",
+      "hypothesis": "v",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "b",
+      "hypothesis": "k",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "k",
+      "hypothesis": "ɣ",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "ɛ",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "oː",
+      "count": 2
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "ɔ",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "æ",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ð",
+      "hypothesis": "d",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "æ",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ɰ",
+      "hypothesis": "k",
+      "count": 2
+    },
+    {
+      "op": "del",
+      "reference": "β̞",
+      "hypothesis": null,
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ɬ",
+      "hypothesis": "s",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "r",
+      "hypothesis": "d",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "p",
+      "hypothesis": "v",
+      "count": 2
+    },
+    {
+      "op": "del",
+      "reference": "kʷ",
+      "hypothesis": null,
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "k",
+      "count": 2
+    },
+    {
+      "op": "del",
+      "reference": "ʈ",
+      "hypothesis": null,
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "uː",
+      "hypothesis": "u",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "w",
+      "hypothesis": "b",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "a",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "r",
+      "hypothesis": "l",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "ɔ",
+      "count": 2
+    },
+    {
+      "op": "del",
+      "reference": "ɰ",
+      "hypothesis": null,
+      "count": 2
+    },
+    {
+      "op": "del",
+      "reference": "æ",
+      "hypothesis": null,
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "ɛ",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "k",
+      "hypothesis": "ə",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "kː",
+      "hypothesis": "k",
+      "count": 2
+    },
+    {
+      "op": "del",
+      "reference": "z",
+      "hypothesis": null,
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "s",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "β̞",
+      "hypothesis": "v",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "kʷ",
+      "hypothesis": "w",
+      "count": 2
+    },
+    {
+      "op": "del",
+      "reference": "ʕ",
+      "hypothesis": null,
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "t",
+      "hypothesis": "tʰ",
+      "count": 2
+    },
+    {
+      "op": "del",
+      "reference": "t͡ɬʼ",
+      "hypothesis": null,
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "c",
+      "hypothesis": "k",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "n",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ʔ",
+      "hypothesis": "t",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "p",
+      "hypothesis": "k",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "e",
+      "count": 2
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "l",
+      "count": 2
+    },
+    {
+      "op": "del",
+      "reference": "t͡ɕʰ",
+      "hypothesis": null,
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ʈ",
+      "hypothesis": "r",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "ð",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "r",
+      "hypothesis": "u",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "c",
+      "hypothesis": "j",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "t͡ɕ",
+      "count": 2
+    },
+    {
+      "op": "del",
+      "reference": "ɕ",
+      "hypothesis": null,
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "eː",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "t͡ɕʰ",
+      "hypothesis": "t͡ɕ",
+      "count": 2
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "n",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "l",
+      "hypothesis": "d",
+      "count": 2
+    },
+    {
+      "op": "sub",
+      "reference": "oː",
+      "hypothesis": "ʔ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ʔ",
+      "hypothesis": "oː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "qʷʼ",
+      "hypothesis": "l",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "t͡ɕʰ",
+      "hypothesis": "t͡ʃ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "mʲ",
+      "hypothesis": "m",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "β",
+      "hypothesis": "ɛ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɔ",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "k",
+      "hypothesis": "ɔ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "t",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "t͡ʃ",
+      "hypothesis": "t",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "j",
+      "hypothesis": "w",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɳ",
+      "hypothesis": "ŋ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɳ",
+      "hypothesis": "r",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɡ",
+      "hypothesis": "a",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "d",
+      "hypothesis": "ə",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɡ",
+      "hypothesis": "i",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "l",
+      "hypothesis": "o",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "j",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "l",
+      "hypothesis": "t",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "h",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɡ",
+      "hypothesis": "d",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "nʲ",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "w",
+      "hypothesis": "t",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "eː",
+      "hypothesis": "ɛ",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "eː",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "t",
+      "hypothesis": "e",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "j",
+      "hypothesis": "s",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "eː",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "d",
+      "hypothesis": "ɛ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "aː",
+      "hypothesis": "e",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "qʼ",
+      "hypothesis": "d",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "w",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "aː",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "oː",
+      "hypothesis": "ə",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "qʼ",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "r",
+      "hypothesis": "w",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "β",
+      "hypothesis": "v",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "fʲ",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "t",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "t",
+      "hypothesis": "t͡ɕ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ʋ",
+      "hypothesis": "i",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "ə",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "mʷ",
+      "hypothesis": "ɲ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "pʷ",
+      "hypothesis": "m",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "p",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "u",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "m",
+      "hypothesis": "ɛ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "u",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "j",
+      "hypothesis": "h",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "tː",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "d",
+      "hypothesis": "l",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "uː",
+      "hypothesis": "ə",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "n",
+      "hypothesis": "ɡ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "h",
+      "hypothesis": "a",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "m",
+      "hypothesis": "w",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "aː",
+      "hypothesis": "u",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "d",
+      "hypothesis": "ɔː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɡ",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "x",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "χ",
+      "hypothesis": "h",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "s",
+      "hypothesis": "t͡ɕ",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "mʷ",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "ʔ",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "bʲ",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "p",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "k",
+      "hypothesis": "ɛ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "f",
+      "hypothesis": "θ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "w",
+      "hypothesis": "ɸ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "k",
+      "hypothesis": "qʼ",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "c",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ŋ",
+      "hypothesis": "ɔ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "d",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɗ",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "s",
+      "hypothesis": "ʃ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "qʷʼ",
+      "hypothesis": "qʼ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɸ",
+      "hypothesis": "f",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ŋ",
+      "hypothesis": "ɣ",
+      "count": 1
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "c",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "iː",
+      "hypothesis": "h",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "tː",
+      "hypothesis": "aː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɡʷ",
+      "hypothesis": "w",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "p",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "h",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "qʷʼ",
+      "hypothesis": "ɸ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "u",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "β",
+      "hypothesis": "ɰ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "β",
+      "hypothesis": "ɣ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɔ",
+      "hypothesis": "w",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "β",
+      "hypothesis": "l",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "j",
+      "hypothesis": "v",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "m",
+      "hypothesis": "ɔ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "pʷ",
+      "hypothesis": "o",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ʋ",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "ʋ",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "d",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "θ",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "r",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ʔ",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɲ",
+      "hypothesis": "ɪ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "oː",
+      "hypothesis": "u",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "oː",
+      "hypothesis": "uː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "uː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "j",
+      "hypothesis": "e",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "ʃ",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "əː",
+      "hypothesis": "ə",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "əː",
+      "hypothesis": "a",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "qʼ",
+      "hypothesis": "m",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ʔ",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ʔ",
+      "hypothesis": "o",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ħ",
+      "hypothesis": "a",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "d͡ʑ",
+      "hypothesis": "d͡ʒ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ŋ",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɔ",
+      "hypothesis": "ɔː",
+      "count": 1
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "h",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "tː",
+      "hypothesis": "i",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "h",
+      "hypothesis": "t",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "ɡ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɡ",
+      "hypothesis": "u",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "β̞",
+      "hypothesis": "β",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "dʲ",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ŋ",
+      "hypothesis": "ɲ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "b",
+      "hypothesis": "m",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "aː",
+      "hypothesis": "w",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "r",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "m",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɲ",
+      "hypothesis": "i",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ʔ",
+      "hypothesis": "ɲ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "f",
+      "hypothesis": "s",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "h",
+      "hypothesis": "x",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "l",
+      "hypothesis": "m",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "k",
+      "hypothesis": "a",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "b",
+      "hypothesis": "ɛ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "v",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɔ",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "n",
+      "hypothesis": "ʔ",
+      "count": 1
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "d",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "c",
+      "hypothesis": "r",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "ɛ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "w",
+      "hypothesis": "β",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɛː",
+      "hypothesis": "eː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "h",
+      "hypothesis": "ɲ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "d",
+      "hypothesis": "a",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "j",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "l",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɰ",
+      "hypothesis": "ɣ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "eː",
+      "hypothesis": "l",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "t͡ɬʼ",
+      "hypothesis": "e",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "z",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "j",
+      "hypothesis": "i",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "bʷ",
+      "hypothesis": "p",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "m",
+      "hypothesis": "ɸ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "v",
+      "hypothesis": "a",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "aː",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "v",
+      "hypothesis": "ŋ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ŋ",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "t",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "d",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "h",
+      "hypothesis": "v",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɰ",
+      "hypothesis": "w",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "n",
+      "hypothesis": "o",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "t͡ʃ",
+      "hypothesis": "s",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "oː",
+      "hypothesis": "a",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ʃ",
+      "hypothesis": "e",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "s",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "eː",
+      "hypothesis": "t",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ħ",
+      "hypothesis": "e",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "iː",
+      "hypothesis": "χ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "t",
+      "hypothesis": "i",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "β",
+      "hypothesis": "e",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "v",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "v",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "k",
+      "hypothesis": "d",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "eː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "aː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "z",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "d͡ʒ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "kʷ",
+      "hypothesis": "ɡ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "s",
+      "hypothesis": "a",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "eː",
+      "hypothesis": "a",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "β",
+      "hypothesis": "w",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɛː",
+      "hypothesis": "i",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɔ",
+      "hypothesis": "ɣ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "r",
+      "hypothesis": "j",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ʈ",
+      "hypothesis": "ɾ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ʈ",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "oː",
+      "hypothesis": "ɔ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "b",
+      "hypothesis": "β",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "n",
+      "hypothesis": "ŋ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "β̞",
+      "hypothesis": "w",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɰ",
+      "hypothesis": "aː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "r",
+      "hypothesis": "m",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "iː",
+      "hypothesis": "r",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "l",
+      "hypothesis": "d͡ʒ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "dʲ",
+      "hypothesis": "e",
+      "count": 1
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "d͡ʒ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "dʲ",
+      "hypothesis": "j",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "r",
+      "hypothesis": "θ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "dʲ",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "d͡ʒ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "w",
+      "hypothesis": "o",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "eː",
+      "hypothesis": "o",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "w",
+      "hypothesis": "m",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɣ",
+      "hypothesis": "ɡ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "nʲ",
+      "hypothesis": "ɲ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "e",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "oː",
+      "hypothesis": "i",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "dʲ",
+      "hypothesis": "d͡ʒ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "sʲ",
+      "hypothesis": "θ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "p",
+      "hypothesis": "m",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "i",
+      "hypothesis": "t͡ʃ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "i",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "n",
+      "hypothesis": "a",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "k",
+      "hypothesis": "t",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ʈ",
+      "hypothesis": "t",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ð",
+      "hypothesis": "a",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "θ",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "t",
+      "hypothesis": "n",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "t͡ʃ",
+      "hypothesis": "ɔ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "z",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "c",
+      "hypothesis": "d͡ʒ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɛ",
+      "hypothesis": "ŋ",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "ɻ",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɭ",
+      "hypothesis": "l",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "ɣ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ø",
+      "hypothesis": "e",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "oː",
+      "hypothesis": "ɛ",
+      "count": 1
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "oː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "n",
+      "hypothesis": "ɛː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɟ",
+      "hypothesis": "j",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "ʑ",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɯ",
+      "hypothesis": "ə",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "p",
+      "hypothesis": "w",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ʔ",
+      "hypothesis": "i",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɸ",
+      "hypothesis": "w",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "t͡ɕ",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "y",
+      "hypothesis": "u",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "z",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "n",
+      "hypothesis": "ə",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "mʲ",
+      "hypothesis": "j",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "ɛ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "ɨ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "u",
+      "hypothesis": "ɔ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɣ",
+      "hypothesis": "ɨ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɛː",
+      "hypothesis": "iː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "k",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɓ",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "z̩",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɡ",
+      "hypothesis": "o",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɔ",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "z",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "tʰ",
+      "hypothesis": "t",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "m",
+      "hypothesis": "b",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "æ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɗ",
+      "hypothesis": "ɾ",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "t͡ʃ",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "ø",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "h",
+      "count": 1
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "w",
+      "count": 1
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "iː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "y",
+      "hypothesis": "uː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ə",
+      "hypothesis": "ɛː",
+      "count": 1
+    },
+    {
+      "op": "del",
+      "reference": "ɯ",
+      "hypothesis": null,
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɡ",
+      "hypothesis": "e",
+      "count": 1
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "eː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "ins",
+      "reference": null,
+      "hypothesis": "ɡ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɡʷ",
+      "hypothesis": "u",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "e",
+      "hypothesis": "r",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "m",
+      "hypothesis": "ə",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "o",
+      "hypothesis": "m",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɸ",
+      "hypothesis": "ɔ",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "r",
+      "hypothesis": "ə",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "ɕ",
+      "hypothesis": "ə",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "kʰ",
+      "hypothesis": "k",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "ɔː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "a",
+      "hypothesis": "ɑː",
+      "count": 1
+    },
+    {
+      "op": "sub",
+      "reference": "k",
+      "hypothesis": "i",
+      "count": 1
+    }
+  ]
+}

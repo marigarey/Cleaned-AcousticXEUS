@@ -1,0 +1,23 @@
+{
+  "base_sha256": "d143f111b17a45177365f4139ed0aabdf548f080860a638f116ab20902fa7e25",
+  "reference": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-gradient-diagnostics-v1",
+  "cohort": "/mnt/data1/guest/mari/AcousticXEUS-phase3b/experiments/phase3b/pilot-v3",
+  "neural": null,
+  "reliability_sha256": "2d31b33d26ead190818d560137d97ea494f3ff6abc99a4b424c5f8c9b41c5b15",
+  "device": "cuda",
+  "acoustic_weight": 0.5,
+  "code_sha256": "2edd8ef8d527051be0f9dd5d1220154ed2edd0d9ec60306b4e63bd7041733f4c",
+  "arms": [
+    "U0",
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U4-S",
+    "U5-S",
+    "U6-A"
+  ],
+  "development_only": true
+}

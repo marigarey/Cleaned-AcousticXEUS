@@ -1,0 +1,15 @@
+{
+  "conditions": [
+    "noise15",
+    "reverb",
+    "lowpass",
+    "resample"
+  ],
+  "minimum_training_feature_count": 100,
+  "event": "retained and absolute error <= 0.5 historical training standard deviation",
+  "raw_baseline": "mean confidence per aggregate bin, not per-frame Brier",
+  "pooled": "training maps pooled over listed conditions; evaluated separately per development condition",
+  "clean_count": 201716,
+  "clean_stable": 201716,
+  "caveat": "Stability is not correctness. Counts are correlated feature-frame observations, not independent trials. No confidence intervals or deployed calibration claim."
+}

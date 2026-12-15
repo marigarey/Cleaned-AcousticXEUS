@@ -1,0 +1,728 @@
+{
+  "backbone_forward_counts": {},
+  "experiments": {
+    "U0": {
+      "selected": {
+        "beam_width": 8,
+        "blank_bias": -0.5,
+        "decoder": "beam",
+        "micro_per": 44.761106454316845,
+        "temperature": 1.0
+      },
+      "trials": [
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.487566359318244,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.487566359318244,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.487566359318244,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.15227717239452,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.12433640681755,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.1802179379715,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.98463257893267,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.98463257893267,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.98463257893267,
+          "temperature": 1.1
+        },
+        {
+          "beam_width": 8,
+          "blank_bias": -0.5,
+          "decoder": "beam",
+          "micro_per": 44.761106454316845,
+          "temperature": 1.0
+        }
+      ]
+    },
+    "U1": {
+      "selected": {
+        "beam_width": 8,
+        "blank_bias": -0.5,
+        "decoder": "beam",
+        "micro_per": 47.80664990220732,
+        "temperature": 1.1
+      },
+      "trials": [
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 49.51103660240291,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 49.51103660240291,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 49.51103660240291,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 49.14780664990221,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 49.11986588432523,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 49.09192511874825,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 48.644872869516625,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 48.561050572785696,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 48.44928751047779,
+          "temperature": 1.1
+        },
+        {
+          "beam_width": 8,
+          "blank_bias": -0.5,
+          "decoder": "beam",
+          "micro_per": 47.80664990220732,
+          "temperature": 1.1
+        }
+      ]
+    },
+    "U2": {
+      "selected": {
+        "beam_width": 8,
+        "blank_bias": -0.5,
+        "decoder": "beam",
+        "micro_per": 44.621402626431966,
+        "temperature": 1.0
+      },
+      "trials": [
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.45962559374127,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.45962559374127,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.45962559374127,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.59932942162615,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.59932942162615,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.45962559374127,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 45.1802179379715,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 45.15227717239452,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 45.20815870354848,
+          "temperature": 1.1
+        },
+        {
+          "beam_width": 8,
+          "blank_bias": -0.5,
+          "decoder": "beam",
+          "micro_per": 44.621402626431966,
+          "temperature": 1.0
+        }
+      ]
+    },
+    "U3": {
+      "selected": {
+        "beam_width": 8,
+        "blank_bias": -0.5,
+        "decoder": "beam",
+        "micro_per": 43.95082425258452,
+        "temperature": 1.1
+      },
+      "trials": [
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.375803297010336,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.375803297010336,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.375803297010336,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.06845487566359,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.04051411008662,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.06845487566359,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.95669181335569,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.84492875104778,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.8169879854708,
+          "temperature": 1.1
+        },
+        {
+          "beam_width": 8,
+          "blank_bias": -0.5,
+          "decoder": "beam",
+          "micro_per": 43.95082425258452,
+          "temperature": 1.1
+        }
+      ]
+    },
+    "U4": {
+      "selected": {
+        "beam_width": 8,
+        "blank_bias": -0.5,
+        "decoder": "beam",
+        "micro_per": 44.20229114277731,
+        "temperature": 0.9
+      },
+      "trials": [
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.06845487566359,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.06845487566359,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.06845487566359,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 44.789047219893824,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 44.789047219893824,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 44.761106454316845,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.64934339200894,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.761106454316845,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.677284157585916,
+          "temperature": 1.1
+        },
+        {
+          "beam_width": 8,
+          "blank_bias": -0.5,
+          "decoder": "beam",
+          "micro_per": 44.20229114277731,
+          "temperature": 0.9
+        }
+      ]
+    },
+    "U4-S": {
+      "selected": {
+        "beam_width": 8,
+        "blank_bias": -0.25,
+        "decoder": "beam",
+        "micro_per": 43.50377200335289,
+        "temperature": 1.1
+      },
+      "trials": [
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 44.56552109527801,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 44.56552109527801,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 44.56552109527801,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 44.59346186085499,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 44.53758032970103,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 44.4537580329701,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.53758032970103,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.4537580329701,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.48169879854708,
+          "temperature": 1.1
+        },
+        {
+          "beam_width": 8,
+          "blank_bias": -0.25,
+          "decoder": "beam",
+          "micro_per": 43.50377200335289,
+          "temperature": 1.1
+        }
+      ]
+    },
+    "U5": {
+      "selected": {
+        "beam_width": 8,
+        "blank_bias": -0.5,
+        "decoder": "beam",
+        "micro_per": 43.6155350656608,
+        "temperature": 1.1
+      },
+      "trials": [
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 44.761106454316845,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 44.761106454316845,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 44.761106454316845,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 44.50963956412406,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 44.59346186085499,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 44.53758032970103,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.20229114277731,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.034646549315454,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 43.978765018161496,
+          "temperature": 1.1
+        },
+        {
+          "beam_width": 8,
+          "blank_bias": -0.5,
+          "decoder": "beam",
+          "micro_per": 43.6155350656608,
+          "temperature": 1.1
+        }
+      ]
+    },
+    "U5-S": {
+      "selected": {
+        "beam_width": 8,
+        "blank_bias": -0.5,
+        "decoder": "beam",
+        "micro_per": 44.677284157585916,
+        "temperature": 1.1
+      },
+      "trials": [
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.68315171835708,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.68315171835708,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.68315171835708,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.57138865604918,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.45962559374127,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.43168482816429,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 45.319921765856385,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 45.319921765856385,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 45.29198100027941,
+          "temperature": 1.1
+        },
+        {
+          "beam_width": 8,
+          "blank_bias": -0.5,
+          "decoder": "beam",
+          "micro_per": 44.677284157585916,
+          "temperature": 1.1
+        }
+      ]
+    },
+    "U6": {
+      "selected": {
+        "beam_width": 8,
+        "blank_bias": -0.25,
+        "decoder": "beam",
+        "micro_per": 44.23023190835429,
+        "temperature": 0.9
+      },
+      "trials": [
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.06845487566359,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.06845487566359,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.06845487566359,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 44.705224923162895,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 44.789047219893824,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 44.95669181335569,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.761106454316845,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.761106454316845,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 44.705224923162895,
+          "temperature": 1.1
+        },
+        {
+          "beam_width": 8,
+          "blank_bias": -0.25,
+          "decoder": "beam",
+          "micro_per": 44.23023190835429,
+          "temperature": 0.9
+        }
+      ]
+    },
+    "U6-A": {
+      "selected": {
+        "beam_width": 8,
+        "blank_bias": -0.5,
+        "decoder": "beam",
+        "micro_per": 44.92875104777871,
+        "temperature": 0.9
+      },
+      "trials": [
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.403744062587315,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.403744062587315,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": 0.0,
+          "decoder": "greedy",
+          "micro_per": 45.403744062587315,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.23609946912545,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.1802179379715,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.25,
+          "decoder": "greedy",
+          "micro_per": 45.12433640681755,
+          "temperature": 1.1
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 45.06845487566359,
+          "temperature": 0.9
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 45.09639564124057,
+          "temperature": 1.0
+        },
+        {
+          "blank_bias": -0.5,
+          "decoder": "greedy",
+          "micro_per": 45.09639564124057,
+          "temperature": 1.1
+        },
+        {
+          "beam_width": 8,
+          "blank_bias": -0.5,
+          "decoder": "beam",
+          "micro_per": 44.92875104777871,
+          "temperature": 0.9
+        }
+      ]
+    }
+  },
+  "forward_calls_this_invocation": 0,
+  "note": "Decoder gains are reported separately from representation-learning gains.",
+  "partition": "calibration"
+}

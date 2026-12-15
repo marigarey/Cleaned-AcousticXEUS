@@ -1,0 +1,1056 @@
+{
+  "architecture": "D0",
+  "backbone_forward_counts": {},
+  "experiments": {
+    "D-pm": {
+      "best_epoch": 9,
+      "checkpoint": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-reconstruction-v2/D-pm/checkpoints/best.pt",
+      "metrics": {
+        "batches": 21,
+        "blank_posterior_mass": 0.7360322282494695,
+        "deletion_rate": 14.186537881074553,
+        "empty_prediction_rate": 0.07,
+        "epoch": 9,
+        "gradient_norm": 1.533020257949829,
+        "learning_rate": 0.0004214046822742475,
+        "learning_rates_applied": {
+          "max": 0.0004916387959866221,
+          "mean": 0.00045819397993311043,
+          "min": 0.0004247491638795987
+        },
+        "mean_gradient_norm": 1.9684874159949166,
+        "optimizer_steps": 21,
+        "optimizer_updates_completed": 189,
+        "sampled_cohorts": {
+          "full_utterance": 1000
+        },
+        "sampled_languages": {
+          "arp": 35,
+          "bab": 35,
+          "boa": 35,
+          "cbs": 35,
+          "evn": 35,
+          "fnb": 35,
+          "gow": 36,
+          "jje": 35,
+          "kke": 35,
+          "kmr": 35,
+          "ngh": 35,
+          "ngk": 35,
+          "nsm": 35,
+          "poq": 35,
+          "ptv": 35,
+          "rgr": 35,
+          "ruc": 35,
+          "sva": 35,
+          "svs": 35,
+          "tab": 35,
+          "tci": 35,
+          "tio": 35,
+          "trn": 35,
+          "vra": 35,
+          "x-sadu1234": 35,
+          "x-sanz1248": 35,
+          "x-sout3282": 19,
+          "x-tsim1256": 35,
+          "xas": 35
+        },
+        "scoring_partition": "selection",
+        "selection_cached_inference_seconds_per_example": 0.0006954205525107681,
+        "selection_eligible": true,
+        "target_accounting": {
+          "acoustic_boundary_reliability_support": 0.0,
+          "acoustic_boundary_targets": 0.0,
+          "acoustic_reliability_support": 0.0,
+          "acoustic_targets": 0.0,
+          "articulatory_targets": 0.0,
+          "boundary_targets": 0.0,
+          "ctc_examples": 1000.0,
+          "ctc_targets": 14591.0
+        },
+        "task_gradient_norms": {},
+        "trainable_parameters": 782282,
+        "training": {
+          "acoustic": 0.0,
+          "acoustic_boundary": 0.0,
+          "articulatory": 0.0,
+          "boundary": 0.0,
+          "ctc": 1.331946455297016,
+          "posterior_kl": 0.0,
+          "supervised": 1.331946455297016,
+          "total": 1.331946455297016,
+          "weighted_acoustic": 0.0,
+          "weighted_acoustic_boundary": 0.0,
+          "weighted_posterior_kl": 0.0
+        },
+        "training_blank_posterior_mass": 0.7172931607898397,
+        "training_fit_ctc_loss": null,
+        "valid_frames": 56517,
+        "validation_cohorts": {
+          "full_utterance": {
+            "deletions": 298,
+            "feature_metric_utterances": 0,
+            "insertions": 29,
+            "macro": {
+              "deletion_rate": 15.967265868534309,
+              "fed": null,
+              "insertion_rate": 1.0662424285790075,
+              "per": 44.223234656775105,
+              "pfer": null,
+              "substitution_rate": 27.18972635966179
+            },
+            "micro": {
+              "deletion_rate": 12.526271542664984,
+              "fed": null,
+              "insertion_rate": 1.2189995796553175,
+              "per": 41.488020176544765,
+              "pfer": null,
+              "substitution_rate": 27.742749054224465
+            },
+            "reference_phones": 2379,
+            "substitutions": 660,
+            "unsupported_ipa": [],
+            "utterances": 100
+          },
+          "known_span": {
+            "deletions": 172,
+            "feature_metric_utterances": 0,
+            "insertions": 14,
+            "macro": {
+              "deletion_rate": 29.891771829799467,
+              "fed": null,
+              "insertion_rate": 1.4459906951286263,
+              "per": 56.19725195948356,
+              "pfer": null,
+              "substitution_rate": 24.859489434555464
+            },
+            "micro": {
+              "deletion_rate": 18.41541755888651,
+              "fed": null,
+              "insertion_rate": 1.4989293361884368,
+              "per": 49.143468950749465,
+              "pfer": null,
+              "substitution_rate": 29.229122055674516
+            },
+            "reference_phones": 934,
+            "substitutions": 273,
+            "unsupported_ipa": [],
+            "utterances": 100
+          }
+        },
+        "validation_language_deltas_vs_B0": {
+          "groups": {
+            "lower": {
+              "languages": 13,
+              "mean_language_per_delta_pp": -9.554465226474465,
+              "regressions": 0
+            }
+          },
+          "languages": {
+            "bab": {
+              "per_delta_pp": -9.523809523809533,
+              "reference_phones": 147,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "cbs": {
+              "per_delta_pp": -5.55555555555555,
+              "reference_phones": 306,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "evn": {
+              "per_delta_pp": -14.285714285714285,
+              "reference_phones": 70,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "jje": {
+              "per_delta_pp": -4.953560371517035,
+              "reference_phones": 323,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "kmr": {
+              "per_delta_pp": -8.433734939759042,
+              "reference_phones": 249,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "ngh": {
+              "per_delta_pp": -15.08379888268157,
+              "reference_phones": 179,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "nsm": {
+              "per_delta_pp": -4.864864864864863,
+              "reference_phones": 185,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "ptv": {
+              "per_delta_pp": -19.30693069306931,
+              "reference_phones": 202,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "ruc": {
+              "per_delta_pp": -8.196721311475407,
+              "reference_phones": 366,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "tab": {
+              "per_delta_pp": -9.496124031007753,
+              "reference_phones": 516,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "tci": {
+              "per_delta_pp": -12.075471698113205,
+              "reference_phones": 265,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "tio": {
+              "per_delta_pp": -3.07692307692308,
+              "reference_phones": 195,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "x-tsim1256": {
+              "per_delta_pp": -9.354838709677416,
+              "reference_phones": 310,
+              "regressed": false,
+              "training_examples": 35
+            }
+          },
+          "training_count_cutoff": 35.0
+        },
+        "validation_metrics": {
+          "deletions": 470,
+          "feature_metric_utterances": 0,
+          "insertions": 43,
+          "macro": {
+            "deletion_rate": 22.92951884916689,
+            "fed": null,
+            "insertion_rate": 1.2561165618538168,
+            "per": 50.21024330812933,
+            "pfer": null,
+            "substitution_rate": 26.024607897108627
+          },
+          "micro": {
+            "deletion_rate": 14.186537881074553,
+            "fed": null,
+            "insertion_rate": 1.2979172955025657,
+            "per": 43.646242076667676,
+            "pfer": null,
+            "substitution_rate": 28.16178690009055
+          },
+          "reference_phones": 3313,
+          "substitutions": 933,
+          "unsupported_ipa": [],
+          "utterances": 200
+        },
+        "validation_micro_per": 43.646242076667676,
+        "validation_rate_deltas_pp_vs_B0": {
+          "deletion_rate": -5.885904014488382,
+          "insertion_rate": -1.0564443102927858
+        }
+      },
+      "selection_metric": "validation micro PER",
+      "status": "trained",
+      "tie_break": "earliest epoch",
+      "validation_micro_per": 43.646242076667676
+    },
+    "D-shuffled": {
+      "best_epoch": 9,
+      "checkpoint": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-reconstruction-v2/D-shuffled/checkpoints/best.pt",
+      "metrics": {
+        "batches": 21,
+        "blank_posterior_mass": 0.7386796161501786,
+        "deletion_rate": 14.910956836703892,
+        "empty_prediction_rate": 0.075,
+        "epoch": 9,
+        "gradient_norm": 1.2461200952529907,
+        "learning_rate": 0.0004214046822742475,
+        "learning_rates_applied": {
+          "max": 0.0004916387959866221,
+          "mean": 0.00045819397993311043,
+          "min": 0.0004247491638795987
+        },
+        "mean_gradient_norm": 1.60938598996117,
+        "optimizer_steps": 21,
+        "optimizer_updates_completed": 189,
+        "sampled_cohorts": {
+          "full_utterance": 1000
+        },
+        "sampled_languages": {
+          "arp": 35,
+          "bab": 35,
+          "boa": 35,
+          "cbs": 35,
+          "evn": 35,
+          "fnb": 35,
+          "gow": 36,
+          "jje": 35,
+          "kke": 35,
+          "kmr": 35,
+          "ngh": 35,
+          "ngk": 35,
+          "nsm": 35,
+          "poq": 35,
+          "ptv": 35,
+          "rgr": 35,
+          "ruc": 35,
+          "sva": 35,
+          "svs": 35,
+          "tab": 35,
+          "tci": 35,
+          "tio": 35,
+          "trn": 35,
+          "vra": 35,
+          "x-sadu1234": 35,
+          "x-sanz1248": 35,
+          "x-sout3282": 19,
+          "x-tsim1256": 35,
+          "xas": 35
+        },
+        "scoring_partition": "selection",
+        "selection_cached_inference_seconds_per_example": 0.0011904821661300957,
+        "selection_eligible": true,
+        "target_accounting": {
+          "acoustic_boundary_reliability_support": 0.0,
+          "acoustic_boundary_targets": 0.0,
+          "acoustic_reliability_support": 2688670.203125,
+          "acoustic_targets": 3076814.0,
+          "articulatory_targets": 0.0,
+          "boundary_targets": 0.0,
+          "ctc_examples": 1000.0,
+          "ctc_targets": 14591.0
+        },
+        "task_gradient_norms": {},
+        "trainable_parameters": 782056,
+        "training": {
+          "acoustic": 0.34089058495703195,
+          "acoustic_boundary": 0.0,
+          "articulatory": 0.0,
+          "boundary": 0.0,
+          "ctc": 1.316337281749362,
+          "posterior_kl": 0.0,
+          "supervised": 1.3231550937607175,
+          "total": 1.3231550937607175,
+          "weighted_acoustic": 0.006817811567868505,
+          "weighted_acoustic_boundary": 0.0,
+          "weighted_posterior_kl": 0.0
+        },
+        "training_blank_posterior_mass": 0.7140319371722501,
+        "training_fit_ctc_loss": null,
+        "valid_frames": 56517,
+        "validation_cohorts": {
+          "full_utterance": {
+            "deletions": 313,
+            "feature_metric_utterances": 0,
+            "insertions": 25,
+            "macro": {
+              "deletion_rate": 16.730767598269676,
+              "fed": null,
+              "insertion_rate": 0.8277343640628786,
+              "per": 44.027279654172474,
+              "pfer": null,
+              "substitution_rate": 26.468777691839914
+            },
+            "micro": {
+              "deletion_rate": 13.156788566624634,
+              "fed": null,
+              "insertion_rate": 1.0508617065994117,
+              "per": 41.31988230348886,
+              "pfer": null,
+              "substitution_rate": 27.112232030264817
+            },
+            "reference_phones": 2379,
+            "substitutions": 645,
+            "unsupported_ipa": [],
+            "utterances": 100
+          },
+          "known_span": {
+            "deletions": 181,
+            "feature_metric_utterances": 0,
+            "insertions": 14,
+            "macro": {
+              "deletion_rate": 31.465748626996078,
+              "fed": null,
+              "insertion_rate": 1.4638478379857691,
+              "per": 56.93440373959199,
+              "pfer": null,
+              "substitution_rate": 24.004807274610144
+            },
+            "micro": {
+              "deletion_rate": 19.37901498929336,
+              "fed": null,
+              "insertion_rate": 1.4989293361884368,
+              "per": 49.46466809421842,
+              "pfer": null,
+              "substitution_rate": 28.586723768736615
+            },
+            "reference_phones": 934,
+            "substitutions": 267,
+            "unsupported_ipa": [],
+            "utterances": 100
+          }
+        },
+        "validation_language_deltas_vs_B0": {
+          "groups": {
+            "lower": {
+              "languages": 13,
+              "mean_language_per_delta_pp": -9.714173573509894,
+              "regressions": 0
+            }
+          },
+          "languages": {
+            "bab": {
+              "per_delta_pp": -10.884353741496604,
+              "reference_phones": 147,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "cbs": {
+              "per_delta_pp": -4.575163398692808,
+              "reference_phones": 306,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "evn": {
+              "per_delta_pp": -15.714285714285715,
+              "reference_phones": 70,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "jje": {
+              "per_delta_pp": -6.191950464396285,
+              "reference_phones": 323,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "kmr": {
+              "per_delta_pp": -8.433734939759042,
+              "reference_phones": 249,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "ngh": {
+              "per_delta_pp": -15.08379888268157,
+              "reference_phones": 179,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "nsm": {
+              "per_delta_pp": -3.7837837837837824,
+              "reference_phones": 185,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "ptv": {
+              "per_delta_pp": -21.287128712871294,
+              "reference_phones": 202,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "ruc": {
+              "per_delta_pp": -7.923497267759565,
+              "reference_phones": 366,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "tab": {
+              "per_delta_pp": -9.302325581395351,
+              "reference_phones": 516,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "tci": {
+              "per_delta_pp": -11.698113207547166,
+              "reference_phones": 265,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "tio": {
+              "per_delta_pp": -2.051282051282051,
+              "reference_phones": 195,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "x-tsim1256": {
+              "per_delta_pp": -9.354838709677416,
+              "reference_phones": 310,
+              "regressed": false,
+              "training_examples": 35
+            }
+          },
+          "training_count_cutoff": 35.0
+        },
+        "validation_metrics": {
+          "deletions": 494,
+          "feature_metric_utterances": 0,
+          "insertions": 39,
+          "macro": {
+            "deletion_rate": 24.09825811263288,
+            "fed": null,
+            "insertion_rate": 1.1457911010243238,
+            "per": 50.48084169688222,
+            "pfer": null,
+            "substitution_rate": 25.236792483225027
+          },
+          "micro": {
+            "deletion_rate": 14.910956836703892,
+            "fed": null,
+            "insertion_rate": 1.1771808028976758,
+            "per": 43.61605795351645,
+            "pfer": null,
+            "substitution_rate": 27.527920313914883
+          },
+          "reference_phones": 3313,
+          "substitutions": 912,
+          "unsupported_ipa": [],
+          "utterances": 200
+        },
+        "validation_micro_per": 43.61605795351645,
+        "validation_rate_deltas_pp_vs_B0": {
+          "deletion_rate": -5.161485058859043,
+          "insertion_rate": -1.1771808028976758
+        }
+      },
+      "selection_metric": "validation micro PER",
+      "status": "trained",
+      "tie_break": "earliest epoch",
+      "validation_micro_per": 43.61605795351645
+    },
+    "D0": {
+      "best_epoch": 9,
+      "checkpoint": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-reconstruction-v2/D0/checkpoints/best.pt",
+      "metrics": {
+        "batches": 21,
+        "blank_posterior_mass": 0.7384470517471042,
+        "deletion_rate": 14.88077271355267,
+        "empty_prediction_rate": 0.075,
+        "epoch": 9,
+        "gradient_norm": 1.2507939338684082,
+        "learning_rate": 0.0004214046822742475,
+        "learning_rates_applied": {
+          "max": 0.0004916387959866221,
+          "mean": 0.00045819397993311043,
+          "min": 0.0004247491638795987
+        },
+        "mean_gradient_norm": 1.6081601182619731,
+        "optimizer_steps": 21,
+        "optimizer_updates_completed": 189,
+        "sampled_cohorts": {
+          "full_utterance": 1000
+        },
+        "sampled_languages": {
+          "arp": 35,
+          "bab": 35,
+          "boa": 35,
+          "cbs": 35,
+          "evn": 35,
+          "fnb": 35,
+          "gow": 36,
+          "jje": 35,
+          "kke": 35,
+          "kmr": 35,
+          "ngh": 35,
+          "ngk": 35,
+          "nsm": 35,
+          "poq": 35,
+          "ptv": 35,
+          "rgr": 35,
+          "ruc": 35,
+          "sva": 35,
+          "svs": 35,
+          "tab": 35,
+          "tci": 35,
+          "tio": 35,
+          "trn": 35,
+          "vra": 35,
+          "x-sadu1234": 35,
+          "x-sanz1248": 35,
+          "x-sout3282": 19,
+          "x-tsim1256": 35,
+          "xas": 35
+        },
+        "scoring_partition": "selection",
+        "selection_cached_inference_seconds_per_example": 0.001104682171717286,
+        "selection_eligible": true,
+        "target_accounting": {
+          "acoustic_boundary_reliability_support": 0.0,
+          "acoustic_boundary_targets": 0.0,
+          "acoustic_reliability_support": 0.0,
+          "acoustic_targets": 0.0,
+          "articulatory_targets": 0.0,
+          "boundary_targets": 0.0,
+          "ctc_examples": 1000.0,
+          "ctc_targets": 14591.0
+        },
+        "task_gradient_norms": {},
+        "trainable_parameters": 766636,
+        "training": {
+          "acoustic": 0.0,
+          "acoustic_boundary": 0.0,
+          "articulatory": 0.0,
+          "boundary": 0.0,
+          "ctc": 1.316769316082909,
+          "posterior_kl": 0.0,
+          "supervised": 1.316769316082909,
+          "total": 1.316769316082909,
+          "weighted_acoustic": 0.0,
+          "weighted_acoustic_boundary": 0.0,
+          "weighted_posterior_kl": 0.0
+        },
+        "training_blank_posterior_mass": 0.7140245266012328,
+        "training_fit_ctc_loss": null,
+        "valid_frames": 56517,
+        "validation_cohorts": {
+          "full_utterance": {
+            "deletions": 314,
+            "feature_metric_utterances": 0,
+            "insertions": 25,
+            "macro": {
+              "deletion_rate": 16.774245859139242,
+              "fed": null,
+              "insertion_rate": 0.8277343640628786,
+              "per": 43.99769028219179,
+              "pfer": null,
+              "substitution_rate": 26.39571005898967
+            },
+            "micro": {
+              "deletion_rate": 13.19882303488861,
+              "fed": null,
+              "insertion_rate": 1.0508617065994117,
+              "per": 41.27784783522488,
+              "pfer": null,
+              "substitution_rate": 27.02816309373686
+            },
+            "reference_phones": 2379,
+            "substitutions": 643,
+            "unsupported_ipa": [],
+            "utterances": 100
+          },
+          "known_span": {
+            "deletions": 179,
+            "feature_metric_utterances": 0,
+            "insertions": 14,
+            "macro": {
+              "deletion_rate": 31.16311704804871,
+              "fed": null,
+              "insertion_rate": 1.4638478379857691,
+              "per": 56.68440373959199,
+              "pfer": null,
+              "substitution_rate": 24.05743885355751
+            },
+            "micro": {
+              "deletion_rate": 19.16488222698073,
+              "fed": null,
+              "insertion_rate": 1.4989293361884368,
+              "per": 49.3576017130621,
+              "pfer": null,
+              "substitution_rate": 28.693790149892934
+            },
+            "reference_phones": 934,
+            "substitutions": 268,
+            "unsupported_ipa": [],
+            "utterances": 100
+          }
+        },
+        "validation_language_deltas_vs_B0": {
+          "groups": {
+            "lower": {
+              "languages": 13,
+              "mean_language_per_delta_pp": -9.786001142340707,
+              "regressions": 0
+            }
+          },
+          "languages": {
+            "bab": {
+              "per_delta_pp": -10.884353741496604,
+              "reference_phones": 147,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "cbs": {
+              "per_delta_pp": -4.575163398692808,
+              "reference_phones": 306,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "evn": {
+              "per_delta_pp": -15.714285714285715,
+              "reference_phones": 70,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "jje": {
+              "per_delta_pp": -6.191950464396285,
+              "reference_phones": 323,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "kmr": {
+              "per_delta_pp": -8.433734939759042,
+              "reference_phones": 249,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "ngh": {
+              "per_delta_pp": -16.201117318435756,
+              "reference_phones": 179,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "nsm": {
+              "per_delta_pp": -3.7837837837837824,
+              "reference_phones": 185,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "ptv": {
+              "per_delta_pp": -21.287128712871294,
+              "reference_phones": 202,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "ruc": {
+              "per_delta_pp": -7.923497267759565,
+              "reference_phones": 366,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "tab": {
+              "per_delta_pp": -9.496124031007753,
+              "reference_phones": 516,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "tci": {
+              "per_delta_pp": -11.320754716981135,
+              "reference_phones": 265,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "tio": {
+              "per_delta_pp": -2.051282051282051,
+              "reference_phones": 195,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "x-tsim1256": {
+              "per_delta_pp": -9.354838709677416,
+              "reference_phones": 310,
+              "regressed": false,
+              "training_examples": 35
+            }
+          },
+          "training_count_cutoff": 35.0
+        },
+        "validation_metrics": {
+          "deletions": 493,
+          "feature_metric_utterances": 0,
+          "insertions": 39,
+          "macro": {
+            "deletion_rate": 23.968681453593977,
+            "fed": null,
+            "insertion_rate": 1.1457911010243238,
+            "per": 50.34104701089189,
+            "pfer": null,
+            "substitution_rate": 25.226574456273593
+          },
+          "micro": {
+            "deletion_rate": 14.88077271355267,
+            "fed": null,
+            "insertion_rate": 1.1771808028976758,
+            "per": 43.55568970721401,
+            "pfer": null,
+            "substitution_rate": 27.49773619076366
+          },
+          "reference_phones": 3313,
+          "substitutions": 911,
+          "unsupported_ipa": [],
+          "utterances": 200
+        },
+        "validation_micro_per": 43.55568970721401,
+        "validation_rate_deltas_pp_vs_B0": {
+          "deletion_rate": -5.191669182010266,
+          "insertion_rate": -1.1771808028976758
+        }
+      },
+      "selection_metric": "validation micro PER",
+      "status": "trained",
+      "tie_break": "earliest epoch",
+      "validation_micro_per": 43.55568970721401
+    },
+    "D5": {
+      "best_epoch": 9,
+      "checkpoint": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-reconstruction-v2/D5/checkpoints/best.pt",
+      "metrics": {
+        "batches": 21,
+        "blank_posterior_mass": 0.7386756430080834,
+        "deletion_rate": 14.910956836703892,
+        "empty_prediction_rate": 0.075,
+        "epoch": 9,
+        "gradient_norm": 1.2471909523010254,
+        "learning_rate": 0.0004214046822742475,
+        "learning_rates_applied": {
+          "max": 0.0004916387959866221,
+          "mean": 0.00045819397993311043,
+          "min": 0.0004247491638795987
+        },
+        "mean_gradient_norm": 1.610148827234904,
+        "optimizer_steps": 21,
+        "optimizer_updates_completed": 189,
+        "sampled_cohorts": {
+          "full_utterance": 1000
+        },
+        "sampled_languages": {
+          "arp": 35,
+          "bab": 35,
+          "boa": 35,
+          "cbs": 35,
+          "evn": 35,
+          "fnb": 35,
+          "gow": 36,
+          "jje": 35,
+          "kke": 35,
+          "kmr": 35,
+          "ngh": 35,
+          "ngk": 35,
+          "nsm": 35,
+          "poq": 35,
+          "ptv": 35,
+          "rgr": 35,
+          "ruc": 35,
+          "sva": 35,
+          "svs": 35,
+          "tab": 35,
+          "tci": 35,
+          "tio": 35,
+          "trn": 35,
+          "vra": 35,
+          "x-sadu1234": 35,
+          "x-sanz1248": 35,
+          "x-sout3282": 19,
+          "x-tsim1256": 35,
+          "xas": 35
+        },
+        "scoring_partition": "selection",
+        "selection_cached_inference_seconds_per_example": 0.0012184685538522899,
+        "selection_eligible": true,
+        "target_accounting": {
+          "acoustic_boundary_reliability_support": 0.0,
+          "acoustic_boundary_targets": 0.0,
+          "acoustic_reliability_support": 2688670.1875,
+          "acoustic_targets": 3076814.0,
+          "articulatory_targets": 0.0,
+          "boundary_targets": 0.0,
+          "ctc_examples": 1000.0,
+          "ctc_targets": 14591.0
+        },
+        "task_gradient_norms": {},
+        "trainable_parameters": 782056,
+        "training": {
+          "acoustic": 0.2830737375077747,
+          "acoustic_boundary": 0.0,
+          "articulatory": 0.0,
+          "boundary": 0.0,
+          "ctc": 1.31642918075834,
+          "posterior_kl": 0.0,
+          "supervised": 1.3220906683376856,
+          "total": 1.3220906683376856,
+          "weighted_acoustic": 0.0056614746073527,
+          "weighted_acoustic_boundary": 0.0,
+          "weighted_posterior_kl": 0.0
+        },
+        "training_blank_posterior_mass": 0.7140124593146476,
+        "training_fit_ctc_loss": null,
+        "valid_frames": 56517,
+        "validation_cohorts": {
+          "full_utterance": {
+            "deletions": 313,
+            "feature_metric_utterances": 0,
+            "insertions": 25,
+            "macro": {
+              "deletion_rate": 16.730767598269676,
+              "fed": null,
+              "insertion_rate": 0.8277343640628786,
+              "per": 43.93637056326338,
+              "pfer": null,
+              "substitution_rate": 26.377868600930825
+            },
+            "micro": {
+              "deletion_rate": 13.156788566624634,
+              "fed": null,
+              "insertion_rate": 1.0508617065994117,
+              "per": 41.27784783522488,
+              "pfer": null,
+              "substitution_rate": 27.070197562000843
+            },
+            "reference_phones": 2379,
+            "substitutions": 644,
+            "unsupported_ipa": [],
+            "utterances": 100
+          },
+          "known_span": {
+            "deletions": 181,
+            "feature_metric_utterances": 0,
+            "insertions": 13,
+            "macro": {
+              "deletion_rate": 31.465748626996078,
+              "fed": null,
+              "insertion_rate": 1.3388478379857691,
+              "per": 56.80940373959199,
+              "pfer": null,
+              "substitution_rate": 24.004807274610144
+            },
+            "micro": {
+              "deletion_rate": 19.37901498929336,
+              "fed": null,
+              "insertion_rate": 1.3918629550321198,
+              "per": 49.3576017130621,
+              "pfer": null,
+              "substitution_rate": 28.586723768736615
+            },
+            "reference_phones": 934,
+            "substitutions": 267,
+            "unsupported_ipa": [],
+            "utterances": 100
+          }
+        },
+        "validation_language_deltas_vs_B0": {
+          "groups": {
+            "lower": {
+              "languages": 13,
+              "mean_language_per_delta_pp": -9.774093951684423,
+              "regressions": 0
+            }
+          },
+          "languages": {
+            "bab": {
+              "per_delta_pp": -10.884353741496604,
+              "reference_phones": 147,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "cbs": {
+              "per_delta_pp": -4.575163398692808,
+              "reference_phones": 306,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "evn": {
+              "per_delta_pp": -15.714285714285715,
+              "reference_phones": 70,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "jje": {
+              "per_delta_pp": -6.191950464396285,
+              "reference_phones": 323,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "kmr": {
+              "per_delta_pp": -8.835341365461844,
+              "reference_phones": 249,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "ngh": {
+              "per_delta_pp": -15.08379888268157,
+              "reference_phones": 179,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "nsm": {
+              "per_delta_pp": -3.7837837837837824,
+              "reference_phones": 185,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "ptv": {
+              "per_delta_pp": -21.287128712871294,
+              "reference_phones": 202,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "ruc": {
+              "per_delta_pp": -7.923497267759565,
+              "reference_phones": 366,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "tab": {
+              "per_delta_pp": -9.302325581395351,
+              "reference_phones": 516,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "tci": {
+              "per_delta_pp": -12.075471698113205,
+              "reference_phones": 265,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "tio": {
+              "per_delta_pp": -2.051282051282051,
+              "reference_phones": 195,
+              "regressed": false,
+              "training_examples": 35
+            },
+            "x-tsim1256": {
+              "per_delta_pp": -9.354838709677416,
+              "reference_phones": 310,
+              "regressed": false,
+              "training_examples": 35
+            }
+          },
+          "training_count_cutoff": 35.0
+        },
+        "validation_metrics": {
+          "deletions": 494,
+          "feature_metric_utterances": 0,
+          "insertions": 38,
+          "macro": {
+            "deletion_rate": 24.09825811263288,
+            "fed": null,
+            "insertion_rate": 1.0832911010243238,
+            "per": 50.37288715142768,
+            "pfer": null,
+            "substitution_rate": 25.19133793777048
+          },
+          "micro": {
+            "deletion_rate": 14.910956836703892,
+            "fed": null,
+            "insertion_rate": 1.1469966797464533,
+            "per": 43.55568970721401,
+            "pfer": null,
+            "substitution_rate": 27.49773619076366
+          },
+          "reference_phones": 3313,
+          "substitutions": 911,
+          "unsupported_ipa": [],
+          "utterances": 200
+        },
+        "validation_micro_per": 43.55568970721401,
+        "validation_rate_deltas_pp_vs_B0": {
+          "deletion_rate": -5.161485058859043,
+          "insertion_rate": -1.2073649260488983
+        }
+      },
+      "selection_metric": "validation micro PER",
+      "status": "trained",
+      "tie_break": "earliest epoch",
+      "validation_micro_per": 43.55568970721401
+    }
+  },
+  "forward_calls_this_invocation": 0,
+  "partition": "selection"
+}

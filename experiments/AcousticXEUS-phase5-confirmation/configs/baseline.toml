@@ -1,0 +1,40 @@
+[experiment]
+name = "phoneticxeus_phase1_baseline"
+seed = 0
+
+[cache]
+root = ".cache/acousticxeus"
+
+[model]
+id = "changelinglab/PhoneticXeus"
+revision = "3a8d860fa68f8936ceb4196651221215bab9dae4"
+upstream_source_revision = "42c114917e669d979252cb9c30eec186135d9d0b"
+sampling_rate = 16000
+local_files_only = false
+
+[device]
+type = "cpu" # cpu, cuda, cuda:N, mps, or auto
+validate_mps = true
+
+[precision]
+dtype = "float32"
+
+[dataset]
+root = "datasets"
+manifest = ""
+split = "test"
+
+[inference]
+batch_size = 1
+export_logits = false
+resume = true
+
+[evaluation]
+protocols = ["upstream_compatible", "phone_aware"]
+report_unsupported_ipa = true
+
+[benchmark]
+durations_sec = [1.0, 5.0, 10.0]
+batch_sizes = [1]
+warmup_iterations = 2
+repetitions = 5

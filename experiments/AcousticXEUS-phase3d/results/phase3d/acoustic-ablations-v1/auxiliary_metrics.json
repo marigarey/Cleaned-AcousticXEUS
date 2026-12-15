@@ -1,0 +1,1612 @@
+{
+  "D0": {
+    "acoustic_reconstruction": null,
+    "boundary": null,
+    "acoustic_boundary_distillation": null
+  },
+  "D1": {
+    "acoustic_reconstruction": {
+      "features": {
+        "f0": {
+          "mae": 0.7342360500483528,
+          "reliability_support": 9807.117951184511,
+          "valid_targets": 11288
+        },
+        "f0_delta": {
+          "mae": 0.26435466673300734,
+          "reliability_support": 9511.117783039808,
+          "valid_targets": 10859
+        },
+        "f0_delta2": {
+          "mae": 0.2057721108127331,
+          "reliability_support": 9300.167608231306,
+          "valid_targets": 10578
+        },
+        "log_f0": {
+          "mae": 0.8278101415850816,
+          "reliability_support": 9807.117951184511,
+          "valid_targets": 11288
+        },
+        "pitch_confidence": {
+          "mae": 0.5894026372789685,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        },
+        "relative_log_f0": {
+          "mae": 0.44322741962634704,
+          "reliability_support": 9807.117951184511,
+          "valid_targets": 11288
+        },
+        "voicing_probability": {
+          "mae": 0.5840600064985343,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        }
+      },
+      "group_macro_mae": 0.5212661475118606,
+      "groups": {
+        "pitch": {
+          "features_with_support": 7,
+          "mae": 0.5212661475118606
+        }
+      },
+      "reliability_support": 76428.56424489617,
+      "valid_targets": 83497
+    },
+    "boundary": null,
+    "acoustic_boundary_distillation": null
+  },
+  "D2": {
+    "acoustic_reconstruction": {
+      "features": {
+        "f1_bandwidth": {
+          "mae": 0.5202409239205077,
+          "reliability_support": 8340.67832545191,
+          "valid_targets": 14101
+        },
+        "f1_delta": {
+          "mae": 0.3675056347585084,
+          "reliability_support": 8326.591790653765,
+          "valid_targets": 14079
+        },
+        "f1_delta2": {
+          "mae": 0.40261421974406425,
+          "reliability_support": 8218.507626600564,
+          "valid_targets": 13892
+        },
+        "f1_hz": {
+          "mae": 0.6240329936960276,
+          "reliability_support": 8340.67832545191,
+          "valid_targets": 14101
+        },
+        "f1_log": {
+          "mae": 0.6801480187389879,
+          "reliability_support": 8340.67832545191,
+          "valid_targets": 14101
+        },
+        "f2_bandwidth": {
+          "mae": 0.5457001846320785,
+          "reliability_support": 10080.923319324851,
+          "valid_targets": 14101
+        },
+        "f2_delta": {
+          "mae": 0.5434874724314975,
+          "reliability_support": 10064.562709882855,
+          "valid_targets": 14079
+        },
+        "f2_delta2": {
+          "mae": 0.5628074212062676,
+          "reliability_support": 9935.73969694227,
+          "valid_targets": 13892
+        },
+        "f2_f1_ratio": {
+          "mae": 0.6262130143546055,
+          "reliability_support": 7773.706508912146,
+          "valid_targets": 14101
+        },
+        "f2_f1_separation": {
+          "mae": 0.6750597631933455,
+          "reliability_support": 7773.706508912146,
+          "valid_targets": 14101
+        },
+        "f2_hz": {
+          "mae": 0.6892790279212708,
+          "reliability_support": 10080.923319324851,
+          "valid_targets": 14101
+        },
+        "f2_log": {
+          "mae": 0.6649772112892577,
+          "reliability_support": 10080.923319324851,
+          "valid_targets": 14101
+        },
+        "f3_bandwidth": {
+          "mae": 0.6070531199234158,
+          "reliability_support": 11024.995289385319,
+          "valid_targets": 13967
+        },
+        "f3_delta": {
+          "mae": 0.5932560879848683,
+          "reliability_support": 10914.898639768362,
+          "valid_targets": 13833
+        },
+        "f3_delta2": {
+          "mae": 0.5958192603948476,
+          "reliability_support": 10693.44154176116,
+          "valid_targets": 13551
+        },
+        "f3_f2_ratio": {
+          "mae": 0.5821410037539785,
+          "reliability_support": 9498.194428309798,
+          "valid_targets": 13967
+        },
+        "f3_f2_separation": {
+          "mae": 0.6921808400786534,
+          "reliability_support": 9498.194428309798,
+          "valid_targets": 13967
+        },
+        "f3_hz": {
+          "mae": 0.7153194276089554,
+          "reliability_support": 11024.995289385319,
+          "valid_targets": 13967
+        },
+        "f3_log": {
+          "mae": 0.7087787364515525,
+          "reliability_support": 11024.995289385319,
+          "valid_targets": 13967
+        },
+        "f4_bandwidth": {
+          "mae": 0.6534028023893674,
+          "reliability_support": 7044.8988109230995,
+          "valid_targets": 8464
+        },
+        "f4_delta": {
+          "mae": 0.6911580499469878,
+          "reliability_support": 5786.3539825975895,
+          "valid_targets": 6914
+        },
+        "f4_delta2": {
+          "mae": 0.6995370155231149,
+          "reliability_support": 4918.907172471285,
+          "valid_targets": 5847
+        },
+        "f4_f3_ratio": {
+          "mae": 0.7409977518031963,
+          "reliability_support": 6332.627452880144,
+          "valid_targets": 8464
+        },
+        "f4_f3_separation": {
+          "mae": 0.7649404697855076,
+          "reliability_support": 6332.627452880144,
+          "valid_targets": 8464
+        },
+        "f4_hz": {
+          "mae": 0.7517138546971405,
+          "reliability_support": 7044.8988109230995,
+          "valid_targets": 8464
+        },
+        "f4_log": {
+          "mae": 0.7468946744591026,
+          "reliability_support": 7044.8988109230995,
+          "valid_targets": 8464
+        }
+      },
+      "group_macro_mae": 0.632509960795658,
+      "groups": {
+        "formants": {
+          "features_with_support": 26,
+          "mae": 0.632509960795658
+        }
+      },
+      "reliability_support": 225542.54717613757,
+      "valid_targets": 321050
+    },
+    "boundary": null,
+    "acoustic_boundary_distillation": null
+  },
+  "D3": {
+    "acoustic_reconstruction": {
+      "features": {
+        "band_ratio_0": {
+          "mae": 0.6237124842986013,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "band_ratio_1": {
+          "mae": 0.5601310471756216,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "band_ratio_2": {
+          "mae": 0.41649963007592394,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "band_ratio_3": {
+          "mae": 0.29041134335198027,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "bandwidth": {
+          "mae": 0.524737198568876,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "centroid": {
+          "mae": 0.3870589480268753,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "flatness": {
+          "mae": 0.4024485779866584,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "flux": {
+          "mae": 0.7188660429692675,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "kurtosis": {
+          "mae": 0.34165201091174646,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "rolloff": {
+          "mae": 0.4307162146843283,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "skewness": {
+          "mae": 0.5952669079247251,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "slope": {
+          "mae": 0.5608720749267538,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        }
+      },
+      "group_macro_mae": 0.48769770674177987,
+      "groups": {
+        "spectral": {
+          "features_with_support": 12,
+          "mae": 0.48769770674177987
+        }
+      },
+      "reliability_support": 173775.55000042915,
+      "valid_targets": 173776
+    },
+    "boundary": null,
+    "acoustic_boundary_distillation": null
+  },
+  "D4": {
+    "acoustic_reconstruction": {
+      "features": {
+        "dbfs": {
+          "mae": 0.8018114010853599,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "energy_change": {
+          "mae": 0.4923789067894006,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "energy_delta": {
+          "mae": 0.5142842995644719,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "energy_delta2": {
+          "mae": 0.5007980111990532,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "hnr": {
+          "mae": 0.7122159195807898,
+          "reliability_support": 11410.962500035763,
+          "valid_targets": 11411
+        },
+        "local_dynamic_range": {
+          "mae": 0.5625099683249238,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "local_energy_sd": {
+          "mae": 0.5597314722137767,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "log_rms": {
+          "mae": 0.7960365661314146,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "onset_strength": {
+          "mae": 0.40659256450491316,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "periodicity": {
+          "mae": 0.6076328157453869,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        },
+        "periodicity_change": {
+          "mae": 0.4007573487570419,
+          "reliability_support": 13900.962500035763,
+          "valid_targets": 13901
+        },
+        "relative_dbfs": {
+          "mae": 0.6362207872252187,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "rms": {
+          "mae": 0.6159632965103555,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "spectral_change": {
+          "mae": 0.7008838212599175,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "zcr": {
+          "mae": 0.44930493119805115,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        }
+      },
+      "group_macro_mae": 0.591109119148925,
+      "groups": {
+        "energy": {
+          "features_with_support": 8,
+          "mae": 0.6234194752818218
+        },
+        "harmonicity": {
+          "features_with_support": 2,
+          "mae": 0.6599243676630884
+        },
+        "temporal": {
+          "features_with_support": 5,
+          "mae": 0.4899835145018649
+        }
+      },
+      "reliability_support": 212385.43750053644,
+      "valid_targets": 212386
+    },
+    "boundary": null,
+    "acoustic_boundary_distillation": null
+  },
+  "D5": {
+    "acoustic_reconstruction": {
+      "features": {
+        "band_ratio_0": {
+          "mae": 0.6427187372054395,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "band_ratio_1": {
+          "mae": 0.5755157641025266,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "band_ratio_2": {
+          "mae": 0.428166144283166,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "band_ratio_3": {
+          "mae": 0.278644400371944,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "bandwidth": {
+          "mae": 0.5399310773492714,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "centroid": {
+          "mae": 0.3832810950955857,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "dbfs": {
+          "mae": 0.8056799885150445,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "energy_change": {
+          "mae": 0.49597542359256125,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "energy_delta": {
+          "mae": 0.5036079071322175,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "energy_delta2": {
+          "mae": 0.495488530717424,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "f0": {
+          "mae": 0.7426501218265951,
+          "reliability_support": 9807.117951184511,
+          "valid_targets": 11288
+        },
+        "f0_delta": {
+          "mae": 0.2669708737441202,
+          "reliability_support": 9511.117783039808,
+          "valid_targets": 10859
+        },
+        "f0_delta2": {
+          "mae": 0.20745056488862104,
+          "reliability_support": 9300.167608231306,
+          "valid_targets": 10578
+        },
+        "f1_bandwidth": {
+          "mae": 0.5098249261800986,
+          "reliability_support": 8340.67832545191,
+          "valid_targets": 14101
+        },
+        "f1_delta": {
+          "mae": 0.37229707772489756,
+          "reliability_support": 8326.591790653765,
+          "valid_targets": 14079
+        },
+        "f1_delta2": {
+          "mae": 0.4009316316523527,
+          "reliability_support": 8218.507626600564,
+          "valid_targets": 13892
+        },
+        "f1_hz": {
+          "mae": 0.6176919857946458,
+          "reliability_support": 8340.67832545191,
+          "valid_targets": 14101
+        },
+        "f1_log": {
+          "mae": 0.6813374278618792,
+          "reliability_support": 8340.67832545191,
+          "valid_targets": 14101
+        },
+        "f2_bandwidth": {
+          "mae": 0.5492966184217013,
+          "reliability_support": 10080.923319324851,
+          "valid_targets": 14101
+        },
+        "f2_delta": {
+          "mae": 0.5437932575087597,
+          "reliability_support": 10064.562709882855,
+          "valid_targets": 14079
+        },
+        "f2_delta2": {
+          "mae": 0.5624813705107101,
+          "reliability_support": 9935.73969694227,
+          "valid_targets": 13892
+        },
+        "f2_f1_ratio": {
+          "mae": 0.6220367862383218,
+          "reliability_support": 7773.706508912146,
+          "valid_targets": 14101
+        },
+        "f2_f1_separation": {
+          "mae": 0.6910110196888345,
+          "reliability_support": 7773.706508912146,
+          "valid_targets": 14101
+        },
+        "f2_hz": {
+          "mae": 0.7099139885097759,
+          "reliability_support": 10080.923319324851,
+          "valid_targets": 14101
+        },
+        "f2_log": {
+          "mae": 0.6610294714952185,
+          "reliability_support": 10080.923319324851,
+          "valid_targets": 14101
+        },
+        "f3_bandwidth": {
+          "mae": 0.6112672766210041,
+          "reliability_support": 11024.995289385319,
+          "valid_targets": 13967
+        },
+        "f3_delta": {
+          "mae": 0.5787854019994955,
+          "reliability_support": 10914.898639768362,
+          "valid_targets": 13833
+        },
+        "f3_delta2": {
+          "mae": 0.5992622692981507,
+          "reliability_support": 10693.44154176116,
+          "valid_targets": 13551
+        },
+        "f3_f2_ratio": {
+          "mae": 0.5774019832071714,
+          "reliability_support": 9498.194428309798,
+          "valid_targets": 13967
+        },
+        "f3_f2_separation": {
+          "mae": 0.6783448667598476,
+          "reliability_support": 9498.194428309798,
+          "valid_targets": 13967
+        },
+        "f3_hz": {
+          "mae": 0.7185522367628613,
+          "reliability_support": 11024.995289385319,
+          "valid_targets": 13967
+        },
+        "f3_log": {
+          "mae": 0.7194080116708611,
+          "reliability_support": 11024.995289385319,
+          "valid_targets": 13967
+        },
+        "f4_bandwidth": {
+          "mae": 0.6547181373093194,
+          "reliability_support": 7044.8988109230995,
+          "valid_targets": 8464
+        },
+        "f4_delta": {
+          "mae": 0.6871156248050145,
+          "reliability_support": 5786.3539825975895,
+          "valid_targets": 6914
+        },
+        "f4_delta2": {
+          "mae": 0.690748091119376,
+          "reliability_support": 4918.907172471285,
+          "valid_targets": 5847
+        },
+        "f4_f3_ratio": {
+          "mae": 0.736862714284219,
+          "reliability_support": 6332.627452880144,
+          "valid_targets": 8464
+        },
+        "f4_f3_separation": {
+          "mae": 0.7652738948033686,
+          "reliability_support": 6332.627452880144,
+          "valid_targets": 8464
+        },
+        "f4_hz": {
+          "mae": 0.7669475298131592,
+          "reliability_support": 7044.8988109230995,
+          "valid_targets": 8464
+        },
+        "f4_log": {
+          "mae": 0.7696480868571288,
+          "reliability_support": 7044.8988109230995,
+          "valid_targets": 8464
+        },
+        "flatness": {
+          "mae": 0.40850060239760305,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "flux": {
+          "mae": 0.7067491084405451,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "hnr": {
+          "mae": 0.7294402566445443,
+          "reliability_support": 11410.962500035763,
+          "valid_targets": 11411
+        },
+        "kurtosis": {
+          "mae": 0.3361270516995424,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "local_dynamic_range": {
+          "mae": 0.5512080082895046,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "local_energy_sd": {
+          "mae": 0.5457280583200714,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "log_f0": {
+          "mae": 0.8386556757659809,
+          "reliability_support": 9807.117951184511,
+          "valid_targets": 11288
+        },
+        "log_rms": {
+          "mae": 0.815081825502541,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "onset_strength": {
+          "mae": 0.4089496909345749,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "periodicity": {
+          "mae": 0.5940330133290522,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        },
+        "periodicity_change": {
+          "mae": 0.412196544059322,
+          "reliability_support": 13900.962500035763,
+          "valid_targets": 13901
+        },
+        "pitch_confidence": {
+          "mae": 0.605708143132518,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        },
+        "relative_dbfs": {
+          "mae": 0.624909100170669,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "relative_log_f0": {
+          "mae": 0.45537376222978754,
+          "reliability_support": 9807.117951184511,
+          "valid_targets": 11288
+        },
+        "rms": {
+          "mae": 0.6200364498432861,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "rolloff": {
+          "mae": 0.40508540115698716,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "skewness": {
+          "mae": 0.5977100632057684,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "slope": {
+          "mae": 0.5418007699140823,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "spectral_change": {
+          "mae": 0.6956226936135175,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "voicing_probability": {
+          "mae": 0.5997356176738713,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        },
+        "zcr": {
+          "mae": 0.427385982019266,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        }
+      },
+      "group_macro_mae": 0.5702709898241476,
+      "groups": {
+        "energy": {
+          "features_with_support": 8,
+          "mae": 0.6202174835613448
+        },
+        "formants": {
+          "features_with_support": 26,
+          "mae": 0.6336916033422374
+        },
+        "harmonicity": {
+          "features_with_support": 2,
+          "mae": 0.6617366349867982
+        },
+        "pitch": {
+          "features_with_support": 7,
+          "mae": 0.530934965608785
+        },
+        "spectral": {
+          "features_with_support": 12,
+          "mae": 0.4870191846018718
+        },
+        "temporal": {
+          "features_with_support": 5,
+          "mae": 0.4880260668438483
+        }
+      },
+      "reliability_support": 688132.0989219993,
+      "valid_targets": 790709
+    },
+    "boundary": null,
+    "acoustic_boundary_distillation": null
+  },
+  "D11": {
+    "acoustic_reconstruction": {
+      "features": {
+        "dbfs": {
+          "mae": 0.7950459188020806,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "energy_delta": {
+          "mae": 0.5075303005771035,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "energy_delta2": {
+          "mae": 0.49937215678961505,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "local_dynamic_range": {
+          "mae": 0.558298945362169,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "local_energy_sd": {
+          "mae": 0.5559526746990266,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "log_rms": {
+          "mae": 0.7898637857786635,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "relative_dbfs": {
+          "mae": 0.6201406134029067,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "rms": {
+          "mae": 0.6136946717399552,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        }
+      },
+      "group_macro_mae": 0.61748738339394,
+      "groups": {
+        "energy": {
+          "features_with_support": 8,
+          "mae": 0.61748738339394
+        }
+      },
+      "reliability_support": 115583.7000002861,
+      "valid_targets": 115584
+    },
+    "boundary": null,
+    "acoustic_boundary_distillation": null
+  },
+  "D12": {
+    "acoustic_reconstruction": {
+      "features": {
+        "hnr": {
+          "mae": 0.6695037647256834,
+          "reliability_support": 11410.962500035763,
+          "valid_targets": 11411
+        },
+        "periodicity": {
+          "mae": 0.5347514843433077,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        }
+      },
+      "group_macro_mae": 0.6021276245344955,
+      "groups": {
+        "harmonicity": {
+          "features_with_support": 2,
+          "mae": 0.6021276245344955
+        }
+      },
+      "reliability_support": 25508.925000071526,
+      "valid_targets": 25509
+    },
+    "boundary": null,
+    "acoustic_boundary_distillation": null
+  },
+  "D13": {
+    "acoustic_reconstruction": {
+      "features": {
+        "energy_change": {
+          "mae": 0.4937759700592263,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "onset_strength": {
+          "mae": 0.3919981381175887,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "periodicity_change": {
+          "mae": 0.4067708619976559,
+          "reliability_support": 13900.962500035763,
+          "valid_targets": 13901
+        },
+        "spectral_change": {
+          "mae": 0.6979009723587846,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "zcr": {
+          "mae": 0.4376072703698469,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        }
+      },
+      "group_macro_mae": 0.4856106425806204,
+      "groups": {
+        "temporal": {
+          "features_with_support": 5,
+          "mae": 0.4856106425806204
+        }
+      },
+      "reliability_support": 71292.81250017881,
+      "valid_targets": 71293
+    },
+    "boundary": null,
+    "acoustic_boundary_distillation": null
+  },
+  "D6": {
+    "acoustic_reconstruction": null,
+    "boundary": {
+      "f1": 0.6879145173176123,
+      "mean_absolute_error_sec": 0.02469183548043419,
+      "positive_frames": 6092,
+      "precision": 0.5495486656200942,
+      "recall": 0.9194024950755089,
+      "timing": {
+        "within_10ms": 0.2918589806540312,
+        "within_20ms": 0.5500343710105077,
+        "within_40ms": 0.8369832073062948
+      },
+      "valid_frames": 13189
+    },
+    "acoustic_boundary_distillation": null
+  },
+  "D7": {
+    "acoustic_reconstruction": null,
+    "boundary": null,
+    "acoustic_boundary_distillation": {
+      "f1": 0.5255168803978016,
+      "mean_absolute_error_sec": 0.00015727391874180855,
+      "positive_frames": 3827,
+      "precision": 0.526343381389253,
+      "recall": 0.5246929709955579,
+      "timing": {
+        "within_10ms": 0.9934469200524246,
+        "within_20ms": 0.9965923984272608,
+        "within_40ms": 0.999213630406291
+      },
+      "valid_frames": 14043
+    }
+  },
+  "D8": {
+    "acoustic_reconstruction": null,
+    "boundary": {
+      "f1": 0.6879145173176123,
+      "mean_absolute_error_sec": 0.02469183548043419,
+      "positive_frames": 6092,
+      "precision": 0.5495486656200942,
+      "recall": 0.9194024950755089,
+      "timing": {
+        "within_10ms": 0.2918589806540312,
+        "within_20ms": 0.5500343710105077,
+        "within_40ms": 0.8369832073062948
+      },
+      "valid_frames": 13189
+    },
+    "acoustic_boundary_distillation": {
+      "f1": 0.2896551724137931,
+      "mean_absolute_error_sec": 0.019344262295081977,
+      "positive_frames": 191,
+      "precision": 0.2581967213114754,
+      "recall": 0.3298429319371728,
+      "timing": {
+        "within_10ms": 0.639344262295082,
+        "within_20ms": 0.6639344262295082,
+        "within_40ms": 0.8278688524590164
+      },
+      "valid_frames": 1309
+    }
+  },
+  "D9": {
+    "acoustic_reconstruction": {
+      "features": {
+        "band_ratio_0": {
+          "mae": 0.6471906473518064,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "band_ratio_1": {
+          "mae": 0.6070471416832546,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "band_ratio_2": {
+          "mae": 0.4249854005814143,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "band_ratio_3": {
+          "mae": 0.2793931802399541,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "bandwidth": {
+          "mae": 0.5119103569406613,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "centroid": {
+          "mae": 0.4286416479500471,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "dbfs": {
+          "mae": 0.8081618820712089,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "energy_change": {
+          "mae": 0.497524048467702,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "energy_delta": {
+          "mae": 0.5052053569178337,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "energy_delta2": {
+          "mae": 0.5023780451864789,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "f0": {
+          "mae": 0.7415659776691969,
+          "reliability_support": 9807.117951184511,
+          "valid_targets": 11288
+        },
+        "f0_delta": {
+          "mae": 0.27726735179138495,
+          "reliability_support": 9511.117783039808,
+          "valid_targets": 10859
+        },
+        "f0_delta2": {
+          "mae": 0.20636390810243413,
+          "reliability_support": 9300.167608231306,
+          "valid_targets": 10578
+        },
+        "f1_bandwidth": {
+          "mae": 0.518433569781259,
+          "reliability_support": 8340.67832545191,
+          "valid_targets": 14101
+        },
+        "f1_delta": {
+          "mae": 0.36281399327394126,
+          "reliability_support": 8326.591790653765,
+          "valid_targets": 14079
+        },
+        "f1_delta2": {
+          "mae": 0.39951173932565676,
+          "reliability_support": 8218.507626600564,
+          "valid_targets": 13892
+        },
+        "f1_hz": {
+          "mae": 0.5979939586658661,
+          "reliability_support": 8340.67832545191,
+          "valid_targets": 14101
+        },
+        "f1_log": {
+          "mae": 0.6529731975362143,
+          "reliability_support": 8340.67832545191,
+          "valid_targets": 14101
+        },
+        "f2_bandwidth": {
+          "mae": 0.5461115382660806,
+          "reliability_support": 10080.923319324851,
+          "valid_targets": 14101
+        },
+        "f2_delta": {
+          "mae": 0.5337040189745221,
+          "reliability_support": 10064.562709882855,
+          "valid_targets": 14079
+        },
+        "f2_delta2": {
+          "mae": 0.5667257796519954,
+          "reliability_support": 9935.73969694227,
+          "valid_targets": 13892
+        },
+        "f2_f1_ratio": {
+          "mae": 0.6177057622388313,
+          "reliability_support": 7773.706508912146,
+          "valid_targets": 14101
+        },
+        "f2_f1_separation": {
+          "mae": 0.6775193891665944,
+          "reliability_support": 7773.706508912146,
+          "valid_targets": 14101
+        },
+        "f2_hz": {
+          "mae": 0.6801042026075148,
+          "reliability_support": 10080.923319324851,
+          "valid_targets": 14101
+        },
+        "f2_log": {
+          "mae": 0.6694782845004412,
+          "reliability_support": 10080.923319324851,
+          "valid_targets": 14101
+        },
+        "f3_bandwidth": {
+          "mae": 0.6109709649909915,
+          "reliability_support": 11024.995289385319,
+          "valid_targets": 13967
+        },
+        "f3_delta": {
+          "mae": 0.583141214587125,
+          "reliability_support": 10914.898639768362,
+          "valid_targets": 13833
+        },
+        "f3_delta2": {
+          "mae": 0.6035774299925272,
+          "reliability_support": 10693.44154176116,
+          "valid_targets": 13551
+        },
+        "f3_f2_ratio": {
+          "mae": 0.5757820502020907,
+          "reliability_support": 9498.194428309798,
+          "valid_targets": 13967
+        },
+        "f3_f2_separation": {
+          "mae": 0.6885621650546306,
+          "reliability_support": 9498.194428309798,
+          "valid_targets": 13967
+        },
+        "f3_hz": {
+          "mae": 0.7155445700802501,
+          "reliability_support": 11024.995289385319,
+          "valid_targets": 13967
+        },
+        "f3_log": {
+          "mae": 0.7217352610279612,
+          "reliability_support": 11024.995289385319,
+          "valid_targets": 13967
+        },
+        "f4_bandwidth": {
+          "mae": 0.67227548867749,
+          "reliability_support": 7044.8988109230995,
+          "valid_targets": 8464
+        },
+        "f4_delta": {
+          "mae": 0.6900747305203566,
+          "reliability_support": 5786.3539825975895,
+          "valid_targets": 6914
+        },
+        "f4_delta2": {
+          "mae": 0.6928097921398212,
+          "reliability_support": 4918.907172471285,
+          "valid_targets": 5847
+        },
+        "f4_f3_ratio": {
+          "mae": 0.747718474243898,
+          "reliability_support": 6332.627452880144,
+          "valid_targets": 8464
+        },
+        "f4_f3_separation": {
+          "mae": 0.7811864407059372,
+          "reliability_support": 6332.627452880144,
+          "valid_targets": 8464
+        },
+        "f4_hz": {
+          "mae": 0.7410052841974709,
+          "reliability_support": 7044.8988109230995,
+          "valid_targets": 8464
+        },
+        "f4_log": {
+          "mae": 0.7398362336838157,
+          "reliability_support": 7044.8988109230995,
+          "valid_targets": 8464
+        },
+        "flatness": {
+          "mae": 0.4348351367567416,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "flux": {
+          "mae": 0.696762921869755,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "hnr": {
+          "mae": 0.729815303510315,
+          "reliability_support": 11410.962500035763,
+          "valid_targets": 11411
+        },
+        "kurtosis": {
+          "mae": 0.32968035191203554,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "local_dynamic_range": {
+          "mae": 0.5661943783407284,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "local_energy_sd": {
+          "mae": 0.543861266875253,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "log_f0": {
+          "mae": 0.877350351942832,
+          "reliability_support": 9807.117951184511,
+          "valid_targets": 11288
+        },
+        "log_rms": {
+          "mae": 0.810187444216487,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "onset_strength": {
+          "mae": 0.4053516591115858,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "periodicity": {
+          "mae": 0.6057856536033246,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        },
+        "periodicity_change": {
+          "mae": 0.4161107495783184,
+          "reliability_support": 13900.962500035763,
+          "valid_targets": 13901
+        },
+        "pitch_confidence": {
+          "mae": 0.6078697495670878,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        },
+        "relative_dbfs": {
+          "mae": 0.626258773144552,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "relative_log_f0": {
+          "mae": 0.4462009024414698,
+          "reliability_support": 9807.117951184511,
+          "valid_targets": 11288
+        },
+        "rms": {
+          "mae": 0.6357960453263315,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "rolloff": {
+          "mae": 0.43172130121489494,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "skewness": {
+          "mae": 0.5904382925055705,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "slope": {
+          "mae": 0.5478100368974571,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "spectral_change": {
+          "mae": 0.6986594735690598,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "voicing_probability": {
+          "mae": 0.6086935516094597,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        },
+        "zcr": {
+          "mae": 0.45362012593770773,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        }
+      },
+      "group_macro_mae": 0.5748654565147712,
+      "groups": {
+        "energy": {
+          "features_with_support": 8,
+          "mae": 0.6247553990098592
+        },
+        "formants": {
+          "features_with_support": 26,
+          "mae": 0.6302805974651263
+        },
+        "harmonicity": {
+          "features_with_support": 2,
+          "mae": 0.6678004785568198
+        },
+        "pitch": {
+          "features_with_support": 7,
+          "mae": 0.5379016847319807
+        },
+        "spectral": {
+          "features_with_support": 12,
+          "mae": 0.49420136799196607
+        },
+        "temporal": {
+          "features_with_support": 5,
+          "mae": 0.4942532113328747
+        }
+      },
+      "reliability_support": 688132.0989219993,
+      "valid_targets": 790709
+    },
+    "boundary": {
+      "f1": 0.6876305122220856,
+      "mean_absolute_error_sec": 0.024677632064670968,
+      "positive_frames": 6092,
+      "precision": 0.5493621197252208,
+      "recall": 0.9189100459619173,
+      "timing": {
+        "within_10ms": 0.2918180925252922,
+        "within_20ms": 0.5498477556232197,
+        "within_40ms": 0.8370494057558197
+      },
+      "valid_frames": 13189
+    },
+    "acoustic_boundary_distillation": {
+      "f1": 0.28571428571428575,
+      "mean_absolute_error_sec": 0.019423868312757213,
+      "positive_frames": 191,
+      "precision": 0.2551440329218107,
+      "recall": 0.32460732984293195,
+      "timing": {
+        "within_10ms": 0.6378600823045267,
+        "within_20ms": 0.6625514403292181,
+        "within_40ms": 0.8271604938271605
+      },
+      "valid_frames": 1309
+    }
+  },
+  "D-shuffled": {
+    "acoustic_reconstruction": {
+      "features": {
+        "band_ratio_0": {
+          "mae": 0.7809851768450342,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "band_ratio_1": {
+          "mae": 0.7278250047588555,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "band_ratio_2": {
+          "mae": 0.4517228318367689,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "band_ratio_3": {
+          "mae": 0.2844144555260072,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "bandwidth": {
+          "mae": 0.6131822823905456,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "centroid": {
+          "mae": 0.4378248385606973,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "dbfs": {
+          "mae": 0.9433715386192147,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "energy_change": {
+          "mae": 0.5464245616205217,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "energy_delta": {
+          "mae": 0.548536393206386,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "energy_delta2": {
+          "mae": 0.5126137211419464,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "f0": {
+          "mae": 0.779616047027852,
+          "reliability_support": 9807.117951184511,
+          "valid_targets": 11288
+        },
+        "f0_delta": {
+          "mae": 0.2823303607184562,
+          "reliability_support": 9511.117783039808,
+          "valid_targets": 10859
+        },
+        "f0_delta2": {
+          "mae": 0.2134931029516307,
+          "reliability_support": 9300.167608231306,
+          "valid_targets": 10578
+        },
+        "f1_bandwidth": {
+          "mae": 0.5511960009427007,
+          "reliability_support": 8340.67832545191,
+          "valid_targets": 14101
+        },
+        "f1_delta": {
+          "mae": 0.37688268789722135,
+          "reliability_support": 8326.591790653765,
+          "valid_targets": 14079
+        },
+        "f1_delta2": {
+          "mae": 0.4019754951989117,
+          "reliability_support": 8218.507626600564,
+          "valid_targets": 13892
+        },
+        "f1_hz": {
+          "mae": 0.7235618805228354,
+          "reliability_support": 8340.67832545191,
+          "valid_targets": 14101
+        },
+        "f1_log": {
+          "mae": 0.827458461558611,
+          "reliability_support": 8340.67832545191,
+          "valid_targets": 14101
+        },
+        "f2_bandwidth": {
+          "mae": 0.5933430951014141,
+          "reliability_support": 10080.923319324851,
+          "valid_targets": 14101
+        },
+        "f2_delta": {
+          "mae": 0.5459078189376042,
+          "reliability_support": 10064.562709882855,
+          "valid_targets": 14079
+        },
+        "f2_delta2": {
+          "mae": 0.5638625806243807,
+          "reliability_support": 9935.73969694227,
+          "valid_targets": 13892
+        },
+        "f2_f1_ratio": {
+          "mae": 0.7922489300535852,
+          "reliability_support": 7773.706508912146,
+          "valid_targets": 14101
+        },
+        "f2_f1_separation": {
+          "mae": 0.7983866914938789,
+          "reliability_support": 7773.706508912146,
+          "valid_targets": 14101
+        },
+        "f2_hz": {
+          "mae": 0.794316045123075,
+          "reliability_support": 10080.923319324851,
+          "valid_targets": 14101
+        },
+        "f2_log": {
+          "mae": 0.7525105319680719,
+          "reliability_support": 10080.923319324851,
+          "valid_targets": 14101
+        },
+        "f3_bandwidth": {
+          "mae": 0.625081920513179,
+          "reliability_support": 11024.995289385319,
+          "valid_targets": 13967
+        },
+        "f3_delta": {
+          "mae": 0.57989140213435,
+          "reliability_support": 10914.898639768362,
+          "valid_targets": 13833
+        },
+        "f3_delta2": {
+          "mae": 0.5995302687304565,
+          "reliability_support": 10693.44154176116,
+          "valid_targets": 13551
+        },
+        "f3_f2_ratio": {
+          "mae": 0.6154366607902838,
+          "reliability_support": 9498.194428309798,
+          "valid_targets": 13967
+        },
+        "f3_f2_separation": {
+          "mae": 0.728595625209155,
+          "reliability_support": 9498.194428309798,
+          "valid_targets": 13967
+        },
+        "f3_hz": {
+          "mae": 0.7968611256691029,
+          "reliability_support": 11024.995289385319,
+          "valid_targets": 13967
+        },
+        "f3_log": {
+          "mae": 0.7960092370513541,
+          "reliability_support": 11024.995289385319,
+          "valid_targets": 13967
+        },
+        "f4_bandwidth": {
+          "mae": 0.6637399877524763,
+          "reliability_support": 7044.8988109230995,
+          "valid_targets": 8464
+        },
+        "f4_delta": {
+          "mae": 0.6918903266061945,
+          "reliability_support": 5786.3539825975895,
+          "valid_targets": 6914
+        },
+        "f4_delta2": {
+          "mae": 0.6922077397326599,
+          "reliability_support": 4918.907172471285,
+          "valid_targets": 5847
+        },
+        "f4_f3_ratio": {
+          "mae": 0.7658449725208647,
+          "reliability_support": 6332.627452880144,
+          "valid_targets": 8464
+        },
+        "f4_f3_separation": {
+          "mae": 0.7805003817584115,
+          "reliability_support": 6332.627452880144,
+          "valid_targets": 8464
+        },
+        "f4_hz": {
+          "mae": 0.8247455510868146,
+          "reliability_support": 7044.8988109230995,
+          "valid_targets": 8464
+        },
+        "f4_log": {
+          "mae": 0.8225357258095682,
+          "reliability_support": 7044.8988109230995,
+          "valid_targets": 8464
+        },
+        "flatness": {
+          "mae": 0.4480164193668912,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "flux": {
+          "mae": 0.8133067054011025,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "hnr": {
+          "mae": 0.8764973418289749,
+          "reliability_support": 11410.962500035763,
+          "valid_targets": 11411
+        },
+        "kurtosis": {
+          "mae": 0.3511205468863905,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "local_dynamic_range": {
+          "mae": 0.6242961355711526,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "local_energy_sd": {
+          "mae": 0.6152831996642855,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "log_f0": {
+          "mae": 0.8847618224995208,
+          "reliability_support": 9807.117951184511,
+          "valid_targets": 11288
+        },
+        "log_rms": {
+          "mae": 0.9462110499640505,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "onset_strength": {
+          "mae": 0.44940994384521266,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "periodicity": {
+          "mae": 0.7606368703597408,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        },
+        "periodicity_change": {
+          "mae": 0.41600544650933957,
+          "reliability_support": 13900.962500035763,
+          "valid_targets": 13901
+        },
+        "pitch_confidence": {
+          "mae": 0.7790081332687462,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        },
+        "relative_dbfs": {
+          "mae": 0.8097368531800627,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "relative_log_f0": {
+          "mae": 0.49863789681761944,
+          "reliability_support": 9807.117951184511,
+          "valid_targets": 11288
+        },
+        "rms": {
+          "mae": 0.7058310182852361,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "rolloff": {
+          "mae": 0.4374304024242302,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "skewness": {
+          "mae": 0.6681756208107389,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "slope": {
+          "mae": 0.7046590901396982,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        },
+        "spectral_change": {
+          "mae": 0.7048405338453035,
+          "reliability_support": 14297.962500035763,
+          "valid_targets": 14298
+        },
+        "voicing_probability": {
+          "mae": 0.7757710273032611,
+          "reliability_support": 14097.962500035763,
+          "valid_targets": 14098
+        },
+        "zcr": {
+          "mae": 0.49449024832974364,
+          "reliability_support": 14497.962500035763,
+          "valid_targets": 14498
+        }
+      },
+      "group_macro_mae": 0.6494689102550455,
+      "groups": {
+        "energy": {
+          "features_with_support": 8,
+          "mae": 0.7132349887040419
+        },
+        "formants": {
+          "features_with_support": 26,
+          "mae": 0.6809431209533522
+        },
+        "harmonicity": {
+          "features_with_support": 2,
+          "mae": 0.8185671060943578
+        },
+        "pitch": {
+          "features_with_support": 7,
+          "mae": 0.6019454843695838
+        },
+        "spectral": {
+          "features_with_support": 12,
+          "mae": 0.5598886145789133
+        },
+        "temporal": {
+          "features_with_support": 5,
+          "mae": 0.5222341468300242
+        }
+      },
+      "reliability_support": 688132.0989219993,
+      "valid_targets": 790709
+    },
+    "boundary": null,
+    "acoustic_boundary_distillation": null
+  },
+  "D-pm": {
+    "acoustic_reconstruction": null,
+    "boundary": null,
+    "acoustic_boundary_distillation": null
+  }
+}

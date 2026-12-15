@@ -1,0 +1,95 @@
+[variables]
+output_root = "experiments/phase2/remaining/full"
+
+[evidence.frozen_baseline]
+path = "experiments/baseline/doreco/metrics.json"
+membership = "3,359 fully labeled frozen test utterances"
+model_identity = "changelinglab/PhoneticXeus@3a8d860f"
+evaluation_protocol = "Phase 1 frozen phone-aware and upstream-compatible"
+required = true
+limitations = ["Frozen test data must not be used for Phase 3 tuning"]
+
+[evidence.annotation_audit]
+path = "{output_root}/existing/annotation_audit.json"
+membership = "frozen DoReCo annotations"
+model_identity = "not applicable"
+evaluation_protocol = "annotation audit"
+
+[evidence.known_spans]
+path = "{output_root}/existing/known_span_report.json"
+membership = "3,894 recovered known-reference spans"
+model_identity = "per source artifact"
+evaluation_protocol = "known-span PER; never pooled with frozen utterances"
+
+[evidence.deletion_analysis]
+path = "{output_root}/existing/deletion_analysis.json"
+membership = "per source artifact"
+model_identity = "per source artifact"
+evaluation_protocol = "phone-aware alignment"
+
+[evidence.boundary_analysis]
+path = "{output_root}/existing/boundary_analysis.json"
+membership = "per source artifact"
+model_identity = "per source artifact"
+evaluation_protocol = "boundary-stratified alignment"
+
+[evidence.context_experiments]
+path = "{output_root}/existing/context_report.json"
+membership = "recovered-span context cohorts"
+model_identity = "pinned PhoneticXEUS"
+evaluation_protocol = "target-contained CTC scoring"
+
+[evidence.intermediate_ctc]
+path = "{output_root}/existing/intermediate_ctc.json"
+membership = "per source artifact"
+model_identity = "pinned PhoneticXEUS intermediate heads"
+evaluation_protocol = "population CTC diagnostic"
+
+[evidence.normalization_controls]
+path = "{output_root}/existing/normalization_controls.json"
+membership = "per source artifact"
+model_identity = "pinned PhoneticXEUS"
+evaluation_protocol = "paired control"
+
+[evidence.representation_probes]
+path = "{output_root}/existing/representation_probe_report.json"
+membership = "independent train/dev supervision and frozen evaluation"
+model_identity = "pinned PhoneticXEUS representations"
+evaluation_protocol = "compact probe evaluation"
+limitations = ["Accessibility does not prove architectural utility"]
+
+[evidence.acoustic_correlations]
+path = "{output_root}/existing/acoustic_correlations.json"
+membership = "per source artifact"
+model_identity = "pinned PhoneticXEUS"
+evaluation_protocol = "descriptive association"
+
+[evidence.robustness]
+path = "{output_root}/robustness/robustness.json"
+membership = "deterministic language/recording-stratified cohort"
+model_identity = "pinned PhoneticXEUS"
+evaluation_protocol = "paired perturbation benchmark"
+
+[evidence.comparison]
+path = "{output_root}/comparison/frozen.json"
+membership = "3,359 fully labeled frozen test utterances"
+model_identity = "PhoneticXEUS, Allosaurus, available wav2ipa checkpoints"
+evaluation_protocol = "strict identity-matched phone-aware comparison"
+
+[evidence.profiling]
+path = "{output_root}/profiling/profile.json"
+membership = "controlled durations plus representative real audio"
+model_identity = "pinned PhoneticXEUS"
+evaluation_protocol = "synchronized cold/warm profiling"
+
+[evidence.inventory]
+path = "{output_root}/inventory/report.json"
+membership = "frozen references and recognizer inventories"
+model_identity = "all compared recognizers"
+evaluation_protocol = "primary metrics retain unsupported phones"
+
+[evidence.provenance]
+path = "{output_root}/provenance/report.json"
+membership = "training/evaluation provenance catalogs"
+model_identity = "all compared recognizers"
+evaluation_protocol = "conservative exposure audit"

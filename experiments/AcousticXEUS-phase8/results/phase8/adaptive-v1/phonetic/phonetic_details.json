@@ -1,0 +1,114 @@
+{
+  "U5__greedy": {
+    "summary": {
+      "utterances": 200,
+      "reference_phones": 3469,
+      "substitutions": 886,
+      "insertions": 86,
+      "deletions": 456,
+      "micro": {
+        "per": 41.164600749495534,
+        "pfer": 16.43725377149996,
+        "fed": 570.2083333333336,
+        "substitution_rate": 25.540501585471315,
+        "insertion_rate": 2.4791006053617757,
+        "deletion_rate": 13.144998558662438
+      },
+      "macro": {
+        "per": 49.196326019983815,
+        "pfer": 23.61144033368528,
+        "fed": 2.8510416666666667,
+        "substitution_rate": 26.23731260719345,
+        "insertion_rate": 2.2976254369264932,
+        "deletion_rate": 20.661387975863878
+      },
+      "feature_metric_utterances": 200,
+      "unsupported_ipa": []
+    },
+    "unsupported_ipa_counts": {}
+  },
+  "U5__calibrated": {
+    "summary": {
+      "utterances": 200,
+      "reference_phones": 3469,
+      "substitutions": 967,
+      "insertions": 109,
+      "deletions": 323,
+      "micro": {
+        "per": 40.32862496396656,
+        "pfer": 13.909508023445758,
+        "fed": 482.5208333333333,
+        "substitution_rate": 27.875468434707408,
+        "insertion_rate": 3.1421158835399248,
+        "deletion_rate": 9.311040645719228
+      },
+      "macro": {
+        "per": 46.57240380809426,
+        "pfer": 17.977065381049265,
+        "fed": 2.4126041666666667,
+        "substitution_rate": 30.580634684755655,
+        "insertion_rate": 2.8196824408883954,
+        "deletion_rate": 13.172086682450207
+      },
+      "feature_metric_utterances": 200,
+      "unsupported_ipa": []
+    },
+    "unsupported_ipa_counts": {}
+  },
+  "U7__greedy": {
+    "summary": {
+      "utterances": 200,
+      "reference_phones": 3469,
+      "substitutions": 902,
+      "insertions": 86,
+      "deletions": 454,
+      "micro": {
+        "per": 41.56817526664745,
+        "pfer": 16.55616412030365,
+        "fed": 574.3333333333336,
+        "substitution_rate": 26.00172960507351,
+        "insertion_rate": 2.4791006053617757,
+        "deletion_rate": 13.087345056212166
+      },
+      "macro": {
+        "per": 49.39211768039556,
+        "pfer": 19.85539510520375,
+        "fed": 2.871666666666667,
+        "substitution_rate": 31.408417190718996,
+        "insertion_rate": 5.078518235567176,
+        "deletion_rate": 12.905182254109388
+      },
+      "feature_metric_utterances": 200,
+      "unsupported_ipa": []
+    },
+    "unsupported_ipa_counts": {}
+  },
+  "U7__calibrated": {
+    "summary": {
+      "utterances": 200,
+      "reference_phones": 3469,
+      "substitutions": 960,
+      "insertions": 116,
+      "deletions": 344,
+      "micro": {
+        "per": 40.93398673969444,
+        "pfer": 14.748486595560692,
+        "fed": 511.6250000000004,
+        "substitution_rate": 27.67368117613145,
+        "insertion_rate": 3.3439031421158836,
+        "deletion_rate": 9.916402421447103
+      },
+      "macro": {
+        "per": 52.43378164723286,
+        "pfer": 21.50726979806978,
+        "fed": 2.558125,
+        "substitution_rate": 33.0251627492833,
+        "insertion_rate": 9.698261442249413,
+        "deletion_rate": 9.710357455700152
+      },
+      "feature_metric_utterances": 200,
+      "unsupported_ipa": []
+    },
+    "unsupported_ipa_counts": {}
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "E2": {
+    "annotated": 0,
+    "examples": 1000,
+    "overlap": 0,
+    "overlap_positive": 0,
+    "pseudo": 54412,
+    "pseudo_negative": 38882,
+    "pseudo_positive": 15530,
+    "reliability_support": 52969.73156166077
+  },
+  "E3": {
+    "annotated": 0,
+    "examples": 1000,
+    "overlap": 0,
+    "overlap_positive": 0,
+    "pseudo": 54412,
+    "pseudo_negative": 34278,
+    "pseudo_positive": 20134,
+    "reliability_support": 52998.998883247375
+  },
+  "E4": {
+    "annotated": 0,
+    "examples": 1000,
+    "overlap": 0,
+    "overlap_positive": 0,
+    "pseudo": 54412,
+    "pseudo_negative": 34278,
+    "pseudo_positive": 20134,
+    "reliability_support": 52998.998883247375
+  },
+  "E5": {
+    "annotated": 56517,
+    "examples": 1000,
+    "overlap": 31520,
+    "overlap_positive": 11369,
+    "pseudo": 31520,
+    "pseudo_negative": 20151,
+    "pseudo_positive": 11369,
+    "reliability_support": 30722.351474046707
+  }
+}

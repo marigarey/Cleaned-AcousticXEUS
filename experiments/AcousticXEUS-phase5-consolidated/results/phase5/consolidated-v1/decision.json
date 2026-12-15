@@ -1,0 +1,137 @@
+{
+  "single_seed_development_screen_only": true,
+  "seed": 3001,
+  "split_seed": 3001,
+  "confirmation_of": null,
+  "criteria": "at least 1 pp tuned historical reduction and upper paired cluster bootstrap bound below zero; acoustic must also beat neural-only and shuffled controls",
+  "arms": {
+    "layer-12": {
+      "language_delta_pp": {
+        "gow": -0.7142857142857153,
+        "kke": 0.6430868167202561,
+        "tci": 0.0,
+        "svs": -4.1322314049586755,
+        "fnb": -1.3761467889908303,
+        "x-tsim1256": -2.9761904761904745,
+        "evn": 3.75,
+        "ngk": -2.073732718894007,
+        "x-sadu1234": -6.486486486486484,
+        "ptv": 2.1505376344086073
+      },
+      "delta_pp": -0.8441786844882166,
+      "relative_reduction_percent": 2.003338898163606,
+      "passes_screen": false,
+      "language_regression_over_2pp": [
+        "evn",
+        "ptv"
+      ]
+    },
+    "layer-final": {
+      "language_delta_pp": {
+        "gow": -2.5,
+        "kke": 0.6430868167202561,
+        "tci": 1.4403292181069958,
+        "svs": -4.545454545454543,
+        "fnb": 0.45871559633027204,
+        "x-tsim1256": -2.3809523809523796,
+        "evn": 0.0,
+        "ngk": -0.4608294930875587,
+        "x-sadu1234": -5.4054054054054035,
+        "ptv": 1.7921146953405014
+      },
+      "delta_pp": -0.6683081252198382,
+      "relative_reduction_percent": 1.5859766277128546,
+      "passes_screen": false,
+      "language_regression_over_2pp": []
+    },
+    "layer-frontend": {
+      "language_delta_pp": {
+        "gow": -1.7857142857142847,
+        "kke": -0.6430868167202561,
+        "tci": 0.411522633744859,
+        "svs": -3.7190082644628077,
+        "fnb": 0.0,
+        "x-tsim1256": -2.9761904761904745,
+        "evn": 2.5,
+        "ngk": -1.8433179723502278,
+        "x-sadu1234": -4.864864864864863,
+        "ptv": 0.7168458781362048
+      },
+      "delta_pp": -0.9848751319029194,
+      "relative_reduction_percent": 2.3372287145242066,
+      "passes_screen": false,
+      "language_regression_over_2pp": [
+        "evn"
+      ]
+    },
+    "acoustic-residual": {
+      "language_delta_pp": {
+        "gow": -0.7142857142857153,
+        "kke": 0.32154340836012807,
+        "tci": -0.8230452674897109,
+        "svs": -2.4793388429752046,
+        "fnb": 0.9174311926605441,
+        "x-tsim1256": -2.9761904761904745,
+        "evn": 1.25,
+        "ngk": -1.1520737327188897,
+        "x-sadu1234": -5.945945945945944,
+        "ptv": 3.225806451612904
+      },
+      "delta_pp": -0.6331340133661625,
+      "relative_reduction_percent": 1.5025041736227045,
+      "passes_screen": false,
+      "language_regression_over_2pp": [
+        "ptv"
+      ]
+    },
+    "combined": {
+      "language_delta_pp": {
+        "gow": -2.142857142857146,
+        "kke": -0.6430868167202561,
+        "tci": -1.0288065843621368,
+        "svs": -3.7190082644628077,
+        "fnb": 0.45871559633027204,
+        "x-tsim1256": -2.9761904761904745,
+        "evn": 2.0833333333333286,
+        "ngk": -1.382488479262669,
+        "x-sadu1234": -6.486486486486484,
+        "ptv": 1.0752688172043037
+      },
+      "delta_pp": -1.266268026732325,
+      "relative_reduction_percent": 3.005008347245409,
+      "passes_screen": true,
+      "language_regression_over_2pp": [
+        "evn"
+      ]
+    },
+    "shuffled": {
+      "language_delta_pp": {
+        "gow": -1.4285714285714306,
+        "kke": 1.9292604501607755,
+        "tci": 3.7037037037037024,
+        "svs": -4.1322314049586755,
+        "fnb": 0.45871559633027204,
+        "x-tsim1256": -1.1904761904761898,
+        "evn": 1.6666666666666643,
+        "ngk": 1.1520737327188968,
+        "x-sadu1234": -2.7027027027027017,
+        "ptv": 2.508960573476706
+      },
+      "delta_pp": 0.7034822370735139,
+      "relative_reduction_percent": -1.669449081803005,
+      "passes_screen": false,
+      "language_regression_over_2pp": [
+        "ptv",
+        "tci"
+      ]
+    },
+    "acoustic_adds_value": {
+      "delta_pp": -0.5979599015124868,
+      "ci95_pp": [
+        -1.2732316221314497,
+        0.2065745966552515
+      ],
+      "passes_screen": false
+    }
+  }
+}

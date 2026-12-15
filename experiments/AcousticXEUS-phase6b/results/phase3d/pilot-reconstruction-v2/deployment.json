@@ -1,0 +1,61 @@
+{
+  "experiments": {
+    "D-pm": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Parameter-matched neural-only control",
+      "groups": [],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": true,
+      "shuffle": false
+    },
+    "D-shuffled": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Deterministically shuffled acoustic targets",
+      "groups": [
+        "pitch",
+        "formants",
+        "spectral",
+        "energy",
+        "harmonicity",
+        "temporal"
+      ],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": true
+    },
+    "D0": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Matched C0 neural-only baseline",
+      "groups": [],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D5": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "All acoustic reconstruction groups",
+      "groups": [
+        "pitch",
+        "formants",
+        "spectral",
+        "energy",
+        "harmonicity",
+        "temporal"
+      ],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    }
+  },
+  "reference": "B3",
+  "requires_external_acoustic_extraction": false,
+  "training_only_heads": "acoustic reconstruction"
+}

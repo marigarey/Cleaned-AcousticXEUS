@@ -1,0 +1,14 @@
+[experiment]
+seed = 0
+protocol = "upstream_compatible"
+
+[dataset]
+name = "doreco"
+root = "datasets/prism"
+source_revision = "REPLACE_WITH_IMMUTABLE_DATASET_REVISION"
+expected_membership_sha256 = ""
+
+[model]
+id = "changelinglab/PhoneticXeus"
+revision = "3a8d860fa68f8936ceb4196651221215bab9dae4"
+upstream_source_revision = "42c114917e669d979252cb9c30eec186135d9d0b"

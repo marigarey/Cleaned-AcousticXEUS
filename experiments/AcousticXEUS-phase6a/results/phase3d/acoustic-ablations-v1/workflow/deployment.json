@@ -1,0 +1,194 @@
+{
+  "experiments": {
+    "D-pm": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Parameter-matched neural-only control",
+      "groups": [],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": true,
+      "shuffle": false
+    },
+    "D-shuffled": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Deterministically shuffled acoustic targets",
+      "groups": [
+        "pitch",
+        "formants",
+        "spectral",
+        "energy",
+        "harmonicity",
+        "temporal"
+      ],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": true
+    },
+    "D0": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Matched C0 neural-only baseline",
+      "groups": [],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D1": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Pitch reconstruction",
+      "groups": [
+        "pitch"
+      ],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D11": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Energy reconstruction",
+      "groups": [
+        "energy"
+      ],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D12": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Harmonicity reconstruction",
+      "groups": [
+        "harmonicity"
+      ],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D13": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Temporal reconstruction",
+      "groups": [
+        "temporal"
+      ],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D2": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Formant reconstruction",
+      "groups": [
+        "formants"
+      ],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D3": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Spectral reconstruction",
+      "groups": [
+        "spectral"
+      ],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D4": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "Energy, harmonicity, and temporal reconstruction",
+      "groups": [
+        "energy",
+        "harmonicity",
+        "temporal"
+      ],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D5": {
+      "articulatory": false,
+      "boundary_supervision": "none",
+      "description": "All acoustic reconstruction groups",
+      "groups": [
+        "pitch",
+        "formants",
+        "spectral",
+        "energy",
+        "harmonicity",
+        "temporal"
+      ],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D6": {
+      "articulatory": false,
+      "boundary_supervision": "annotated",
+      "description": "Verified boundary supervision",
+      "groups": [],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D7": {
+      "articulatory": false,
+      "boundary_supervision": "acoustic",
+      "description": "Acoustic boundary distillation",
+      "groups": [],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D8": {
+      "articulatory": false,
+      "boundary_supervision": "combined",
+      "description": "Combined boundary supervision",
+      "groups": [],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    },
+    "D9": {
+      "articulatory": false,
+      "boundary_supervision": "combined",
+      "description": "Reconstruction and combined boundary supervision",
+      "groups": [
+        "pitch",
+        "formants",
+        "spectral",
+        "energy",
+        "harmonicity",
+        "temporal"
+      ],
+      "include_unannotated": false,
+      "normalization": "standard",
+      "parameter_match": false,
+      "shuffle": false
+    }
+  },
+  "reference": "B3",
+  "requires_external_acoustic_extraction": false,
+  "training_only_heads": "acoustic reconstruction"
+}

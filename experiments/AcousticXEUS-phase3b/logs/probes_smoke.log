@@ -1,0 +1,6 @@
+nohup: ignoring input
+{"manifest_sha256": "819406ffee0d651cc328e9aa6cda8e5ba9feabd9308c70f0176e68dff66188f9", "clips": 6, "audio_seconds": 13.757, "estimated_fp32_representation_bytes": 14151680, "estimated_fp32_final_logit_bytes": 1182992, "assumptions": {"dimensions_per_layer": 1024, "stride_sec": 0.02}, "scope": "Uncompressed extraction, excluding aligned matrices and filesystem overhead."}
+{
+  "report": "/mnt/data1/guest/mari/AcousticXEUS/experiments/phase2/probes/smoke/reports/report.json",
+  "run_identity": "d41cb1cd77620c35e6f91bc2cdc1de9a59246a716d8d8dd7a71be9d29e050133"
+}

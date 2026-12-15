@@ -1,0 +1,7 @@
+nohup: ignoring input
+{"manifest_sha256": "8a59d93e8265c704f05d76eb55d6b340fc12507815c1204bd29476d7f55b0e3e", "clips": 1522, "audio_seconds": 2168.1970861678, "estimated_fp32_representation_bytes": 2233016320, "estimated_fp32_final_logit_bytes": 186666208, "assumptions": {"dimensions_per_layer": 1024, "stride_sec": 0.02}, "scope": "Uncompressed extraction, excluding aligned matrices and filesystem overhead."}
+`torch_dtype` is deprecated! Use `dtype` instead!
+{
+  "report": "/mnt/data1/guest/mari/AcousticXEUS/experiments/phase2/probes/pilot/reports/report.json",
+  "run_identity": "faf5e764dc7e45fd355340d86c96204caf9fcb7c98d6a20162d6c62cb294f0f9"
+}

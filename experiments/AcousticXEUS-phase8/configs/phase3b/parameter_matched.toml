@@ -1,0 +1,7 @@
+# Optional ablation overlay (copy these values into workflow.toml for a run).
+# Keep the total trainable parameter count near B5 while withholding selected
+# representation inputs to separate information gains from capacity gains.
+experiment = "B1"
+projection_dim = 512
+fusion_method = "concat"
+note = "Record the exact count from profile.json; matching is checkpoint/vocabulary dependent."

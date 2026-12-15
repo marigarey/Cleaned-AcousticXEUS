@@ -1,0 +1,29 @@
+{
+  "clean_equivalence": "passed",
+  "cohort_fingerprint": "ac3f5db24cb04a0d439885dd72eca3de771ae4e494be8f6c9db8f40007ca788a",
+  "configuration_fingerprint": "d0c9f449e6e91146042e452a54f21c79783c7600c8883bf5c173608e79337f54",
+  "local_only": [
+    "cohort.jsonl",
+    "perturbations.jsonl",
+    "clean_perturbations.jsonl",
+    "clean_equivalence.json",
+    "clean_profile.json",
+    "predictions/",
+    "local/",
+    "progress.jsonl",
+    "profile.json",
+    "preflight.json",
+    "cohort_summary.json",
+    "metrics.json"
+  ],
+  "protected_data": false,
+  "publication_safe": [
+    "readiness.json",
+    "paired_comparisons.json",
+    "robustness_summary.csv",
+    "robustness_report.md",
+    "figures/"
+  ],
+  "schema": "acousticxeus-standalone-robustness-v1",
+  "status": "complete"
+}

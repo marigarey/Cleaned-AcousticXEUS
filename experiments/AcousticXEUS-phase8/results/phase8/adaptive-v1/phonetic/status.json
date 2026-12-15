@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "source": "/mnt/data1/guest/mari/acousticxeus/phase8/adaptive-v1",
+  "models": 2,
+  "evaluations": 4,
+  "common_cohort_utterances": 200,
+  "retrained": false,
+  "development_only": true
+}

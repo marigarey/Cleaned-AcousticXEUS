@@ -1,0 +1,44 @@
+{
+  "U5__greedy": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U5__calibrated": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7-P__greedy": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7-P__calibrated": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7-PCTC__greedy": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  },
+  "U7-PCTC__calibrated": {
+    "examples_scored": 200,
+    "examples_total": 200,
+    "reference_phones_scored": 3469,
+    "reference_phones_total": 3469,
+    "unsupported_phones": {}
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "models": 15,
+  "evaluations": 30,
+  "development_only": true,
+  "retrained": false,
+  "shared_decoder": false,
+  "bootstrap_repetitions": 10000,
+  "seed": 3301,
+  "source": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-acoustic-ablations-v1",
+  "evaluate_sha256": "74fdd9b3e739b667e9b59e55ced404466a13f633840130e1cd5f8d48d6b79fb0",
+  "warning": "Exploratory single-seed results; nominal unadjusted cluster-bootstrap intervals, not training-seed uncertainty. FED is redundant with PFER on matched cohorts."
+}

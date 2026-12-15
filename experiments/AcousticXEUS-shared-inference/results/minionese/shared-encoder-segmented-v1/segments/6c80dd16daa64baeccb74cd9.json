@@ -1,0 +1,165 @@
+{
+  "source": "/mnt/data1/guest/mari/acousticxeus/minionese-universal-v1/media/f6bebf0629979c29e6cf298686f6e264/remove_music_0.75/47ce7dd24bdb47c752075c7ea0cb6b77/processed.wav",
+  "source_signature": [
+    38552924,
+    1797233351587895070
+  ],
+  "sample_rate": 16000,
+  "chunks": [
+    {
+      "file": "chunk_00000.wav",
+      "start_sec": 0.0,
+      "end_sec": 20.0
+    },
+    {
+      "file": "chunk_00001.wav",
+      "start_sec": 20.0,
+      "end_sec": 40.0
+    },
+    {
+      "file": "chunk_00002.wav",
+      "start_sec": 40.0,
+      "end_sec": 60.0
+    },
+    {
+      "file": "chunk_00003.wav",
+      "start_sec": 60.0,
+      "end_sec": 80.0
+    },
+    {
+      "file": "chunk_00004.wav",
+      "start_sec": 80.0,
+      "end_sec": 100.0
+    },
+    {
+      "file": "chunk_00005.wav",
+      "start_sec": 100.0,
+      "end_sec": 120.0
+    },
+    {
+      "file": "chunk_00006.wav",
+      "start_sec": 120.0,
+      "end_sec": 140.0
+    },
+    {
+      "file": "chunk_00007.wav",
+      "start_sec": 140.0,
+      "end_sec": 160.0
+    },
+    {
+      "file": "chunk_00008.wav",
+      "start_sec": 160.0,
+      "end_sec": 180.0
+    },
+    {
+      "file": "chunk_00009.wav",
+      "start_sec": 180.0,
+      "end_sec": 200.0
+    },
+    {
+      "file": "chunk_00010.wav",
+      "start_sec": 200.0,
+      "end_sec": 220.0
+    },
+    {
+      "file": "chunk_00011.wav",
+      "start_sec": 220.0,
+      "end_sec": 240.0
+    },
+    {
+      "file": "chunk_00012.wav",
+      "start_sec": 240.0,
+      "end_sec": 260.0
+    },
+    {
+      "file": "chunk_00013.wav",
+      "start_sec": 260.0,
+      "end_sec": 280.0
+    },
+    {
+      "file": "chunk_00014.wav",
+      "start_sec": 280.0,
+      "end_sec": 300.0
+    },
+    {
+      "file": "chunk_00015.wav",
+      "start_sec": 300.0,
+      "end_sec": 320.0
+    },
+    {
+      "file": "chunk_00016.wav",
+      "start_sec": 320.0,
+      "end_sec": 340.0
+    },
+    {
+      "file": "chunk_00017.wav",
+      "start_sec": 340.0,
+      "end_sec": 360.0
+    },
+    {
+      "file": "chunk_00018.wav",
+      "start_sec": 360.0,
+      "end_sec": 380.0
+    },
+    {
+      "file": "chunk_00019.wav",
+      "start_sec": 380.0,
+      "end_sec": 400.0
+    },
+    {
+      "file": "chunk_00020.wav",
+      "start_sec": 400.0,
+      "end_sec": 420.0
+    },
+    {
+      "file": "chunk_00021.wav",
+      "start_sec": 420.0,
+      "end_sec": 440.0
+    },
+    {
+      "file": "chunk_00022.wav",
+      "start_sec": 440.0,
+      "end_sec": 460.0
+    },
+    {
+      "file": "chunk_00023.wav",
+      "start_sec": 460.0,
+      "end_sec": 480.0
+    },
+    {
+      "file": "chunk_00024.wav",
+      "start_sec": 480.0,
+      "end_sec": 500.0
+    },
+    {
+      "file": "chunk_00025.wav",
+      "start_sec": 500.0,
+      "end_sec": 520.0
+    },
+    {
+      "file": "chunk_00026.wav",
+      "start_sec": 520.0,
+      "end_sec": 540.0
+    },
+    {
+      "file": "chunk_00027.wav",
+      "start_sec": 540.0,
+      "end_sec": 560.0
+    },
+    {
+      "file": "chunk_00028.wav",
+      "start_sec": 560.0,
+      "end_sec": 580.0
+    },
+    {
+      "file": "chunk_00029.wav",
+      "start_sec": 580.0,
+      "end_sec": 600.0
+    },
+    {
+      "file": "chunk_00030.wav",
+      "start_sec": 600.0,
+      "end_sec": 602.388
+    }
+  ]
+}

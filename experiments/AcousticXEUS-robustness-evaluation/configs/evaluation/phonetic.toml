@@ -1,0 +1,8 @@
+# Reproducible defaults used by the documented offline commands.
+protocol = "phone_aware"
+bootstrap_repetitions = 2000
+seed = 0
+cluster_preference = ["recording_id", "recording_cluster", "speaker_id"]
+feature_support_policy = "complete_utterance"
+unknown_reference_policy = "exclude"
+boundary_assignment = "strict_containment"

@@ -1,0 +1,95 @@
+{
+  "single_seed_development_screen_only": true,
+  "seed": 3003,
+  "split_seed": 3001,
+  "confirmation_of": "/mnt/data1/guest/mari/acousticxeus/phase5/consolidated-v1/decision.json",
+  "criteria": "at least 1 pp tuned historical reduction and upper paired cluster bootstrap bound below zero; acoustic must also beat neural-only and shuffled controls",
+  "arms": {
+    "layer-final": {
+      "language_delta_pp": {
+        "gow": -2.5,
+        "kke": 0.0,
+        "tci": 0.411522633744859,
+        "svs": -4.958677685950411,
+        "fnb": 0.45871559633027204,
+        "x-tsim1256": -2.9761904761904745,
+        "evn": 2.0833333333333286,
+        "ngk": -0.6912442396313381,
+        "x-sadu1234": -6.486486486486484,
+        "ptv": 1.4336917562724025
+      },
+      "delta_pp": -0.9497010200492437,
+      "relative_reduction_percent": 2.2537562604340566,
+      "passes_screen": false,
+      "language_regression_over_2pp": [
+        "evn"
+      ]
+    },
+    "acoustic-residual": {
+      "language_delta_pp": {
+        "gow": -0.7142857142857153,
+        "kke": -0.32154340836012807,
+        "tci": 0.6172839506172849,
+        "svs": -2.8925619834710723,
+        "fnb": 0.0,
+        "x-tsim1256": -1.1904761904761898,
+        "evn": 0.8333333333333286,
+        "ngk": 0.23041474654377936,
+        "x-sadu1234": -2.7027027027027017,
+        "ptv": 1.4336917562724025
+      },
+      "delta_pp": -0.24621878297572986,
+      "relative_reduction_percent": 0.5843071786310516,
+      "passes_screen": false,
+      "language_regression_over_2pp": []
+    },
+    "combined": {
+      "language_delta_pp": {
+        "gow": -1.0714285714285765,
+        "kke": 1.2861736334405194,
+        "tci": 0.411522633744859,
+        "svs": -3.7190082644628077,
+        "fnb": -0.9174311926605512,
+        "x-tsim1256": -2.9761904761904745,
+        "evn": 2.0833333333333286,
+        "ngk": -1.1520737327188897,
+        "x-sadu1234": -7.0270270270270245,
+        "ptv": 0.0
+      },
+      "delta_pp": -0.914526908195568,
+      "relative_reduction_percent": 2.1702838063439063,
+      "passes_screen": false,
+      "language_regression_over_2pp": [
+        "evn"
+      ]
+    },
+    "shuffled": {
+      "language_delta_pp": {
+        "gow": -2.5,
+        "kke": 0.9646302250803842,
+        "tci": 0.20576131687242594,
+        "svs": -2.066115702479337,
+        "fnb": -0.45871559633027914,
+        "x-tsim1256": -1.1904761904761898,
+        "evn": 2.0833333333333286,
+        "ngk": -2.073732718894007,
+        "x-sadu1234": -8.108108108108112,
+        "ptv": 0.35842293906810596
+      },
+      "delta_pp": -1.0200492437565951,
+      "relative_reduction_percent": 2.4207011686143574,
+      "passes_screen": false,
+      "language_regression_over_2pp": [
+        "evn"
+      ]
+    },
+    "acoustic_adds_value": {
+      "delta_pp": 0.035174111853675694,
+      "ci95_pp": [
+        -0.5176228382462768,
+        0.6769101574057472
+      ],
+      "passes_screen": false
+    }
+  }
+}

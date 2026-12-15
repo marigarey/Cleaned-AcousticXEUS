@@ -1,0 +1,44 @@
+base_workflow = "../phase3c/workflow.toml"
+output_root = "experiments/phase3d"
+
+[phase3d]
+reference = "B3"
+experiments = ["D0", "D5", "D8", "D10"]
+matched_updates = true
+
+[losses]
+acoustic_weight = 0.02
+boundary_weight = 0.05
+acoustic_boundary_weight = 0.02
+articulatory_weight = 0.1
+huber_delta = 1.0
+minimum_boundary_reliability = 0.25
+
+[losses.group_weights]
+pitch = 1.0
+formants = 1.0
+spectral = 1.0
+energy = 1.0
+harmonicity = 1.0
+temporal = 1.0
+
+[acoustic_heads]
+dropout = 0.0
+
+[boundary_teacher]
+smoothing_sec = 0.015
+minimum_separation_sec = 0.030
+peak_threshold = 0.35
+confidence_threshold = 0.25
+target_width_sec = 0.020
+peak_selection = true
+spectral_weight = 1.0
+energy_weight = 0.8
+periodicity_weight = 0.7
+formant_weight = 0.7
+voicing_weight = 0.9
+onset_weight = 0.8
+
+[smoke]
+synthetic = true
+epochs = 1

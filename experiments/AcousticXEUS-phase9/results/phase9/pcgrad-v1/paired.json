@@ -1,0 +1,638 @@
+[
+  {
+    "decoder": "greedy",
+    "candidate": "U7-P",
+    "control": "U5",
+    "matched_training_schedule": true,
+    "effects": {
+      "per": {
+        "difference": 0.6630152781781504,
+        "ci95_low": -0.6923509684424394,
+        "ci95_high": 2.076016766738414,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.016117729502452726
+      },
+      "deletion_rate": {
+        "difference": -2.2773133467858173,
+        "ci95_low": -3.517215577781579,
+        "ci95_high": -0.9480986043139386,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.17324561403508773
+      },
+      "pfer": {
+        "difference": -1.2821898722013962,
+        "ci95_low": -2.2242552578537866,
+        "ci95_high": -0.22490918864768208,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.07803933036040603
+      },
+      "fed": {
+        "difference": -44.4791666666664,
+        "ci95_low": -89.44166666666611,
+        "ci95_high": -6.5609375000001195,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.07803933036040597
+      }
+    },
+    "common_cohort_effects": {
+      "per": {
+        "difference": 0.6630152781781504,
+        "ci95_low": -0.6923509684424394,
+        "ci95_high": 2.076016766738414,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.016117729502452726
+      },
+      "deletion_rate": {
+        "difference": -2.2773133467858173,
+        "ci95_low": -3.517215577781579,
+        "ci95_high": -0.9480986043139386,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.17324561403508773
+      },
+      "pfer": {
+        "difference": -1.2821898722013962,
+        "ci95_low": -2.2242552578537866,
+        "ci95_high": -0.22490918864768208,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.07803933036040603
+      },
+      "fed": {
+        "difference": -44.4791666666664,
+        "ci95_low": -89.44166666666611,
+        "ci95_high": -6.5609375000001195,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.07803933036040597
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U7-PCTC",
+    "control": "U5",
+    "matched_training_schedule": true,
+    "effects": {
+      "per": {
+        "difference": 0.9512827904295165,
+        "ci95_low": 0.1797515387602946,
+        "ci95_high": 1.88284518828452,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.023125437981779906
+      },
+      "deletion_rate": {
+        "difference": -0.8071490343038334,
+        "ci95_low": -2.197584726895457,
+        "ci95_high": 0.4023462055845017,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.061403508771929786
+      },
+      "pfer": {
+        "difference": 0.018016719515717483,
+        "ci95_low": -0.42340107782374803,
+        "ci95_high": 0.5655426752020688,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.0010965713867977004
+      },
+      "fed": {
+        "difference": 0.6250000000003411,
+        "ci95_low": -17.501041666666463,
+        "ci95_high": 15.916666666666687,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.0010965713867978786
+      }
+    },
+    "common_cohort_effects": {
+      "per": {
+        "difference": 0.9512827904295165,
+        "ci95_low": 0.1797515387602946,
+        "ci95_high": 1.88284518828452,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.023125437981779906
+      },
+      "deletion_rate": {
+        "difference": -0.8071490343038334,
+        "ci95_low": -2.197584726895457,
+        "ci95_high": 0.4023462055845017,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": 0.061403508771929786
+      },
+      "pfer": {
+        "difference": 0.018016719515717483,
+        "ci95_low": -0.42340107782374803,
+        "ci95_high": 0.5655426752020688,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.0010965713867977004
+      },
+      "fed": {
+        "difference": 0.6250000000003411,
+        "ci95_low": -17.501041666666463,
+        "ci95_high": 15.916666666666687,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.0010965713867978786
+      }
+    }
+  },
+  {
+    "decoder": "greedy",
+    "candidate": "U7-PCTC",
+    "control": "U7-P",
+    "matched_training_schedule": true,
+    "effects": {
+      "per": {
+        "difference": 0.28826751225136604,
+        "ci95_low": -1.3713205568957878,
+        "ci95_high": 1.9078138505867865,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.006896551724137854
+      },
+      "deletion_rate": {
+        "difference": 1.4701643124819839,
+        "ci95_low": -0.13855328447057097,
+        "ci95_high": 2.960718199427158,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.13527851458885948
+      },
+      "pfer": {
+        "difference": 1.3002065917171137,
+        "ci95_low": 0.46314465471284727,
+        "ci95_high": 2.133310952784564,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.085834357530825
+      },
+      "fed": {
+        "difference": 45.10416666666674,
+        "ci95_low": 14.121874999999783,
+        "ci95_high": 80.77864583333253,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.08583435753082512
+      }
+    },
+    "common_cohort_effects": {
+      "per": {
+        "difference": 0.28826751225136604,
+        "ci95_low": -1.3713205568957878,
+        "ci95_high": 1.9078138505867865,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.006896551724137854
+      },
+      "deletion_rate": {
+        "difference": 1.4701643124819839,
+        "ci95_low": -0.13855328447057097,
+        "ci95_high": 2.960718199427158,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.13527851458885948
+      },
+      "pfer": {
+        "difference": 1.3002065917171137,
+        "ci95_low": 0.46314465471284727,
+        "ci95_high": 2.133310952784564,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.085834357530825
+      },
+      "fed": {
+        "difference": 45.10416666666674,
+        "ci95_low": 14.121874999999783,
+        "ci95_high": 80.77864583333253,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.08583435753082512
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U7-P",
+    "control": "U5",
+    "matched_training_schedule": true,
+    "effects": {
+      "per": {
+        "difference": 0.9224560392043841,
+        "ci95_low": -0.7622091550018635,
+        "ci95_high": 2.418401700948267,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.022889842632331965
+      },
+      "deletion_rate": {
+        "difference": 0.6341885269530128,
+        "ci95_low": -0.641018737962662,
+        "ci95_high": 1.7152531384032252,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.06832298136645967
+      },
+      "pfer": {
+        "difference": 0.4834486403382474,
+        "ci95_low": -0.10525481154304303,
+        "ci95_high": 1.0751536668204817,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.03477171612457443
+      },
+      "fed": {
+        "difference": 16.77083333333377,
+        "ci95_low": -3.709374999999707,
+        "ci95_high": 39.438020833333894,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.03477171612457436
+      }
+    },
+    "common_cohort_effects": {
+      "per": {
+        "difference": 0.9224560392043841,
+        "ci95_low": -0.7622091550018635,
+        "ci95_high": 2.418401700948267,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.022889842632331965
+      },
+      "deletion_rate": {
+        "difference": 0.6341885269530128,
+        "ci95_low": -0.641018737962662,
+        "ci95_high": 1.7152531384032252,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.06832298136645967
+      },
+      "pfer": {
+        "difference": 0.4834486403382474,
+        "ci95_low": -0.10525481154304303,
+        "ci95_high": 1.0751536668204817,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.03477171612457443
+      },
+      "fed": {
+        "difference": 16.77083333333377,
+        "ci95_low": -3.709374999999707,
+        "ci95_high": 39.438020833333894,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.03477171612457436
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U7-PCTC",
+    "control": "U5",
+    "matched_training_schedule": true,
+    "effects": {
+      "per": {
+        "difference": 1.0089362928797954,
+        "ci95_low": -0.09975290413745998,
+        "ci95_high": 1.9991556878028673,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.025035765379113093
+      },
+      "deletion_rate": {
+        "difference": 1.0089362928797936,
+        "ci95_low": -0.08511534395983253,
+        "ci95_high": 2.107169566096918,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.10869565217391318
+      },
+      "pfer": {
+        "difference": 1.0173440953204693,
+        "ci95_low": 0.48434376465190687,
+        "ci95_high": 1.5968760053438265,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.07317178523605979
+      },
+      "fed": {
+        "difference": 35.29166666666708,
+        "ci95_low": 14.853124999999963,
+        "ci95_high": 57.43854166666655,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.07317178523605979
+      }
+    },
+    "common_cohort_effects": {
+      "per": {
+        "difference": 1.0089362928797954,
+        "ci95_low": -0.09975290413745998,
+        "ci95_high": 1.9991556878028673,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.025035765379113093
+      },
+      "deletion_rate": {
+        "difference": 1.0089362928797936,
+        "ci95_low": -0.08511534395983253,
+        "ci95_high": 2.107169566096918,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.10869565217391318
+      },
+      "pfer": {
+        "difference": 1.0173440953204693,
+        "ci95_low": 0.48434376465190687,
+        "ci95_high": 1.5968760053438265,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.07317178523605979
+      },
+      "fed": {
+        "difference": 35.29166666666708,
+        "ci95_low": 14.853124999999963,
+        "ci95_high": 57.43854166666655,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.07317178523605979
+      }
+    }
+  },
+  {
+    "decoder": "calibrated",
+    "candidate": "U7-PCTC",
+    "control": "U7-P",
+    "matched_training_schedule": true,
+    "effects": {
+      "per": {
+        "difference": 0.08648025367541123,
+        "ci95_low": -1.541922225133198,
+        "ci95_high": 1.8228274388653696,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.0020979020979021087
+      },
+      "deletion_rate": {
+        "difference": 0.37474776592678083,
+        "ci95_low": -0.9287255322288197,
+        "ci95_high": 1.6667075564278713,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.037790697674418686
+      },
+      "pfer": {
+        "difference": 0.5338954549822219,
+        "ci95_low": -0.16290440010381116,
+        "ci95_high": 1.3188845147912953,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.0371097011187175
+      },
+      "fed": {
+        "difference": 18.520833333333314,
+        "ci95_low": -5.625520833332997,
+        "ci95_high": 45.439583333333374,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.03710970111871758
+      }
+    },
+    "common_cohort_effects": {
+      "per": {
+        "difference": 0.08648025367541123,
+        "ci95_low": -1.541922225133198,
+        "ci95_high": 1.8228274388653696,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.0020979020979021087
+      },
+      "deletion_rate": {
+        "difference": 0.37474776592678083,
+        "ci95_low": -0.9287255322288197,
+        "ci95_high": 1.6667075564278713,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.037790697674418686
+      },
+      "pfer": {
+        "difference": 0.5338954549822219,
+        "ci95_low": -0.16290440010381116,
+        "ci95_high": 1.3188845147912953,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.0371097011187175
+      },
+      "fed": {
+        "difference": 18.520833333333314,
+        "ci95_low": -5.625520833332997,
+        "ci95_high": 45.439583333333374,
+        "bootstrap_repetitions": 2000,
+        "clusters": 17,
+        "seed": 3301,
+        "matched_examples": 200,
+        "total_examples": 200,
+        "matched_reference_phones": 3469,
+        "relative_error_reduction": -0.03710970111871758
+      }
+    }
+  }
+]

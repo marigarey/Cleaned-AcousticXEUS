@@ -1,0 +1,12 @@
+{
+  "backbone_forward_counts": {},
+  "cache_hits": 0,
+  "compressed_cache_bytes": 77141817,
+  "examples": 1600,
+  "forward_calls_this_invocation": 0,
+  "shards_written": 1600,
+  "streamed_examples": 0,
+  "timing": "Sample compute times include previously cached observations",
+  "total_acoustic_extraction_seconds": 22.42794642271474,
+  "total_alignment_seconds": 0.524030352011323
+}

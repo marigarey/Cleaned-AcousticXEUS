@@ -1,0 +1,119 @@
+{
+  "models": [
+    "D0",
+    "D5",
+    "D5-A",
+    "D5-C",
+    "D5-I",
+    "D6",
+    "D7",
+    "D7-R",
+    "D8",
+    "D8-R",
+    "D9",
+    "D9-R",
+    "D-shuffled"
+  ],
+  "pairs": [
+    [
+      "D5-A",
+      "D5"
+    ],
+    [
+      "D5-C",
+      "D5-A"
+    ],
+    [
+      "D5-I",
+      "D5-A"
+    ],
+    [
+      "D5-I",
+      "D5-C"
+    ],
+    [
+      "D5-C",
+      "D5"
+    ],
+    [
+      "D5-I",
+      "D5"
+    ],
+    [
+      "D7-R",
+      "D7"
+    ],
+    [
+      "D8-R",
+      "D8"
+    ],
+    [
+      "D9-R",
+      "D9"
+    ]
+  ],
+  "variants": {
+    "D5-A": [
+      "D5",
+      "raw_absolute",
+      "original"
+    ],
+    "D5-C": [
+      "D5",
+      "feature_constant",
+      "original"
+    ],
+    "D5-I": [
+      "D5",
+      "feature_isotonic",
+      "original"
+    ],
+    "D7-R": [
+      "D7",
+      "raw",
+      "refined"
+    ],
+    "D8-R": [
+      "D8",
+      "raw",
+      "refined"
+    ],
+    "D9-R": [
+      "D9",
+      "raw",
+      "refined"
+    ]
+  },
+  "base_config_sha256": "d143f111b17a45177365f4139ed0aabdf548f080860a638f116ab20902fa7e25",
+  "reference": "/mnt/data1/guest/mari/acousticxeus/phase3d/pilot-gradient-diagnostics-v1",
+  "cohort": "/mnt/data1/guest/mari/AcousticXEUS-phase3b/experiments/phase3b/pilot-v3",
+  "neural": "/mnt/data1/guest/mari/AcousticXEUS-phase3b/experiments/phase3b/pilot-v3",
+  "device": "cuda",
+  "losses": {
+    "acoustic_weight": 0.02,
+    "boundary_weight": 0.05,
+    "acoustic_boundary_weight": 0.02,
+    "articulatory_weight": 0.1,
+    "huber_delta": 1.0,
+    "minimum_boundary_reliability": 0.25,
+    "group_weights": {
+      "pitch": 1.0,
+      "formants": 1.0,
+      "spectral": 1.0,
+      "energy": 1.0,
+      "harmonicity": 1.0,
+      "temporal": 1.0
+    }
+  },
+  "artifacts": {
+    "reliability_map": "/mnt/data1/guest/mari/acousticxeus/phase3d/compression-calibration-v1/reliability_maps.csv",
+    "reliability_sha256": "2d31b33d26ead190818d560137d97ea494f3ff6abc99a4b424c5f8c9b41c5b15",
+    "boundary_config": "/mnt/data1/guest/mari/acousticxeus/phase3d/boundary-teacher-refinement-v1/selected_configs.json",
+    "boundary_sha256": "bd7404b608659bb49368586ed6f5b72989083cc7834f0a67eec2dbcf1353de64"
+  },
+  "git_commit": "2351f10d20c0df09f4390b4e162a2c7a1a65f645",
+  "source_state_sha256": "ddc1c8f4d531481f54b1e00537a669a8dfd873fd7b851486ced8eaf4e1723c40",
+  "protected": false,
+  "generated_config": "/mnt/data1/guest/mari/AcousticXEUS-refined/configs/phase3d/gradient-diagnostics-local-refined-2d31b33d-bd7404b6.toml",
+  "generated_config_sha256": "f798aa2fc2532f3a6f8cf1e442432a63abc6a961cdd781626458938c03ede09a"
+}
